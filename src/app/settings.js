@@ -262,7 +262,7 @@ function prefsHtml() {
 
   ${audioAccordions()}
 
-  <div class="notice">Audio ships with the generator — nothing is streamed.</div>
+  <div class="notice">Audio ships with the app — nothing is streamed.</div>
   <div class="row" style="margin-top:12px"><button class="btn ghost sm" type="button" id="prefReset">${ICON.refresh} Restore default preferences</button></div>`;
 }
 

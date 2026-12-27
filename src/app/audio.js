@@ -1,5 +1,5 @@
 /* audio.js — the library's soundtrack: music, ambience loops and interface sounds.
-   Every file ships with the generator under src/audio/ and is played locally with HTMLAudioElement,
+   Every file ships with the app under src/audio/ and is played locally with HTMLAudioElement,
    so nothing is streamed and the sounds keep working offline once the page has loaded.
 
    Channels: music (one looping track that runs until its own button is pressed — it is kept alive,

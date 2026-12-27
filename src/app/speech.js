@@ -1,6 +1,6 @@
 /* speech.js — Paradee 1.3 local neural TTS (with prosody + drama layer) and browser-speech fallback.
  * The neural engine is lazy: the ~24 MB vendored bundle is only fetched on the first
- * read-aloud, served from src/tts/ by this generator. No text or audio is sent anywhere.
+ * read-aloud, served from src/tts/ by this app. No text or audio is sent anywhere.
  * Punctuation, markdown emphasis, thoughts, dialogue and character genders all shape
  * the performance; playback emits word/line timing so the UI can highlight as it reads. */
 import { cfg, toast, clamp } from "./core.js";

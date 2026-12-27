@@ -30,17 +30,29 @@ A fixed 50 MiB `Uint8Array` with two independent regions:
 | Region | Offset | Contents |
 | --- | --- | --- |
 | v1 header | `0..256` | magic `LNF1`, version, counts, bump pointer, vote ring head |
-| v1 story slots | `256` | 512 × 640 B |
-| v1 chapter slots | calculated | 8192 × 64 B |
-| v1 comment slots | calculated | 6144 × 512 B |
-| v1 power-stone ring | calculated | 4096 × 12 B |
-| v1 text area | `TEXT_AT` | bump-allocated chapter text |
-| v2 header | `state.length − 8 MiB` | magic `IFV2`, version, bump pointer, counts, browse revision |
-| v2 registries | calculated | users/avatars, bundles, per-user vaults, hashed avatars, idempotent opId ring |
-| v2 string area | `STR_AT` | bump-allocated compact JSON, compacted when near capacity |
+| v1 story slots | `256` | 512 × 640 B (`327,936` end) |
+| v1 chapter slots | `327,936` | 8,192 × 64 B (`852,224` end) |
+| v1 comment slots | `852,224` | 6,144 × 512 B, 400 B body (`3,997,952` end) |
+| v1 power-stone ring | `3,997,952` | 4,096 × 12 B (`4,047,104` end) |
+| v1 text area | `4,047,104` | bump-allocated chapter text |
+| v2 header | `44,040,192` (`state.length − 8 MiB`) | magic `IFV2`, version, bump pointer, counts, browse revision |
+| v2 registries | `44,040,448` | 400 user/avatar slots × 64 B, 1,024 bundle slots × 64 B, 600 vault slots × 64 B, 600 hashed-avatar slots × 64 B, 512 opId ring × 32 B |
+| v2 string area | `STR_AT` | bump-allocated compact JSON, compacted when >70% full |
 
 The v2 region is appended at the end of the array; all v1 offsets remain unchanged. State is written atomically via a temporary file and debounced save.
 
 ## Caching and offline behavior
 
 Three bounded LRU+TTL caches in `src/app/cloud.js`: browse thumbnails (7 days / 40 MB), full-resolution covers (14 days / 80 MB, pinned entries exempt), and content-hashed avatars (30 days / 15 MB, immutable, coalesced in memory). Downloaded bundles and full covers are pinned in `kv.icefireVault` per user; `#/library` falls back to vault-only with Downloaded vs. Saved-only badges and queues local edits in a sync outbox when offline.
+
+## RPC methods (27)
+
+| Group | Methods |
+| --- | --- |
+| Catalog | `genres`, `catalog`, `story`, `chapter`, `mine` |
+| Publishing | `saveStory`, `saveChapter`, `removeChapter`, `removeStory` |
+| Community | `stone`, `reviews`, `postReview`, `comments`, `postComment`, `report`, `hide`, `mod` |
+| Discovery | `browse` (keyset cursor, tag facets, filters, windows), `rankings` (Trending, Power, Most read, Top rated, Most saved, Fresh ink) |
+| Cloud & vault | `saveBundle`, `bundle`, `setAvatar`, `avatar`, `vaultSync`, `vaultGet`, `cloudStats`, `gc` |
+
+`hide`, `mod` and `gc` require `conn.isDev`. All handlers validate URL shape, UTF-8 byte length and rate limits; errors return `{ok:false, error}` without aborting the socket.

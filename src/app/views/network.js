@@ -294,7 +294,7 @@ export async function networkView(root, segs) {
   load(true);
 }
 
-/* ---------- dev moderation (only works for someone who can edit this generator) ---------- */
+/* ---------- dev moderation (only works for the site owner) ---------- */
 async function openMod() {
   const ok = await netProve();
   if (!ok) { toast("Only the generator's owner can moderate the Network.", true); return; }

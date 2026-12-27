@@ -57,15 +57,13 @@
 <script src="src/lib/platform.js"></script>
 <script type="module" src="src/app/main.js"></script>
 
-<!-- Library Network server (see src/app/net.js for the client).
-     A shared serial-fiction platform: anyone visiting this generator can publish stories and read, stone
-     (vote for), review and comment on everyone else's. Durable state = one 50 MiB byte array, layout v1:
-       [0..256)              header (magic "LNF1", version, counts, bump pointer, vote ring head)
-       [256 .. +640*512)     story slots      (512 max, never reused)
-       [.. +64*8192)         chapter slots    (8192 max, never reused; text lives in the text area)
-       [.. +512*6144)        comment slots    (reviews + chapter comments, 440 B of body each)
-       [.. +12*4096)         power-stone ring (who stoned what, per 20-hour bucket)
-       [.. state.length)     chapter text, bump-allocated UTF-8
-     Everything here is public source: no secrets live in this script. Moderation uses conn.isDev. -->
+<!-- Library Network server: see server/state-rpc.js and src/app/net.js for the client.
+     Anyone visiting the site can publish stories and read, stone (vote for), review and comment
+     on everyone else's. Durable state = one 50 MiB byte array with two regions:
+       v1 at 0              header "LNF1", 512 story slots, 8192 chapter slots, 6144 comment
+                            slots (400 B body each), 4096-entry vote ring, bump-allocated text
+       v2 at length-8 MiB   header "IFV2", user/avatar, bundle and vault registries, hashed
+                            avatars, 512-entry sync opId ring, compacted string area
+     Moderation uses conn.isDev; no secrets live in this script. -->
 </body>
 </html>

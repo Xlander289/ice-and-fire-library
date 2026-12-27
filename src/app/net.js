@@ -162,7 +162,7 @@ export async function netBundleChapters(meta, { pinnedBytes = null } = {}) {
   return unpackBundle(bytes, meta.hash, meta.enc || "gzip");
 }
 
-/* ---------- dev moderation: prove this browser can edit the generator ---------- */
+/* ---------- dev moderation: prove this browser can edit the site ---------- */
 export async function netProve() {
   try { const sock = await socketReady(); return !!(await sock.proveDev()); }
   catch (e) { return false; }

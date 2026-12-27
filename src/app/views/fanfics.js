@@ -29,7 +29,7 @@ const nsfwToggleHtml = () => { const on = nsfwOn(); return `<button type="button
 export async function fanficsView(root) {
   leaveStory();
   if (!storageAvailable()) {
-    root.innerHTML = pageHead("Fanfictions") + emptyBox("Local storage isn't available in this preview. Save the generator and open it in a normal browser tab.");
+    root.innerHTML = pageHead("Fanfictions") + emptyBox("Local storage isn't available in this preview. Open the app in a normal browser tab.");
     return;
   }
   root.innerHTML = pageHead("Fanfictions", "",
