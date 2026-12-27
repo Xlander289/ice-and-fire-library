@@ -1,0 +1,592 @@
+{
+ "book": "A Game of Thrones",
+ "count": 73,
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "source": "asoiaf.io/chapters (344 chapters across the five published novels)",
+ "chapters": [
+  {
+   "num": 1,
+   "printedNumber": null,
+   "title": "Prologue",
+   "pov": "Will",
+   "kind": "prologue",
+   "globalId": 1
+  },
+  {
+   "num": 2,
+   "printedNumber": 1,
+   "title": "Bran I",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 2
+  },
+  {
+   "num": 3,
+   "printedNumber": 2,
+   "title": "Catelyn I",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 3
+  },
+  {
+   "num": 4,
+   "printedNumber": 3,
+   "title": "Daenerys I",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 4
+  },
+  {
+   "num": 5,
+   "printedNumber": 4,
+   "title": "Eddard I",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 5
+  },
+  {
+   "num": 6,
+   "printedNumber": 5,
+   "title": "Jon I",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 6
+  },
+  {
+   "num": 7,
+   "printedNumber": 6,
+   "title": "Catelyn II",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 7
+  },
+  {
+   "num": 8,
+   "printedNumber": 7,
+   "title": "Arya I",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 8
+  },
+  {
+   "num": 9,
+   "printedNumber": 8,
+   "title": "Bran II",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 9
+  },
+  {
+   "num": 10,
+   "printedNumber": 9,
+   "title": "Tyrion I",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 10
+  },
+  {
+   "num": 11,
+   "printedNumber": 10,
+   "title": "Jon II",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 11
+  },
+  {
+   "num": 12,
+   "printedNumber": 11,
+   "title": "Daenerys II",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 12
+  },
+  {
+   "num": 13,
+   "printedNumber": 12,
+   "title": "Eddard II",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 13
+  },
+  {
+   "num": 14,
+   "printedNumber": 13,
+   "title": "Tyrion II",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 14
+  },
+  {
+   "num": 15,
+   "printedNumber": 14,
+   "title": "Catelyn III",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 15
+  },
+  {
+   "num": 16,
+   "printedNumber": 15,
+   "title": "Sansa I",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 16
+  },
+  {
+   "num": 17,
+   "printedNumber": 16,
+   "title": "Eddard III",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 17
+  },
+  {
+   "num": 18,
+   "printedNumber": 17,
+   "title": "Bran III",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 18
+  },
+  {
+   "num": 19,
+   "printedNumber": 18,
+   "title": "Catelyn IV",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 19
+  },
+  {
+   "num": 20,
+   "printedNumber": 19,
+   "title": "Jon III",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 20
+  },
+  {
+   "num": 21,
+   "printedNumber": 20,
+   "title": "Eddard IV",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 21
+  },
+  {
+   "num": 22,
+   "printedNumber": 21,
+   "title": "Tyrion III",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 22
+  },
+  {
+   "num": 23,
+   "printedNumber": 22,
+   "title": "Arya II",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 23
+  },
+  {
+   "num": 24,
+   "printedNumber": 23,
+   "title": "Daenerys III",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 24
+  },
+  {
+   "num": 25,
+   "printedNumber": 24,
+   "title": "Bran IV",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 25
+  },
+  {
+   "num": 26,
+   "printedNumber": 25,
+   "title": "Eddard V",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 26
+  },
+  {
+   "num": 27,
+   "printedNumber": 26,
+   "title": "Jon IV",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 27
+  },
+  {
+   "num": 28,
+   "printedNumber": 27,
+   "title": "Eddard VI",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 28
+  },
+  {
+   "num": 29,
+   "printedNumber": 28,
+   "title": "Catelyn V",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 29
+  },
+  {
+   "num": 30,
+   "printedNumber": 29,
+   "title": "Sansa II",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 30
+  },
+  {
+   "num": 31,
+   "printedNumber": 30,
+   "title": "Eddard VII",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 31
+  },
+  {
+   "num": 32,
+   "printedNumber": 31,
+   "title": "Tyrion IV",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 32
+  },
+  {
+   "num": 33,
+   "printedNumber": 32,
+   "title": "Arya III",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 33
+  },
+  {
+   "num": 34,
+   "printedNumber": 33,
+   "title": "Eddard VIII",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 34
+  },
+  {
+   "num": 35,
+   "printedNumber": 34,
+   "title": "Catelyn VI",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 35
+  },
+  {
+   "num": 36,
+   "printedNumber": 35,
+   "title": "Eddard IX",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 36
+  },
+  {
+   "num": 37,
+   "printedNumber": 36,
+   "title": "Daenerys IV",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 37
+  },
+  {
+   "num": 38,
+   "printedNumber": 37,
+   "title": "Bran V",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 38
+  },
+  {
+   "num": 39,
+   "printedNumber": 38,
+   "title": "Tyrion V",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 39
+  },
+  {
+   "num": 40,
+   "printedNumber": 39,
+   "title": "Eddard X",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 40
+  },
+  {
+   "num": 41,
+   "printedNumber": 40,
+   "title": "Catelyn VII",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 41
+  },
+  {
+   "num": 42,
+   "printedNumber": 41,
+   "title": "Jon V",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 42
+  },
+  {
+   "num": 43,
+   "printedNumber": 42,
+   "title": "Tyrion VI",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 43
+  },
+  {
+   "num": 44,
+   "printedNumber": 43,
+   "title": "Eddard XI",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 44
+  },
+  {
+   "num": 45,
+   "printedNumber": 44,
+   "title": "Sansa III",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 45
+  },
+  {
+   "num": 46,
+   "printedNumber": 45,
+   "title": "Eddard XII",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 46
+  },
+  {
+   "num": 47,
+   "printedNumber": 46,
+   "title": "Daenerys V",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 47
+  },
+  {
+   "num": 48,
+   "printedNumber": 47,
+   "title": "Eddard XIII",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 48
+  },
+  {
+   "num": 49,
+   "printedNumber": 48,
+   "title": "Jon VI",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 49
+  },
+  {
+   "num": 50,
+   "printedNumber": 49,
+   "title": "Eddard XIV",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 50
+  },
+  {
+   "num": 51,
+   "printedNumber": 50,
+   "title": "Arya IV",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 51
+  },
+  {
+   "num": 52,
+   "printedNumber": 51,
+   "title": "Sansa IV",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 52
+  },
+  {
+   "num": 53,
+   "printedNumber": 52,
+   "title": "Jon VII",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 53
+  },
+  {
+   "num": 54,
+   "printedNumber": 53,
+   "title": "Bran VI",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 54
+  },
+  {
+   "num": 55,
+   "printedNumber": 54,
+   "title": "Daenerys VI",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 55
+  },
+  {
+   "num": 56,
+   "printedNumber": 55,
+   "title": "Catelyn VIII",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 56
+  },
+  {
+   "num": 57,
+   "printedNumber": 56,
+   "title": "Tyrion VII",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 57
+  },
+  {
+   "num": 58,
+   "printedNumber": 57,
+   "title": "Sansa V",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 58
+  },
+  {
+   "num": 59,
+   "printedNumber": 58,
+   "title": "Eddard XV",
+   "pov": "Eddard Stark",
+   "kind": "chapter",
+   "globalId": 59
+  },
+  {
+   "num": 60,
+   "printedNumber": 59,
+   "title": "Catelyn IX",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 60
+  },
+  {
+   "num": 61,
+   "printedNumber": 60,
+   "title": "Jon VIII",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 61
+  },
+  {
+   "num": 62,
+   "printedNumber": 61,
+   "title": "Daenerys VII",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 62
+  },
+  {
+   "num": 63,
+   "printedNumber": 62,
+   "title": "Tyrion VIII",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 63
+  },
+  {
+   "num": 64,
+   "printedNumber": 63,
+   "title": "Catelyn X",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 64
+  },
+  {
+   "num": 65,
+   "printedNumber": 64,
+   "title": "Daenerys VIII",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 65
+  },
+  {
+   "num": 66,
+   "printedNumber": 65,
+   "title": "Arya V",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 66
+  },
+  {
+   "num": 67,
+   "printedNumber": 66,
+   "title": "Bran VII",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 67
+  },
+  {
+   "num": 68,
+   "printedNumber": 67,
+   "title": "Sansa VI",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 68
+  },
+  {
+   "num": 69,
+   "printedNumber": 68,
+   "title": "Daenerys IX",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 69
+  },
+  {
+   "num": 70,
+   "printedNumber": 69,
+   "title": "Tyrion IX",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 70
+  },
+  {
+   "num": 71,
+   "printedNumber": 70,
+   "title": "Jon IX",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 71
+  },
+  {
+   "num": 72,
+   "printedNumber": 71,
+   "title": "Catelyn XI",
+   "pov": "Catelyn Tully",
+   "kind": "chapter",
+   "globalId": 72
+  },
+  {
+   "num": 73,
+   "printedNumber": 72,
+   "title": "Daenerys X",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 73
+  }
+ ]
+}

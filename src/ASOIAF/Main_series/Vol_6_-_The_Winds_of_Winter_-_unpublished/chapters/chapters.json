@@ -1,0 +1,111 @@
+{
+ "book": "The Winds of Winter",
+ "status": "unpublished — preview chapters only",
+ "count": 11,
+ "previewCount": 11,
+ "publishedChapterCount": 0,
+ "generatedAt": "2026-12-26T06:24:18.282Z",
+ "source": "A Wiki of Ice and Fire — The Winds of Winter (\"POV Characters\" and \"Preview chapters\" sections), extract fetched 2026-12-26T06:24:18.282Z",
+ "note": "The Winds of Winter is unpublished, so there is no finished chapter list and the order of chapters in the finished book is unknown. The 11 chapters below are the preview chapters Martin has released or read publicly, listed in release order by A Wiki of Ice and Fire. Full texts are not reproduced here — see media links.",
+ "chapters": [
+  {
+   "num": 1,
+   "printedNumber": null,
+   "title": "Theon I",
+   "pov": "Theon Greyjoy",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Posted on Martin's website Dec 2011; included in A World of Ice and Fire under \"Excerpts\"; also a sample chapter in some paperback editions of A Dance with Dragons."
+  },
+  {
+   "num": 2,
+   "printedNumber": null,
+   "title": "Victarion I",
+   "pov": "Victarion Greyjoy",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Portions read at TIFF Bell Lightbox (Mar 2012) and Miscon (May 2012). Picks up on the eve of the Iron Islanders' attack on Slaver's Bay."
+  },
+  {
+   "num": 3,
+   "printedNumber": null,
+   "title": "Tyrion I",
+   "pov": "Tyrion Lannister",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Read at Miscon 2012; no video or transcription was made."
+  },
+  {
+   "num": 4,
+   "printedNumber": null,
+   "title": "Arianne I",
+   "pov": "Arianne Martell",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Chapter removed from A Dance with Dragons (Jun 2010); published on Martin's website Jan 2013; included in A World of Ice and Fire excerpts. Arianne heads for Griffin's Roost to see the boy calling himself Aegon."
+  },
+  {
+   "num": 5,
+   "printedNumber": null,
+   "title": "Barristan I",
+   "pov": "Barristan Selmy",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Read at Boskone (Feb 2013); published as a sample chapter in the A Dance with Dragons hardcover (2013); included in A World of Ice and Fire excerpts."
+  },
+  {
+   "num": 6,
+   "printedNumber": null,
+   "title": "Barristan II",
+   "pov": "Barristan Selmy",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Read at Boskone 2013."
+  },
+  {
+   "num": 7,
+   "printedNumber": null,
+   "title": "Tyrion II",
+   "pov": "Tyrion Lannister",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Read at Worldcon 2013; published on A World of Ice and Fire (21 Mar 2014) as \"Tyrion I\"."
+  },
+  {
+   "num": 8,
+   "printedNumber": null,
+   "title": "Mercy",
+   "pov": "Arya Stark",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Arya chapter removed from A Dance with Dragons (Jun 2010); released as a preview chapter on Martin's website Mar 2014; included in A World of Ice and Fire excerpts."
+  },
+  {
+   "num": 9,
+   "printedNumber": null,
+   "title": "Alayne I",
+   "pov": "Sansa Stark",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Sansa chapter (as Alayne Stone) removed from A Dance with Dragons (Jun 2010); released as a preview chapter on Martin's website Mar 2015."
+  },
+  {
+   "num": 10,
+   "printedNumber": null,
+   "title": "Arianne II",
+   "pov": "Arianne Martell",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Chapter removed from A Dance with Dragons (Jun 2010); read at WorldCon 2015; released on Martin's website May 2016."
+  },
+  {
+   "num": 11,
+   "printedNumber": null,
+   "title": "The Forsaken",
+   "pov": "Aeron Greyjoy",
+   "kind": "preview",
+   "status": "preview chapter released/read — not part of a published book",
+   "note": "Aeron chapter removed from A Dance with Dragons (Jun 2010) and read at Balticon 2016; listed by A Wiki of Ice and Fire among the released preview chapters."
+  }
+ ]
+}

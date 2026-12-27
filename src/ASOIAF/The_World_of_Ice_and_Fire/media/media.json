@@ -1,0 +1,23 @@
+{
+ "book": "The World of Ice and Fire",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — The World of Ice & Fire",
+   "url": "https://awoiaf.westeros.org/index.php/The_World_of_Ice_&_Fire"
+  },
+  {
+   "label": "Wikipedia — The World of Ice & Fire",
+   "url": "https://en.wikipedia.org/wiki/The_World_of_Ice_&_Fire"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  }
+ ],
+ "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553805444-L.jpg?default=false"
+}

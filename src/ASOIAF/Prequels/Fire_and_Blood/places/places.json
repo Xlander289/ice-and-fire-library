@@ -1,0 +1,184 @@
+{
+ "book": "Fire & Blood",
+ "generatedAt": "2026-12-26T06:06:30.702Z",
+ "seats": [
+  {
+   "place": "Ashemark",
+   "region": "The Westerlands",
+   "houses": [
+    "House Marbrand of Ashemark"
+   ]
+  },
+  {
+   "place": "Casterly Rock",
+   "region": "The Westerlands",
+   "houses": [
+    "House Lannister of Casterly Rock"
+   ]
+  },
+  {
+   "place": "Crakehall",
+   "region": "The Westerlands",
+   "houses": [
+    "House Crakehall of Crakehall"
+   ]
+  },
+  {
+   "place": "Felwood",
+   "region": "The Stormlands",
+   "houses": [
+    "House Fell of Felwood"
+   ]
+  },
+  {
+   "place": "Gates of the Moon (winter)",
+   "region": "The Vale",
+   "houses": [
+    "House Arryn of the Eyrie"
+   ]
+  },
+  {
+   "place": "Harrenhal",
+   "region": "The Riverlands",
+   "houses": [
+    "House Strong of Harrenhal"
+   ]
+  },
+  {
+   "place": "Heart's Home",
+   "region": "",
+   "houses": [
+    "House Corbray of Heart's Home"
+   ]
+  },
+  {
+   "place": "High Tide or Driftmark",
+   "region": "The Crownlands",
+   "houses": [
+    "House Velaryon of Driftmark"
+   ]
+  },
+  {
+   "place": "Highgarden",
+   "region": "The Reach",
+   "houses": [
+    "House Tyrell of Highgarden"
+   ]
+  },
+  {
+   "place": "Honeyholt",
+   "region": "The Reach",
+   "houses": [
+    "House Beesbury of Honeyholt"
+   ]
+  },
+  {
+   "place": "Oldtown",
+   "region": "The Reach",
+   "houses": [
+    "House Hightower of the Hightower"
+   ]
+  },
+  {
+   "place": "Rain House",
+   "region": "The Stormlands",
+   "houses": [
+    "House Wylde of Rain House"
+   ]
+  },
+  {
+   "place": "Red Keep (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "Rook's Rest",
+   "region": "The Crownlands",
+   "houses": [
+    "House Staunton of Rook's Rest"
+   ]
+  },
+  {
+   "place": "Runestone",
+   "region": "The Vale",
+   "houses": [
+    "House Royce of Runestone"
+   ]
+  },
+  {
+   "place": "Scattered (formerly Winterfell)",
+   "region": "The North",
+   "houses": [
+    "House Stark of Winterfell"
+   ]
+  },
+  {
+   "place": "Seagard",
+   "region": "The Riverlands",
+   "houses": [
+    "House Mallister of Seagard"
+   ]
+  },
+  {
+   "place": "Stonehelm",
+   "region": "The Stormlands",
+   "houses": [
+    "House Swann of Stonehelm"
+   ]
+  },
+  {
+   "place": "Summerhall (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "The Arbor",
+   "region": "The Reach",
+   "houses": [
+    "House Redwyne of the Arbor"
+   ]
+  },
+  {
+   "place": "The Crag",
+   "region": "The Westerlands",
+   "houses": [
+    "House Westerling of the Crag"
+   ]
+  },
+  {
+   "place": "The Dun Fort",
+   "region": "The Crownlands",
+   "houses": [
+    "House Darklyn of Duskendale"
+   ]
+  },
+  {
+   "place": "The Eyrie (summer)",
+   "region": "The Vale",
+   "houses": [
+    "House Arryn of the Eyrie"
+   ]
+  },
+  {
+   "place": "The Hightower",
+   "region": "The Reach",
+   "houses": [
+    "House Hightower of the Hightower"
+   ]
+  }
+ ],
+ "regions": [
+  "The Crownlands",
+  "The North",
+  "The Reach",
+  "The Riverlands",
+  "The Stormlands",
+  "The Vale",
+  "The Westerlands"
+ ],
+ "source": "House seats/regions from An API of Ice and Fire"
+}

@@ -1,0 +1,27 @@
+{
+ "book": "A Clash of Kings",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — A Clash of Kings",
+   "url": "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings"
+  },
+  {
+   "label": "Wikipedia — A Clash of Kings",
+   "url": "https://en.wikipedia.org/wiki/A_Clash_of_Kings"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  },
+  {
+   "label": "History of Westeros — Valar Rereadis (acok)",
+   "url": "https://www.historyofwesteros.com/valar-rereadis/acok/"
+  }
+ ],
+ "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553108033-L.jpg?default=false"
+}

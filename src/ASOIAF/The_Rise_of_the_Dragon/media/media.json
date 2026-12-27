@@ -1,0 +1,23 @@
+{
+ "book": "The Rise of the Dragon",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — The Rise of the Dragon",
+   "url": "https://awoiaf.westeros.org/index.php/The_Rise_of_the_Dragon"
+  },
+  {
+   "label": "Wikipedia — The Rise of the Dragon",
+   "url": "https://en.wikipedia.org/wiki/The_Rise_of_the_Dragon"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  }
+ ],
+ "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0593355947-L.jpg?default=false"
+}

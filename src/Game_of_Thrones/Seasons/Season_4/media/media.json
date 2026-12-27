@@ -1,0 +1,21 @@
+{
+ "season": 4,
+ "links": [
+  {
+   "label": "Wikipedia — Season 4 episodes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Game_of_Thrones_episodes#Season_4"
+  },
+  {
+   "label": "Fandom — Season 4",
+   "url": "https://gameofthrones.fandom.com/wiki/Season_4"
+  },
+  {
+   "label": "IMDb — Season 4 episodes",
+   "url": "https://www.imdb.com/title/tt1480055/episodes?season=4"
+  },
+  {
+   "label": "ThronesAPI characters (portraits)",
+   "url": "https://thronesapi.com/"
+  }
+ ]
+}

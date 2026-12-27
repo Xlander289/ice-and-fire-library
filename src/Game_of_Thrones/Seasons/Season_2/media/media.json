@@ -1,0 +1,21 @@
+{
+ "season": 2,
+ "links": [
+  {
+   "label": "Wikipedia — Season 2 episodes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Game_of_Thrones_episodes#Season_2"
+  },
+  {
+   "label": "Fandom — Season 2",
+   "url": "https://gameofthrones.fandom.com/wiki/Season_2"
+  },
+  {
+   "label": "IMDb — Season 2 episodes",
+   "url": "https://www.imdb.com/title/tt1480055/episodes?season=2"
+  },
+  {
+   "label": "ThronesAPI characters (portraits)",
+   "url": "https://thronesapi.com/"
+  }
+ ]
+}

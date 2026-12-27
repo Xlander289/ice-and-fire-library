@@ -1,0 +1,311 @@
+{
+  "generatedAt": "2026-12-26T08:42:10.265Z",
+  "generator": "bundled style profile",
+  "sources": {
+    "asoiaf": {
+      "label": "A Song of Ice and Fire (5 published novels)",
+      "docs": 412,
+      "words": 1773046
+    }
+  },
+  "totals": {
+    "docs": 412,
+    "words": 1772121,
+    "chars": 9650024,
+    "paragraphs": 42457
+  },
+  "rhythm": {
+    "sentences": 157868,
+    "mean": 11.23,
+    "std": 11.5,
+    "burstiness": 1.024,
+    "p10": 3,
+    "p50": 9,
+    "p90": 22,
+    "shortShare": 0.415,
+    "longShare": 0.06
+  },
+  "paragraphs": {
+    "count": 42457,
+    "meanWords": 41.7,
+    "oneSentenceShare": 0.202,
+    "dialogueShare": 0.742
+  },
+  "dialogue": {
+    "questionRate": 0.082,
+    "exclaimRate": 0.011,
+    "tagShareSaid": 0.537,
+    "topTags": [
+      [
+        "said",
+        0.516
+      ],
+      [
+        "told",
+        0.148
+      ],
+      [
+        "called",
+        0.085
+      ],
+      [
+        "asked",
+        0.085
+      ],
+      [
+        "laughed",
+        0.035
+      ],
+      [
+        "says",
+        0.022
+      ]
+    ]
+  },
+  "punctuation": {
+    "commasPerSentence": 0.8,
+    "emDashPer1k": 2.54,
+    "semicolonPer1k": 1.07,
+    "ellipsisPer1k": 2.19
+  },
+  "lexical": {
+    "archaicPer1k": 0.17,
+    "sensoryPer1k": 4.66
+  },
+  "functionWords": [
+    [
+      "the",
+      58.67
+    ],
+    [
+      "and",
+      29.43
+    ],
+    [
+      "a",
+      22.82
+    ],
+    [
+      "to",
+      22.56
+    ],
+    [
+      "of",
+      21.21
+    ],
+    [
+      "he",
+      15.68
+    ],
+    [
+      "his",
+      15.04
+    ],
+    [
+      "was",
+      12.43
+    ],
+    [
+      "you",
+      10.89
+    ],
+    [
+      "her",
+      10.79
+    ],
+    [
+      "i",
+      10.73
+    ],
+    [
+      "in",
+      10.19
+    ],
+    [
+      "had",
+      9.55
+    ],
+    [
+      "it",
+      9.22
+    ],
+    [
+      "that",
+      8.95
+    ],
+    [
+      "as",
+      8.53
+    ],
+    [
+      "she",
+      8.33
+    ],
+    [
+      "with",
+      7.47
+    ],
+    [
+      "him",
+      7.04
+    ],
+    [
+      "not",
+      6.64
+    ],
+    [
+      "but",
+      6.37
+    ],
+    [
+      "for",
+      6.14
+    ],
+    [
+      "is",
+      5.19
+    ],
+    [
+      "they",
+      5.06
+    ]
+  ],
+  "openings": [
+    [
+      "it was",
+      9.4
+    ],
+    [
+      "he was",
+      6
+    ],
+    [
+      "i am",
+      5.9
+    ],
+    [
+      "he had",
+      5
+    ],
+    [
+      "i have",
+      4.7
+    ],
+    [
+      "it is",
+      3.9
+    ],
+    [
+      "i will",
+      3.8
+    ],
+    [
+      "you are",
+      3.1
+    ],
+    [
+      "she had",
+      3.1
+    ],
+    [
+      "that was",
+      3
+    ],
+    [
+      "she was",
+      2.9
+    ],
+    [
+      "do you",
+      2.8
+    ],
+    [
+      "if you",
+      2.7
+    ],
+    [
+      "when he",
+      2.7
+    ],
+    [
+      "there was",
+      2.6
+    ],
+    [
+      "i know",
+      2.3
+    ],
+    [
+      "i was",
+      2.3
+    ],
+    [
+      "he could",
+      2.3
+    ],
+    [
+      "this is",
+      2.2
+    ],
+    [
+      "he is",
+      2.2
+    ],
+    [
+      "when the",
+      2.2
+    ],
+    [
+      "no one",
+      2.2
+    ],
+    [
+      "in the",
+      2.1
+    ],
+    [
+      "you have",
+      2.1
+    ]
+  ],
+  "slop": {
+    "totalPer1k": 0.04,
+    "hitsPer1k": {
+      "palpable": 0.01,
+      "tapestry (of)": 0.01,
+      "myriad": 0.01,
+      "cacophony": 0,
+      "the air was thick with": 0,
+      "commence": 0,
+      "moreover": 0,
+      "needless to say": 0,
+      "width: a mix of": 0,
+      "additionally": 0,
+      "in order to": 0,
+      "furthermore": 0,
+      "orbs (= eyes)": 0,
+      "shivers down the spine": 0,
+      "subsequently": 0
+    }
+  },
+  "targets": {
+    "avgSentence": [
+      9,
+      22
+    ],
+    "dialogueShare": [
+      0.18,
+      0.78
+    ],
+    "archaicPer1kMax": 1.5,
+    "slopHits": 0,
+    "burstinessMin": 0.42
+  },
+  "exemplars": [
+    "Halder smacked Toad on the butt with the flat of his sword and shouted, “Toad, of the Night’s Watch!”",
+    "“Maester Pylos, do me a kindness and bring the bird down from the rookery for the Lady Shireen.”",
+    "“Dog meat would taste as good as bear,” he warned her, his breath frosting with every word.",
+    "“You were born too late for dragons, lad,” Armen the Acolyte told Roone.",
+    "“We must seek the sea,” cried Mother Mole, and her followers turned east."
+  ]
+}

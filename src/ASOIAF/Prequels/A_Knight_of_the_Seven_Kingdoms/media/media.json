@@ -1,0 +1,23 @@
+{
+ "book": "A Knight of the Seven Kingdoms",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — A Knight of the Seven Kingdoms",
+   "url": "https://awoiaf.westeros.org/index.php/A_Knight_of_the_Seven_Kingdoms"
+  },
+  {
+   "label": "Wikipedia — A Knight of the Seven Kingdoms",
+   "url": "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  }
+ ],
+ "coverUrl": null
+}

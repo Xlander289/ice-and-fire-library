@@ -1,0 +1,614 @@
+{
+ "id": "asos",
+ "book": "A Storm of Swords",
+ "author": "George R. R. Martin",
+ "volume": "Vol_3_-_A_Storm_of_Swords",
+ "format": "markdown",
+ "count": 86,
+ "generatedAt": "2026-12-26T07:42:18.494Z",
+ "source": "Converted from the EPUB supplied by the generator owner for offline reading. Personal use.",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Prologue",
+   "pov": "Chett",
+   "words": 6606,
+   "file": "text/001-prologue.md"
+  },
+  {
+   "n": 2,
+   "title": "Jaime I",
+   "pov": "Jaime Lannister",
+   "words": 5554,
+   "file": "text/002-jaime-i.md"
+  },
+  {
+   "n": 3,
+   "title": "Catelyn I",
+   "pov": "Catelyn Tully",
+   "words": 3738,
+   "file": "text/003-catelyn-i.md"
+  },
+  {
+   "n": 4,
+   "title": "Arya I",
+   "pov": "Arya Stark",
+   "words": 3790,
+   "file": "text/004-arya-i.md"
+  },
+  {
+   "n": 5,
+   "title": "Tyrion I",
+   "pov": "Tyrion Lannister",
+   "words": 5039,
+   "file": "text/005-tyrion-i.md"
+  },
+  {
+   "n": 6,
+   "title": "Davos I",
+   "pov": "Davos Seaworth",
+   "words": 3159,
+   "file": "text/006-davos-i.md"
+  },
+  {
+   "n": 7,
+   "title": "Sansa I",
+   "pov": "Sansa Stark",
+   "words": 5797,
+   "file": "text/007-sansa-i.md"
+  },
+  {
+   "n": 8,
+   "title": "Jon I",
+   "pov": "Jon Snow",
+   "words": 5216,
+   "file": "text/008-jon-i.md"
+  },
+  {
+   "n": 9,
+   "title": "Daenerys I",
+   "pov": "Daenerys Targaryen",
+   "words": 6336,
+   "file": "text/009-daenerys-i.md"
+  },
+  {
+   "n": 10,
+   "title": "Bran I",
+   "pov": "Brandon Stark",
+   "words": 4148,
+   "file": "text/010-bran-i.md"
+  },
+  {
+   "n": 11,
+   "title": "Davos II",
+   "pov": "Davos Seaworth",
+   "words": 4882,
+   "file": "text/011-davos-ii.md"
+  },
+  {
+   "n": 12,
+   "title": "Jaime II",
+   "pov": "Jaime Lannister",
+   "words": 5318,
+   "file": "text/012-jaime-ii.md"
+  },
+  {
+   "n": 13,
+   "title": "Tyrion II",
+   "pov": "Tyrion Lannister",
+   "words": 4506,
+   "file": "text/013-tyrion-ii.md"
+  },
+  {
+   "n": 14,
+   "title": "Arya II",
+   "pov": "Arya Stark",
+   "words": 5609,
+   "file": "text/014-arya-ii.md"
+  },
+  {
+   "n": 15,
+   "title": "Catelyn II",
+   "pov": "Catelyn Tully",
+   "words": 5139,
+   "file": "text/015-catelyn-ii.md"
+  },
+  {
+   "n": 16,
+   "title": "Jon II",
+   "pov": "Jon Snow",
+   "words": 6870,
+   "file": "text/016-jon-ii.md"
+  },
+  {
+   "n": 17,
+   "title": "Sansa II",
+   "pov": "Sansa Stark",
+   "words": 2451,
+   "file": "text/017-sansa-ii.md"
+  },
+  {
+   "n": 18,
+   "title": "Arya III",
+   "pov": "Arya Stark",
+   "words": 3367,
+   "file": "text/018-arya-iii.md"
+  },
+  {
+   "n": 19,
+   "title": "Samwell I",
+   "pov": "Samwell Tarly",
+   "words": 7213,
+   "file": "text/019-samwell-i.md"
+  },
+  {
+   "n": 20,
+   "title": "Tyrion III",
+   "pov": "Tyrion Lannister",
+   "words": 7025,
+   "file": "text/020-tyrion-iii.md"
+  },
+  {
+   "n": 21,
+   "title": "Catelyn III",
+   "pov": "Catelyn Tully",
+   "words": 4368,
+   "file": "text/021-catelyn-iii.md"
+  },
+  {
+   "n": 22,
+   "title": "Jaime III",
+   "pov": "Jaime Lannister",
+   "words": 4679,
+   "file": "text/022-jaime-iii.md"
+  },
+  {
+   "n": 23,
+   "title": "Arya IV",
+   "pov": "Arya Stark",
+   "words": 4751,
+   "file": "text/023-arya-iv.md"
+  },
+  {
+   "n": 24,
+   "title": "Daenerys II",
+   "pov": "Daenerys Targaryen",
+   "words": 7720,
+   "file": "text/024-daenerys-ii.md"
+  },
+  {
+   "n": 25,
+   "title": "Bran II",
+   "pov": "Brandon Stark",
+   "words": 4791,
+   "file": "text/025-bran-ii.md"
+  },
+  {
+   "n": 26,
+   "title": "Davos III",
+   "pov": "Davos Seaworth",
+   "words": 4012,
+   "file": "text/026-davos-iii.md"
+  },
+  {
+   "n": 27,
+   "title": "Jon III",
+   "pov": "Jon Snow",
+   "words": 4598,
+   "file": "text/027-jon-iii.md"
+  },
+  {
+   "n": 28,
+   "title": "Daenerys III",
+   "pov": "Daenerys Targaryen",
+   "words": 5457,
+   "file": "text/028-daenerys-iii.md"
+  },
+  {
+   "n": 29,
+   "title": "Sansa III",
+   "pov": "Sansa Stark",
+   "words": 4808,
+   "file": "text/029-sansa-iii.md"
+  },
+  {
+   "n": 30,
+   "title": "Arya V",
+   "pov": "Arya Stark",
+   "words": 3843,
+   "file": "text/030-arya-v.md"
+  },
+  {
+   "n": 31,
+   "title": "Jon IV",
+   "pov": "Jon Snow",
+   "words": 2824,
+   "file": "text/031-jon-iv.md"
+  },
+  {
+   "n": 32,
+   "title": "Jaime IV",
+   "pov": "Jaime Lannister",
+   "words": 4312,
+   "file": "text/032-jaime-iv.md"
+  },
+  {
+   "n": 33,
+   "title": "Tyrion IV",
+   "pov": "Tyrion Lannister",
+   "words": 5901,
+   "file": "text/033-tyrion-iv.md"
+  },
+  {
+   "n": 34,
+   "title": "Samwell II",
+   "pov": "Samwell Tarly",
+   "words": 7376,
+   "file": "text/034-samwell-ii.md"
+  },
+  {
+   "n": 35,
+   "title": "Arya VI",
+   "pov": "Arya Stark",
+   "words": 4847,
+   "file": "text/035-arya-vi.md"
+  },
+  {
+   "n": 36,
+   "title": "Catelyn IV",
+   "pov": "Catelyn Tully",
+   "words": 5177,
+   "file": "text/036-catelyn-iv.md"
+  },
+  {
+   "n": 37,
+   "title": "Davos IV",
+   "pov": "Davos Seaworth",
+   "words": 5625,
+   "file": "text/037-davos-iv.md"
+  },
+  {
+   "n": 38,
+   "title": "Jaime V",
+   "pov": "Jaime Lannister",
+   "words": 5316,
+   "file": "text/038-jaime-v.md"
+  },
+  {
+   "n": 39,
+   "title": "Tyrion V",
+   "pov": "Tyrion Lannister",
+   "words": 4790,
+   "file": "text/039-tyrion-v.md"
+  },
+  {
+   "n": 40,
+   "title": "Arya VII",
+   "pov": "Arya Stark",
+   "words": 5571,
+   "file": "text/040-arya-vii.md"
+  },
+  {
+   "n": 41,
+   "title": "Bran III",
+   "pov": "Brandon Stark",
+   "words": 3819,
+   "file": "text/041-bran-iii.md"
+  },
+  {
+   "n": 42,
+   "title": "Jon V",
+   "pov": "Jon Snow",
+   "words": 5665,
+   "file": "text/042-jon-v.md"
+  },
+  {
+   "n": 43,
+   "title": "Daenerys IV",
+   "pov": "Daenerys Targaryen",
+   "words": 7072,
+   "file": "text/043-daenerys-iv.md"
+  },
+  {
+   "n": 44,
+   "title": "Arya VIII",
+   "pov": "Arya Stark",
+   "words": 4942,
+   "file": "text/044-arya-viii.md"
+  },
+  {
+   "n": 45,
+   "title": "Jaime VI",
+   "pov": "Jaime Lannister",
+   "words": 6162,
+   "file": "text/045-jaime-vi.md"
+  },
+  {
+   "n": 46,
+   "title": "Catelyn V",
+   "pov": "Catelyn Tully",
+   "words": 6452,
+   "file": "text/046-catelyn-v.md"
+  },
+  {
+   "n": 47,
+   "title": "Samwell III",
+   "pov": "Samwell Tarly",
+   "words": 4290,
+   "file": "text/047-samwell-iii.md"
+  },
+  {
+   "n": 48,
+   "title": "Arya IX",
+   "pov": "Arya Stark",
+   "words": 4181,
+   "file": "text/048-arya-ix.md"
+  },
+  {
+   "n": 49,
+   "title": "Jon VI",
+   "pov": "Jon Snow",
+   "words": 3764,
+   "file": "text/049-jon-vi.md"
+  },
+  {
+   "n": 50,
+   "title": "Catelyn VI",
+   "pov": "Catelyn Tully",
+   "words": 5984,
+   "file": "text/050-catelyn-vi.md"
+  },
+  {
+   "n": 51,
+   "title": "Arya X",
+   "pov": "Arya Stark",
+   "words": 2463,
+   "file": "text/051-arya-x.md"
+  },
+  {
+   "n": 52,
+   "title": "Catelyn VII",
+   "pov": "Catelyn Tully",
+   "words": 4892,
+   "file": "text/052-catelyn-vii.md"
+  },
+  {
+   "n": 53,
+   "title": "Arya XI",
+   "pov": "Arya Stark",
+   "words": 1715,
+   "file": "text/053-arya-xi.md"
+  },
+  {
+   "n": 54,
+   "title": "Tyrion VI",
+   "pov": "Tyrion Lannister",
+   "words": 3811,
+   "file": "text/054-tyrion-vi.md"
+  },
+  {
+   "n": 55,
+   "title": "Davos V",
+   "pov": "Davos Seaworth",
+   "words": 6022,
+   "file": "text/055-davos-v.md"
+  },
+  {
+   "n": 56,
+   "title": "Jon VII",
+   "pov": "Jon Snow",
+   "words": 6539,
+   "file": "text/056-jon-vii.md"
+  },
+  {
+   "n": 57,
+   "title": "Bran IV",
+   "pov": "Brandon Stark",
+   "words": 7324,
+   "file": "text/057-bran-iv.md"
+  },
+  {
+   "n": 58,
+   "title": "Daenerys V",
+   "pov": "Daenerys Targaryen",
+   "words": 6960,
+   "file": "text/058-daenerys-v.md"
+  },
+  {
+   "n": 59,
+   "title": "Tyrion VII",
+   "pov": "Tyrion Lannister",
+   "words": 2054,
+   "file": "text/059-tyrion-vii.md"
+  },
+  {
+   "n": 60,
+   "title": "Sansa IV",
+   "pov": "Sansa Stark",
+   "words": 3440,
+   "file": "text/060-sansa-iv.md"
+  },
+  {
+   "n": 61,
+   "title": "Tyrion VIII",
+   "pov": "Tyrion Lannister",
+   "words": 8734,
+   "file": "text/061-tyrion-viii.md"
+  },
+  {
+   "n": 62,
+   "title": "Sansa V",
+   "pov": "Sansa Stark",
+   "words": 3778,
+   "file": "text/062-sansa-v.md"
+  },
+  {
+   "n": 63,
+   "title": "Jaime VII",
+   "pov": "Jaime Lannister",
+   "words": 5298,
+   "file": "text/063-jaime-vii.md"
+  },
+  {
+   "n": 64,
+   "title": "Davos VI",
+   "pov": "Davos Seaworth",
+   "words": 3857,
+   "file": "text/064-davos-vi.md"
+  },
+  {
+   "n": 65,
+   "title": "Jon VIII",
+   "pov": "Jon Snow",
+   "words": 5406,
+   "file": "text/065-jon-viii.md"
+  },
+  {
+   "n": 66,
+   "title": "Arya XII",
+   "pov": "Arya Stark",
+   "words": 4227,
+   "file": "text/066-arya-xii.md"
+  },
+  {
+   "n": 67,
+   "title": "Tyrion IX",
+   "pov": "Tyrion Lannister",
+   "words": 6648,
+   "file": "text/067-tyrion-ix.md"
+  },
+  {
+   "n": 68,
+   "title": "Jaime VIII",
+   "pov": "Jaime Lannister",
+   "words": 5381,
+   "file": "text/068-jaime-viii.md"
+  },
+  {
+   "n": 69,
+   "title": "Sansa VI",
+   "pov": "Sansa Stark",
+   "words": 7379,
+   "file": "text/069-sansa-vi.md"
+  },
+  {
+   "n": 70,
+   "title": "Jon IX",
+   "pov": "Jon Snow",
+   "words": 5060,
+   "file": "text/070-jon-ix.md"
+  },
+  {
+   "n": 71,
+   "title": "Tyrion X",
+   "pov": "Tyrion Lannister",
+   "words": 6377,
+   "file": "text/071-tyrion-x.md"
+  },
+  {
+   "n": 72,
+   "title": "Daenerys VI",
+   "pov": "Daenerys Targaryen",
+   "words": 7101,
+   "file": "text/072-daenerys-vi.md"
+  },
+  {
+   "n": 73,
+   "title": "Jaime IX",
+   "pov": "Jaime Lannister",
+   "words": 5424,
+   "file": "text/073-jaime-ix.md"
+  },
+  {
+   "n": 74,
+   "title": "Jon X",
+   "pov": "Jon Snow",
+   "words": 5814,
+   "file": "text/074-jon-x.md"
+  },
+  {
+   "n": 75,
+   "title": "Arya XIII",
+   "pov": "Arya Stark",
+   "words": 5709,
+   "file": "text/075-arya-xiii.md"
+  },
+  {
+   "n": 76,
+   "title": "Samwell IV",
+   "pov": "Samwell Tarly",
+   "words": 4103,
+   "file": "text/076-samwell-iv.md"
+  },
+  {
+   "n": 77,
+   "title": "Jon XI",
+   "pov": "Jon Snow",
+   "words": 3217,
+   "file": "text/077-jon-xi.md"
+  },
+  {
+   "n": 78,
+   "title": "Tyrion XI",
+   "pov": "Tyrion Lannister",
+   "words": 4357,
+   "file": "text/078-tyrion-xi.md"
+  },
+  {
+   "n": 79,
+   "title": "Samwell V",
+   "pov": "Samwell Tarly",
+   "words": 4679,
+   "file": "text/079-samwell-v.md"
+  },
+  {
+   "n": 80,
+   "title": "Jon XII",
+   "pov": "Jon Snow",
+   "words": 4062,
+   "file": "text/080-jon-xii.md"
+  },
+  {
+   "n": 81,
+   "title": "Sansa VII",
+   "pov": "Sansa Stark",
+   "words": 6959,
+   "file": "text/081-sansa-vii.md"
+  },
+  {
+   "n": 82,
+   "title": "Epilogue",
+   "pov": "Merrett Frey",
+   "words": 4915,
+   "file": "text/082-epilogue.md"
+  },
+  {
+   "n": 83,
+   "title": "Appendix",
+   "pov": "",
+   "words": 2830,
+   "file": "text/083-appendix.md"
+  },
+  {
+   "n": 84,
+   "title": "Other Houses Great",
+   "pov": "",
+   "words": 3642,
+   "file": "text/084-other-houses-great.md"
+  },
+  {
+   "n": 85,
+   "title": "Rebels, Rogues, And",
+   "pov": "",
+   "words": 881,
+   "file": "text/085-rebels-rogues-and.md"
+  },
+  {
+   "n": 86,
+   "title": "Acknowledgments",
+   "pov": "",
+   "words": 94,
+   "file": "text/086-acknowledgments.md"
+  }
+ ]
+}

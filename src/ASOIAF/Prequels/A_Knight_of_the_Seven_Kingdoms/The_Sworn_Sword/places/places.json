@@ -1,0 +1,171 @@
+{
+ "book": "The Sworn Sword",
+ "generatedAt": "2026-12-26T06:06:30.702Z",
+ "seats": [
+  {
+   "place": "Bitterbridge",
+   "region": "The Reach",
+   "houses": [
+    "House Caswell of Bitterbridge"
+   ]
+  },
+  {
+   "place": "Castamere",
+   "region": "The Westerlands",
+   "houses": [
+    "House Reyne of Castamere"
+   ]
+  },
+  {
+   "place": "Casterly Rock",
+   "region": "The Westerlands",
+   "houses": [
+    "House Lannister of Casterly Rock"
+   ]
+  },
+  {
+   "place": "Coldmoat (formally)",
+   "region": "The Reach",
+   "houses": [
+    "House Osgrey of Standfast"
+   ]
+  },
+  {
+   "place": "formerly Coldmoat",
+   "region": "The Reach",
+   "houses": [
+    "House Webber of Coldmoat"
+   ]
+  },
+  {
+   "place": "formerly Whitewalls",
+   "region": "The Riverlands",
+   "houses": [
+    "House Butterwell"
+   ]
+  },
+  {
+   "place": "Harrenhal",
+   "region": "The Riverlands",
+   "houses": [
+    "House Lothston of Harrenhal"
+   ]
+  },
+  {
+   "place": "Heart's Home",
+   "region": "",
+   "houses": [
+    "House Corbray of Heart's Home"
+   ]
+  },
+  {
+   "place": "Honeyholt",
+   "region": "The Reach",
+   "houses": [
+    "House Beesbury of Honeyholt"
+   ]
+  },
+  {
+   "place": "Ironoaks",
+   "region": "The Vale",
+   "houses": [
+    "House Waynwood of Ironoaks"
+   ]
+  },
+  {
+   "place": "Old Palace within Sunspear",
+   "region": "Dorne",
+   "houses": [
+    "House Nymeros Martell of Sunspear"
+   ]
+  },
+  {
+   "place": "Parchments",
+   "region": "The Stormlands",
+   "houses": [
+    "House Penrose of Parchments"
+   ]
+  },
+  {
+   "place": "Pyke",
+   "region": "Iron Islands",
+   "houses": [
+    "House Greyjoy of Pyke"
+   ]
+  },
+  {
+   "place": "Red Keep (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "Rook's Rest",
+   "region": "The Crownlands",
+   "houses": [
+    "House Staunton of Rook's Rest"
+   ]
+  },
+  {
+   "place": "Standfast",
+   "region": "The Reach",
+   "houses": [
+    "House Osgrey of Standfast"
+   ]
+  },
+  {
+   "place": "Starfall",
+   "region": "Dorne",
+   "houses": [
+    "House Dayne of Starfall"
+   ]
+  },
+  {
+   "place": "Starpike",
+   "region": "The Reach",
+   "houses": [
+    "House Peake of Starpike"
+   ]
+  },
+  {
+   "place": "Stone Hedge",
+   "region": "The Riverlands",
+   "houses": [
+    "House Bracken of Stone Hedge"
+   ]
+  },
+  {
+   "place": "Summerhall (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "Vaith",
+   "region": "Dorne",
+   "houses": [
+    "House Vaith of the Red Dunes"
+   ]
+  },
+  {
+   "place": "Whitegrove (formerly)",
+   "region": "The Reach",
+   "houses": [
+    "House Peake of Starpike"
+   ]
+  }
+ ],
+ "regions": [
+  "Dorne",
+  "Iron Islands",
+  "The Crownlands",
+  "The Reach",
+  "The Riverlands",
+  "The Stormlands",
+  "The Vale",
+  "The Westerlands"
+ ],
+ "source": "House seats/regions from An API of Ice and Fire"
+}

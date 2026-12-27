@@ -1,0 +1,27 @@
+{
+ "book": "A Game of Thrones",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — A Game of Thrones",
+   "url": "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones"
+  },
+  {
+   "label": "Wikipedia — A Game of Thrones",
+   "url": "https://en.wikipedia.org/wiki/A_Game_of_Thrones"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  },
+  {
+   "label": "History of Westeros — Valar Rereadis (agot)",
+   "url": "https://www.historyofwesteros.com/valar-rereadis/agot/"
+  }
+ ],
+ "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553103540-L.jpg?default=false"
+}

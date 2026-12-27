@@ -1,0 +1,177 @@
+{
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "sources": [
+  {
+   "name": "asoiaf.io — Chapters by Book & POV",
+   "url": "https://asoiaf.io/chapters",
+   "status": "parsed 344 rows; segmented by <h2> book headings",
+   "note": ""
+  },
+  {
+   "name": "ThronesAPI — Characters",
+   "url": "https://thronesapi.com/api/v2/Characters",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "name": "ThronesAPI — Continents",
+   "url": "https://thronesapi.com/api/v2/Continents",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "name": "jeffreylancaster/game-of-thrones — data/episodes.json",
+   "url": "https://raw.githubusercontent.com/jeffreylancaster/game-of-thrones/master/data/episodes.json",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "name": "jeffreylancaster/game-of-thrones — data/characters.json",
+   "url": "https://raw.githubusercontent.com/jeffreylancaster/game-of-thrones/master/data/characters.json",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "name": "jeffreylancaster/game-of-thrones — data/locations.json",
+   "url": "https://raw.githubusercontent.com/jeffreylancaster/game-of-thrones/master/data/locations.json",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "name": "jeffreylancaster/game-of-thrones — data/opening-locations.json",
+   "url": "https://raw.githubusercontent.com/jeffreylancaster/game-of-thrones/master/data/opening-locations.json",
+   "status": "ok",
+   "note": ""
+  },
+  {
+   "name": "Wikipedia — List of Game of Thrones episodes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Game_of_Thrones_episodes",
+   "status": "parsed 0 episode rows (matched to jeffreylancaster by title/order)",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Clash of Kings",
+   "url": "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Storm of Swords",
+   "url": "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Feast for Crows",
+   "url": "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Dream of Spring",
+   "url": "https://awoiaf.westeros.org/index.php/A_Dream_of_Spring",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — Fire & Blood",
+   "url": "https://awoiaf.westeros.org/index.php/Fire_%26_Blood",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Knight of the Seven Kingdoms",
+   "url": "https://awoiaf.westeros.org/index.php/A_Knight_of_the_Seven_Kingdoms",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Hedge Knight",
+   "url": "https://awoiaf.westeros.org/index.php/The_Hedge_Knight",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Sworn Sword",
+   "url": "https://awoiaf.westeros.org/index.php/The_Sworn_Sword",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Mystery Knight",
+   "url": "https://awoiaf.westeros.org/index.php/The_Mystery_Knight",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The World of Ice & Fire",
+   "url": "https://awoiaf.westeros.org/index.php/The_World_of_Ice_%26_Fire",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Rise of the Dragon",
+   "url": "https://awoiaf.westeros.org/index.php/The_Rise_of_the_Dragon",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "Wikipedia (extract fallback) — A Game of Thrones",
+   "url": "https://en.wikipedia.org/wiki/A_Game_of_Thrones",
+   "status": "extract fetched (fallback)",
+   "note": ""
+  },
+  {
+   "name": "Wikipedia (extract fallback) — A Dance with Dragons",
+   "url": "https://en.wikipedia.org/wiki/A_Dance_with_Dragons",
+   "status": "extract fetched (fallback)",
+   "note": ""
+  },
+  {
+   "name": "Wikipedia (extract fallback) — The Winds of Winter",
+   "url": "https://en.wikipedia.org/wiki/The_Winds_of_Winter",
+   "status": "extract fetched (fallback)",
+   "note": ""
+  },
+  {
+   "name": "Wikipedia — Fire and Blood (book)",
+   "url": "https://en.wikipedia.org/wiki/Fire_and_Blood_(book)",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "Wikipedia — The Rise of the Dragon (book)",
+   "url": "https://en.wikipedia.org/wiki/The_Rise_of_the_Dragon_(book)",
+   "status": "extract fetched",
+   "note": ""
+  },
+  {
+   "name": "History of Westeros — homepage & Valar Rereadis links",
+   "url": "https://www.historyofwesteros.com/",
+   "status": "reread links: ",
+   "note": ""
+  }
+ ],
+ "failures": [
+  {
+   "name": "An API of Ice and Fire — houses (paginated)",
+   "url": "https://anapioficeandfire.com/api/houses?page=1&pageSize=50",
+   "error": "Failed to fetch"
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Game of Thrones",
+   "url": "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones",
+   "error": "network error https://awoiaf.westeros.org/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=plain&format=json&formatversion=2&titles=A%20Game%20of%20Thrones"
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Dance with Dragons",
+   "url": "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons",
+   "error": "network error https://awoiaf.westeros.org/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=plain&format=json&formatversion=2&titles=A%20Dance%20with%20Dragons"
+  },
+  {
+   "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Winds of Winter",
+   "url": "https://awoiaf.westeros.org/index.php/The_Winds_of_Winter",
+   "error": "network error https://awoiaf.westeros.org/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=plain&format=json&formatversion=2&titles=The%20Winds%20of%20Winter"
+  }
+ ]
+}

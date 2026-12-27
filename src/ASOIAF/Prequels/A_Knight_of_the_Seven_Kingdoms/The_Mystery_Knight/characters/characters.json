@@ -1,0 +1,1286 @@
+{
+ "book": "The Mystery Knight",
+ "count": 72,
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "povFirst": 1,
+ "characters": [
+  {
+   "id": 30,
+   "name": "Addam Frey",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Frey of the Crossing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/30"
+  },
+  {
+   "id": 35,
+   "name": "Aegon Blackfyre",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In 184 AC",
+   "died": "In 196 AC, at Redgrass Field",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [
+    "House Blackfyre of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/35"
+  },
+  {
+   "id": 38,
+   "name": "Aegon I",
+   "aliases": [
+    "Aegon the Conqueror",
+    "Aegon the Dragon",
+    "Aegon the Dragonlord"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "27 BC, at Dragonstone",
+   "died": "37 AC, at Dragonstone",
+   "titles": [
+    "King of All Westeros",
+    "Shield of His People",
+    "King of the Andals, the Rhoynar and the First Men",
+    "Lord of the Seven Kingdoms",
+    "Protector of the Realm",
+    "Lord of Dragonstone"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/38"
+  },
+  {
+   "id": 41,
+   "name": "Aegon IV",
+   "aliases": [
+    "Aegon the Unworthy"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "135 AC, at King's Landing",
+   "died": "184 AC, at King's Landing",
+   "titles": [
+    "King of the Andals, the Rhoynar and the First Men",
+    "Lord of the Seven Kingdoms",
+    "Protector of the Realm"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/41"
+  },
+  {
+   "id": 46,
+   "name": "Aegon V",
+   "aliases": [
+    "Aegon the Unlikely",
+    "Aegon the Fortunate",
+    "The Prince Who Was An Eggg"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "200 AC, at King's Landing",
+   "died": "259 AC, at Summerhall",
+   "titles": [
+    "King of the Andals, the Rhoynar and the First Men",
+    "Lord of the Seven Kingdoms",
+    "Protector of the Realm"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/46"
+  },
+  {
+   "id": 47,
+   "name": "Aegor Rivers",
+   "aliases": [
+    "Bittersteel"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 172 AC",
+   "died": "In 241 AC, at the Disputed Lands",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Blackfyre of King's Landing",
+    "House Bracken of Stone Hedge"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/47"
+  },
+  {
+   "id": 50,
+   "name": "Aemon Blackfyre",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In 184 AC",
+   "died": "In 196 AC, at Redgrass Field",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [
+    "House Blackfyre of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/50"
+  },
+  {
+   "id": 54,
+   "name": "Aemon Targaryen",
+   "aliases": [
+    "Aemon Targaryen",
+    "Maester Aemon",
+    "Uncle Maester"
+   ],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In 198 AC, at King's Landing",
+   "died": "In 300 AC, at the Cinnamon Wind, off the coast of Dorne, at the Summer Sea",
+   "titles": [
+    "Maester"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/54"
+  },
+  {
+   "id": 58,
+   "name": "Aerion Targaryen",
+   "aliases": [
+    "Brightflame",
+    "Aerion the Monstrous",
+    "The Bright Prince",
+    "The Prince Who Thought He Was a Dragon"
+   ],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In or between 191 AC and 194 AC",
+   "died": "In 232 AC",
+   "titles": [
+    "Prince"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/58"
+  },
+  {
+   "id": 61,
+   "name": "Aerys I",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "or between 172 AC and 176 AC, at King's Landing",
+   "died": "221 AC",
+   "titles": [
+    "King of the Andals, the Rhoynar, and the First Men",
+    "Lord of the Seven Kingdoms",
+    "Protector of the Realm"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/61"
+  },
+  {
+   "id": 83,
+   "name": "Alyn Cockshaw",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "In 211 AC, at Whitewalls",
+   "titles": [
+    "Lord"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Blackfyre of King's Landing",
+    "House Cockshaw"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/83"
+  },
+  {
+   "id": 113,
+   "name": "Ambrose Butterwell",
+   "aliases": [
+    "Old Milkblood",
+    "The lord of cows",
+    "Lord Butterbutt"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 160 AC or 161 AC",
+   "died": "",
+   "titles": [
+    "Lord of Whitewalls",
+    "Hand of the King"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Butterwell"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/113"
+  },
+  {
+   "id": 132,
+   "name": "Arlan of Pennytree",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "In or between 149 AC and 153 AC, at Pennytree",
+   "died": "In 209 AC, at the Reach",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/132"
+  },
+  {
+   "id": 133,
+   "name": "Armond Caswell",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Lord of Bitterbridge"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Caswell of Bitterbridge"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/133"
+  },
+  {
+   "id": 161,
+   "name": "Baelor Targaryen",
+   "aliases": [
+    "Baelor Breakspear",
+    "The Hammer"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 170 AC",
+   "died": "In 209 AC, at Ashford",
+   "titles": [
+    "Prince of Dragonstone",
+    "Protector of the Realm",
+    "Hand of the King"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/161"
+  },
+  {
+   "id": 192,
+   "name": "Beron Stark",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Northmen",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Lord of Winterfell",
+    "Warden of the North"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Stark of Winterfell"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/192"
+  },
+  {
+   "id": 224,
+   "name": "Buford Bulwer",
+   "aliases": [
+    "The Old Ox"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Bulwer of Blackcrown"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/224"
+  },
+  {
+   "id": 240,
+   "name": "Clarence Charlton",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Charlton"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/240"
+  },
+  {
+   "id": 267,
+   "name": "Daemon Blackfyre",
+   "aliases": [
+    "Daemon Waters",
+    "The Black Dragon",
+    "The King Who Bore the Sword",
+    "The Pretender"
+   ],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In 170 AC, at King's Landing",
+   "died": "In 196 AC, at Redgrass Field",
+   "titles": [
+    "Ser",
+    "Protector of the Realm (claimant)"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Blackfyre of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/267"
+  },
+  {
+   "id": 268,
+   "name": "Daemon II Blackfyre",
+   "aliases": [
+    "Ser John the Fiddler",
+    "The Brown Dragon"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 188 AC or 189 AC",
+   "died": "In or between 211 AC and 219 AC",
+   "titles": [
+    "King of the Andals, the Rhoynar and the First Men (claimant)",
+    "Protector of the Realm (claimant)"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Blackfyre of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/268"
+  },
+  {
+   "id": 274,
+   "name": "Daeron II",
+   "aliases": [
+    "Daeron the Good",
+    "Daeron the Falseborn"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "153 AC, at King's Landing",
+   "died": "209 AC, at King's Landing",
+   "titles": [
+    "King of the Andals, the Rhoynar and the First Men",
+    "Lord of the Seven Kingdoms"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/274"
+  },
+  {
+   "id": 276,
+   "name": "Daeron Targaryen",
+   "aliases": [
+    "Daeron the Drunken"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 190 AC or 191 AC",
+   "died": "In or between 221 AC and 233 AC",
+   "titles": [
+    "Prince of Dragonstone",
+    "Prince of Summerhall"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/276"
+  },
+  {
+   "id": 278,
+   "name": "Dagon Greyjoy",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Ironborn",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Lord of Pyke"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Greyjoy of Pyke"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/278"
+  },
+  {
+   "id": 283,
+   "name": "Damon Lannister",
+   "aliases": [
+    "The Grey Lion"
+   ],
+   "gender": "Male",
+   "culture": "Westerman",
+   "born": "",
+   "died": "In 210 AC",
+   "titles": [
+    "Lord of Casterly Rock",
+    "Shield of Lannisport",
+    "Warden of the West"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Lannister of Casterly Rock"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/283"
+  },
+  {
+   "id": 289,
+   "name": "Danelle Lothston",
+   "aliases": [
+    "Mad Danelle"
+   ],
+   "gender": "Female",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Lady of Harrenhal"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Lothston of Harrenhal"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/289"
+  },
+  {
+   "id": 342,
+   "name": "Eden Risley",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Risley"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/342"
+  },
+  {
+   "id": 399,
+   "name": "Galtry the Green",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/399"
+  },
+  {
+   "id": 428,
+   "name": "Glendon Flowers",
+   "aliases": [
+    "Glendon Ball",
+    "The Knight of the Pussywillows",
+    "Glendon the Bastard"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 196 AC",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/428"
+  },
+  {
+   "id": 431,
+   "name": "Gormon Peake",
+   "aliases": [
+    "Gormy"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "In 211 AC, at Whitewalls",
+   "titles": [
+    "Lord of Starpike, Dunstonbury (stripped) and Whitegrove (stripped)"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Peake of Starpike"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/431"
+  },
+  {
+   "id": 464,
+   "name": "Harbert Paege",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Paege"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/464"
+  },
+  {
+   "id": 566,
+   "name": "Joffrey Caswell",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 190 AC or 191 AC",
+   "died": "",
+   "titles": [
+    "Lord of Bitterbridge"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Caswell of Bitterbridge"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/566"
+  },
+  {
+   "id": 623,
+   "name": "Leo Tyrell",
+   "aliases": [
+    "Leo Longthorn"
+   ],
+   "gender": "Male",
+   "culture": "Reach",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Lord Paramount of the Mander",
+    "Lord of Highgarden",
+    "Defender of the Marches",
+    "High Marshal of the Reach",
+    "Warden of the South"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Tyrell of Highgarden"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/623"
+  },
+  {
+   "id": 655,
+   "name": "Lucas Inchfield",
+   "aliases": [
+    "Lucas the Longinch"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "In 211 AC, at the Chequy Water",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Inchfield",
+    "House Webber of Coldmoat"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/655"
+  },
+  {
+   "id": 695,
+   "name": "Maekar I",
+   "aliases": [
+    "The Anvil"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "or between 174 AC and 178 AC, at King's Landing",
+   "died": "233 AC, at Starpike",
+   "titles": [
+    "King of the Andals, the Rhoynar and the First Men",
+    "Lord of the Seven Kingdoms",
+    "Protector of the Realm",
+    "Prince of Summerhall"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/695"
+  },
+  {
+   "id": 729,
+   "name": "Matarys Targaryen",
+   "aliases": [
+    "The Even Younger Prince"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 184 AC or later",
+   "died": "In 209 AC, at King's Landing",
+   "titles": [
+    "Prince"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/729"
+  },
+  {
+   "id": 732,
+   "name": "Maynard Plumm",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Plumm"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/732"
+  },
+  {
+   "id": 807,
+   "name": "Otho Bracken",
+   "aliases": [
+    "The Brute of Bracken"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Bracken of Stone Hedge"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/807"
+  },
+  {
+   "id": 842,
+   "name": "Quentyn Ball",
+   "aliases": [
+    "Fireball"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "At Near Redgrass Field",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Ball"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/842"
+  },
+  {
+   "id": 868,
+   "name": "Rhaegel Targaryen",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In or between 173 AC and 177 AC",
+   "died": "In 215 AC",
+   "titles": [
+    "Prince of Dragonstone"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/868"
+  },
+  {
+   "id": 921,
+   "name": "Roland Crakehall",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Crakehall of Crakehall"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/921"
+  },
+  {
+   "id": 1048,
+   "name": "Tybolt Lannister",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Westerman",
+   "born": "",
+   "died": "In 212 AC",
+   "titles": [
+    "Ser",
+    "Lord of Casterly Rock",
+    "Shield of Lannisport",
+    "Warden of the West"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Lannister of Casterly Rock"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1048"
+  },
+  {
+   "id": 1065,
+   "name": "Uthor Underleaf",
+   "aliases": [
+    "The Snail"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In or around 181 AC, 182 AC or 183 AC",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1065"
+  },
+  {
+   "id": 1067,
+   "name": "Valarr Targaryen",
+   "aliases": [
+    "The Young Prince"
+   ],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In or between 183 AC and 193 AC",
+   "died": "In 209 AC, at King's Landing",
+   "titles": [
+    "Prince",
+    "Hand of the King (possibly)"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1067"
+  },
+  {
+   "id": 1078,
+   "name": "Viserys Plumm",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 176 AC or 177 AC",
+   "died": "",
+   "titles": [
+    "Lord"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Plumm"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1078"
+  },
+  {
+   "id": 1093,
+   "name": "Walder Frey",
+   "aliases": [
+    "The Late Lord Frey",
+    "Old Frey"
+   ],
+   "gender": "Male",
+   "culture": "Rivermen",
+   "born": "In 208 AC",
+   "died": "",
+   "titles": [
+    "Lord of the Crossing"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Frey of the Crossing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1093"
+  },
+  {
+   "id": 1117,
+   "name": "Willem Wylde",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Wylde of Rain House"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1117"
+  },
+  {
+   "id": 1138,
+   "name": "Addam",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1138"
+  },
+  {
+   "id": 1167,
+   "name": "Argrave the Defiant",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "At Nunny",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Butterwell"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1167"
+  },
+  {
+   "id": 1242,
+   "name": "Brynden Rivers",
+   "aliases": [
+    "Lord Bloodraven",
+    "The three-eyed crow"
+   ],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In 175 AC, at King's Landing",
+   "died": "In 252 AC(presumed), at beyond the Wall",
+   "titles": [
+    "Ser",
+    "Hand of the King",
+    "Lord Commander of the Night's Watch"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1242"
+  },
+  {
+   "id": 1287,
+   "name": "Cosgrove",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Steward"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Butterwell"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1287"
+  },
+  {
+   "id": 1387,
+   "name": "Ferret",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1387"
+  },
+  {
+   "id": 1392,
+   "name": "Franklyn Frey",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Frey of the Crossing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1392"
+  },
+  {
+   "id": 1462,
+   "name": "Haegon Blackfyre",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Valyrian",
+   "born": "In or between 189 AC and 193 AC",
+   "died": "In 219 AC",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [
+    "House Blackfyre of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1462"
+  },
+  {
+   "id": 1538,
+   "name": "Jenny",
+   "aliases": [
+    "Penny Jenny",
+    "Redgrass Jenny"
+   ],
+   "gender": "Female",
+   "culture": "",
+   "born": "",
+   "died": "At King's Landing",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1538"
+  },
+  {
+   "id": 1589,
+   "name": "Kiera of Tyrosh",
+   "aliases": [],
+   "gender": "Female",
+   "culture": "Tyroshi",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Lady"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1589"
+  },
+  {
+   "id": 1591,
+   "name": "Kirby Pimm",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1591"
+  },
+  {
+   "id": 1598,
+   "name": "Kyle",
+   "aliases": [
+    "Cat of Misty Moor",
+    "Kyle the Cat"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1598"
+  },
+  {
+   "id": 1636,
+   "name": "Lothar",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Maester"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1636"
+  },
+  {
+   "id": 1641,
+   "name": "Lucas Nayland",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Nayland of Hag's Mire"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1641"
+  },
+  {
+   "id": 1664,
+   "name": "Mallor",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1664"
+  },
+  {
+   "id": 1694,
+   "name": "Melaquin",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Maester"
+   ],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1694"
+  },
+  {
+   "id": 1726,
+   "name": "Mortimer Boggs",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Boggs of Crackclaw Point"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1726"
+  },
+  {
+   "id": 1752,
+   "name": "Ned",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1752"
+  },
+  {
+   "id": 1823,
+   "name": "Pudding",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1823"
+  },
+  {
+   "id": 1851,
+   "name": "Rafe",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1851"
+  },
+  {
+   "id": 1889,
+   "name": "Roger of Pennytree",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "At Pennytree",
+   "died": "In 194 AC, at the Redgrass Field",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1889"
+  },
+  {
+   "id": 1966,
+   "name": "Steely Pate",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1966"
+  },
+  {
+   "id": 1983,
+   "name": "Tanselle",
+   "aliases": [
+    "Tanselle Too-Tall"
+   ],
+   "gender": "Female",
+   "culture": "Dornish",
+   "born": "",
+   "died": "",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/1983"
+  },
+  {
+   "id": 2021,
+   "name": "Tommard Heddle",
+   "aliases": [
+    "Black Tom Heddle"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "In 211 AC, at Whitewalls",
+   "titles": [
+    "Ser"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Blackfyre of King's Landing",
+    "House Butterwell",
+    "House Heddle"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/2021"
+  },
+  {
+   "id": 2054,
+   "name": "Unknown",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Westeros",
+   "born": "In 195 AC or 196 AC",
+   "died": "",
+   "titles": [
+    "Lady"
+   ],
+   "isPov": false,
+   "allegiances": [
+    "House Butterwell",
+    "House Frey of the Crossing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/2054"
+  },
+  {
+   "id": 2102,
+   "name": "Will",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "",
+   "born": "",
+   "died": "",
+   "titles": [],
+   "isPov": false,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/2102"
+  },
+  {
+   "id": 329,
+   "name": "Duncan",
+   "aliases": [
+    "Dunk",
+    "Duncan the Tall",
+    "Dunk the Lunk",
+    "Ser Giant",
+    "The Gallows Knight"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 191 AC, 192 AC or 193 AC, at King's Landing",
+   "died": "In 259 AC, at Summerhall",
+   "titles": [
+    "Ser",
+    "Lord Commander of the Kingsguard"
+   ],
+   "isPov": true,
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/329"
+  }
+ ]
+}

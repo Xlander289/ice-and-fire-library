@@ -1,0 +1,285 @@
+{
+ "book": "The Winds of Winter",
+ "status": "unpublished — confirmed POV + appearance characters only",
+ "count": 12,
+ "generatedAt": "2026-12-26T06:24:18.282Z",
+ "source": "Confirmed POV list from A Wiki of Ice and Fire (The Winds of Winter); records resolved from An API of Ice and Fire global data in src/ASOIAF/characters/",
+ "characters": [
+  {
+   "id": 1166,
+   "name": "Areo Hotah",
+   "aliases": [],
+   "gender": "Male",
+   "culture": "Norvoshi",
+   "born": "In 257 AC or before, at Norvos",
+   "died": "",
+   "titles": [
+    "Captain of the Guard at Sunspear"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Nymeros Martell of Sunspear"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1166"
+  },
+  {
+   "id": 60,
+   "name": "Aeron Greyjoy",
+   "aliases": [
+    "The Damphair",
+    "Aeron Damphair"
+   ],
+   "gender": "Male",
+   "culture": "Ironborn",
+   "born": "In or between 269 AC and 273 AC, at Pyke",
+   "died": "",
+   "titles": [
+    "Priest of the Drowned God",
+    "Captain of the Golden Storm (formerly)"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Greyjoy of Pyke"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/60"
+  },
+  {
+   "id": 130,
+   "name": "Arianne Martell",
+   "aliases": [],
+   "gender": "Female",
+   "culture": "Dornish",
+   "born": "In 276 AC, at Sunspear",
+   "died": "",
+   "titles": [
+    "Princess of Dorne"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Nymeros Martell of Sunspear"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/130"
+  },
+  {
+   "id": 148,
+   "name": "Arya Stark",
+   "aliases": [
+    "Arya Horseface",
+    "Arya Underfoot",
+    "Arry",
+    "Lumpyface",
+    "Lumpyhead",
+    "Stickboy",
+    "Weasel",
+    "Nymeria",
+    "Squan",
+    "Saltb",
+    "Cat of the Canaly",
+    "Bets",
+    "The Blind Girh",
+    "The Ugly Little Girl",
+    "Mercedenl",
+    "Mercye"
+   ],
+   "gender": "Female",
+   "culture": "Northmen",
+   "born": "In 289 AC, at Winterfell",
+   "died": "",
+   "titles": [
+    "Princess"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Stark of Winterfell"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/148"
+  },
+  {
+   "id": 150,
+   "name": "Asha Greyjoy",
+   "aliases": [
+    "Esgred",
+    "The Kraken's Daughter"
+   ],
+   "gender": "Female",
+   "culture": "Ironborn",
+   "born": "In 275 AC or 276 AC, at Pyke",
+   "died": "",
+   "titles": [
+    "Princess",
+    "Captain of the Black Wind",
+    "Conqueror of Deepwood Motte"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Greyjoy of Pyke",
+    "House Ironmaker"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/150"
+  },
+  {
+   "id": 168,
+   "name": "Barristan Selmy",
+   "aliases": [
+    "Barristan the Bold",
+    "Arstan Whitebeard",
+    "Ser Grandfather",
+    "Barristan the Old",
+    "Old Ser"
+   ],
+   "gender": "Male",
+   "culture": "Westeros",
+   "born": "In 237 AC",
+   "died": "",
+   "titles": [
+    "Ser",
+    "Hand of the Queen"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Selmy of Harvest Hall",
+    "House Targaryen of King's Landing"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/168"
+  },
+  {
+   "id": 238,
+   "name": "Cersei Lannister",
+   "aliases": [
+    "Brotherfucker",
+    "The bitch queen"
+   ],
+   "gender": "Female",
+   "culture": "Westerman",
+   "born": "In 266 AC, at Casterly Rock",
+   "died": "",
+   "titles": [
+    "Light of the West",
+    "Queen Dowager",
+    "Protector of the Realm",
+    "Lady of Casterly Rock",
+    "Queen Regent"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Lannister of Casterly Rock"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/238"
+  },
+  {
+   "id": 957,
+   "name": "Sansa Stark",
+   "aliases": [
+    "Little bird",
+    "Alayne Stone",
+    "Jonquil"
+   ],
+   "gender": "Female",
+   "culture": "Northmen",
+   "born": "In 286 AC, at Winterfell",
+   "died": "",
+   "titles": [
+    "Princess"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Baelish of Harrenhal",
+    "House Stark of Winterfell"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/957"
+  },
+  {
+   "id": 1022,
+   "name": "Theon Greyjoy",
+   "aliases": [
+    "Prince of Fools",
+    "Theon Turncloak",
+    "Reek",
+    "Theon Kinslayer"
+   ],
+   "gender": "Male",
+   "culture": "Ironborn",
+   "born": "In 278 AC or 279 AC, at Pyke",
+   "died": "",
+   "titles": [
+    "Prince of Winterfell",
+    "Captain of Sea Bitch",
+    "Lord of the Iron Islands (by law of the green lands)"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Greyjoy of Pyke"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1022"
+  },
+  {
+   "id": 1052,
+   "name": "Tyrion Lannister",
+   "aliases": [
+    "The Imp",
+    "Halfman",
+    "The boyman",
+    "Giant of Lannister",
+    "Lord Tywin's Doom",
+    "Lord Tywin's Bane",
+    "Yollo",
+    "Hugor Hill",
+    "No-Nose",
+    "Freak",
+    "Dwarf"
+   ],
+   "gender": "Male",
+   "culture": "",
+   "born": "In 273 AC, at Casterly Rock",
+   "died": "",
+   "titles": [
+    "Acting Hand of the King (former)",
+    "Master of Coin (former)"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Lannister of Casterly Rock"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1052"
+  },
+  {
+   "id": 1074,
+   "name": "Victarion Greyjoy",
+   "aliases": [
+    "The Iron Captain"
+   ],
+   "gender": "Male",
+   "culture": "Ironborn",
+   "born": "In 268 AC or before, at Pyke",
+   "died": "",
+   "titles": [
+    "Lord Captain of the Iron Fleet",
+    "Master of the Iron Victory"
+   ],
+   "isPov": true,
+   "allegiances": [
+    "House Greyjoy of Pyke"
+   ],
+   "api": "https://anapioficeandfire.com/api/characters/1074"
+  },
+  {
+   "id": 213,
+   "name": "Brandon Stark",
+   "aliases": [
+    "Brandon the Shipwright"
+   ],
+   "gender": "Male",
+   "culture": "Northmen",
+   "born": "",
+   "died": "",
+   "titles": [
+    "King in the North",
+    "Lord of Winterfell"
+   ],
+   "isPov": false,
+   "appearanceNote": "Confirmed by Martin to appear in The Winds of Winter; not confirmed as a POV character. Record name in An API of Ice and Fire: Brandon Stark.",
+   "allegiances": [],
+   "api": "https://anapioficeandfire.com/api/characters/213"
+  }
+ ]
+}

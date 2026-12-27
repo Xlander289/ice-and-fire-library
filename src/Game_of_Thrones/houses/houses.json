@@ -1,0 +1,270 @@
+{
+ "generatedAt": "2026-12-26T06:06:30.702Z",
+ "count": 34,
+ "houses": [
+  {
+   "name": "House Stark",
+   "tvCharacters": [
+    "Jon Snow",
+    "Arya Stark",
+    "Sansa Stark",
+    "Brandon Stark",
+    "Ned Stark",
+    "Catelyn Stark",
+    "Rob Stark"
+   ],
+   "count": 7
+  },
+  {
+   "name": "Stark",
+   "tvCharacters": [
+    "Rickon Stark",
+    "Talisa Stark",
+    "Hodor"
+   ],
+   "count": 3
+  },
+  {
+   "name": "Baratheon",
+   "tvCharacters": [
+    "Tommen Baratheon",
+    "Gendry Baratheon",
+    "Robert Baratheon"
+   ],
+   "count": 3
+  },
+  {
+   "name": "House Targaryen",
+   "tvCharacters": [
+    "Daenerys Targaryen",
+    "Khal Drogo"
+   ],
+   "count": 2
+  },
+  {
+   "name": "House Baratheon",
+   "tvCharacters": [
+    "Robert Baratheon",
+    "Stannis Baratheon"
+   ],
+   "count": 2
+  },
+  {
+   "name": "House Lannister",
+   "tvCharacters": [
+    "Jamie Lannister",
+    "Cersei Lannister"
+   ],
+   "count": 2
+  },
+  {
+   "name": "House Lanister",
+   "tvCharacters": [
+    "Joffrey Baratheon",
+    "Tyrion Lannister"
+   ],
+   "count": 2
+  },
+  {
+   "name": "Unknown",
+   "tvCharacters": [
+    "Varys",
+    "Pycelle"
+   ],
+   "count": 2
+  },
+  {
+   "name": "Free Folk",
+   "tvCharacters": [
+    "Ygritte",
+    "Tormund Giantsbane"
+   ],
+   "count": 2
+  },
+  {
+   "name": "Bolton",
+   "tvCharacters": [
+    "Roose Bolton",
+    "Ramsey Bolton"
+   ],
+   "count": 2
+  },
+  {
+   "name": "Mormont",
+   "tvCharacters": [
+    "Jorah Mormont",
+    "Jeor Mormont"
+   ],
+   "count": 2
+  },
+  {
+   "name": "Greyjoy",
+   "tvCharacters": [
+    "Yara Greyjoy",
+    "Euron Greyjoy"
+   ],
+   "count": 2
+  },
+  {
+   "name": "House Tarly",
+   "tvCharacters": [
+    "Samwell Tarly"
+   ],
+   "count": 1
+  },
+  {
+   "name": "House Greyjoy",
+   "tvCharacters": [
+    "Theon Greyjoy"
+   ],
+   "count": 1
+  },
+  {
+   "name": "House Clegane",
+   "tvCharacters": [
+    "The Hound"
+   ],
+   "count": 1,
+   "words": "",
+   "region": "The Westerlands",
+   "coatOfArms": "Three dogs on a yellow field(Or, three dogs courant in pale sable)",
+   "seats": [
+    "Clegane's Keep"
+   ]
+  },
+  {
+   "name": "House Baelish",
+   "tvCharacters": [
+    "Petyr Baelish"
+   ],
+   "count": 1
+  },
+  {
+   "name": "House Seaworth",
+   "tvCharacters": [
+    "Davos Seaworth"
+   ],
+   "count": 1
+  },
+  {
+   "name": "House Tyrell",
+   "tvCharacters": [
+    "Margaery Tyrell"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Tarth",
+   "tvCharacters": [
+    "Brienne of Tarth"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Naathi",
+   "tvCharacters": [
+    "Missandei"
+   ],
+   "count": 1
+  },
+  {
+   "name": "None",
+   "tvCharacters": [
+    "Gilly"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Targaryan",
+   "tvCharacters": [
+    "Viserys Targaryn"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Naharis",
+   "tvCharacters": [
+    "Daario"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Lorathi",
+   "tvCharacters": [
+    "Shae"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Sparrow",
+   "tvCharacters": [
+    "The High Sparrow"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Viper",
+   "tvCharacters": [
+    "Oberyn Martell"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Unkown",
+   "tvCharacters": [
+    "Melisandre"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Lorath",
+   "tvCharacters": [
+    "Jaqen H'ghar"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Lannister",
+   "tvCharacters": [
+    "Tywin Lannister"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Sand",
+   "tvCharacters": [
+    "Ellaria Sand"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Worm",
+   "tvCharacters": [
+    "Grey Worm"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Tyrell",
+   "tvCharacters": [
+    "Olenna Tyrell"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Qyburn",
+   "tvCharacters": [
+    "Qyburn"
+   ],
+   "count": 1
+  },
+  {
+   "name": "Bronn",
+   "tvCharacters": [
+    "Lord Bronn"
+   ],
+   "count": 1
+  }
+ ],
+ "source": "ThronesAPI family + An API of Ice and Fire house records (matched by name)"
+}

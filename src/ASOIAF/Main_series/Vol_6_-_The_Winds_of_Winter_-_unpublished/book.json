@@ -1,0 +1,125 @@
+{
+  "volume": 6,
+  "plannedName": "The Winds of Winter",
+  "status": "unpublished",
+  "authors": [
+    "George R. R. Martin"
+  ],
+  "series": "A Song of Ice and Fire",
+  "predecessor": "A Dance with Dragons",
+  "note": "Unpublished sixth novel. No complete published text exists (no ISBN/pages/release date). Martin has confirmed 11 POV characters and released/read 11 preview chapters so far — those are listed in chapters/ and characters/ in this folder. Bibliographic/summary data only; preview chapter texts are copyrighted and linked, not reproduced.",
+  "wiki": "The Winds of Winter is the forthcoming sixth novel in the award-winning epic fantasy series A Song of Ice and Fire by George R. R. Martin. It will take place after the concurrent fourth and fifth books in the series, A Feast for Crows (2005) and A Dance with Dragons (2011).\n\n\nPlot\nThe previous installment, A Dance with Dragons covers less story than Martin intended, omitting at least one planned large battle sequence and leaving several character threads ending in cliff-hangers. Martin intends to resolve these cliffhangers \"very early\" in The Winds of Winter, saying, \"I'm going to open with the two big battles that I was building up to, the battle in the ice and the battle at Meereen—the battle of Slaver's Bay. And then take it from there.\"\nMartin confirmed in March 2012 that the final two novels will take readers further north than any of the previous books: \"What lies really north in my books—we haven't explored that yet, but we will in the last two books.\" He added, \"you're definitely going to see more of the Others\". Martin would not comment on Jon Snow's cliffhanger fate after A Dance with Dragons.\nOn his website, in 2013, Martin published an Arianne chapter wherein she heads for Griffin's Roost to see the young boy who is calling himself Aegon. Victarion's chapter will take off \"five minutes\" after A Dance with Dragons, taking place on the eve of the Iron Islanders' surprise attack on the cities in Slaver's Bay. Mago, who was killed in the first season of Game of Thrones television series, will be a recurring character in the sixth book. A sample chapter on Martin's website is written from Theon Greyjoy's viewpoint and shows his interactions with Stannis Baratheon as they are camped in the snow on his march to Winterfell. In March 2014, Martin published the chapte",
+  "wikiUrl": "https://awoiaf.westeros.org/index.php/The_Winds_of_Winter",
+  "characterCount": 12,
+  "povCharacters": [
+    {
+      "id": 1166,
+      "name": "Areo Hotah"
+    },
+    {
+      "id": 60,
+      "name": "Aeron Greyjoy"
+    },
+    {
+      "id": 130,
+      "name": "Arianne Martell"
+    },
+    {
+      "id": 148,
+      "name": "Arya Stark"
+    },
+    {
+      "id": 150,
+      "name": "Asha Greyjoy"
+    },
+    {
+      "id": 168,
+      "name": "Barristan Selmy"
+    },
+    {
+      "id": 238,
+      "name": "Cersei Lannister"
+    },
+    {
+      "id": 957,
+      "name": "Sansa Stark"
+    },
+    {
+      "id": 1022,
+      "name": "Theon Greyjoy"
+    },
+    {
+      "id": 1052,
+      "name": "Tyrion Lannister"
+    },
+    {
+      "id": 1074,
+      "name": "Victarion Greyjoy"
+    }
+  ],
+  "confirmedPovCharacters": [
+    "Areo Hotah",
+    "Aeron Greyjoy",
+    "Arianne Martell",
+    "Arya Stark",
+    "Asha Greyjoy",
+    "Barristan Selmy",
+    "Cersei Lannister",
+    "Sansa Stark",
+    "Theon Greyjoy",
+    "Tyrion Lannister",
+    "Victarion Greyjoy"
+  ],
+  "confirmedAppearances": [
+    "Bran Stark"
+  ],
+  "previewChapterCount": 11,
+  "previewChapters": [
+    {
+      "title": "Theon I",
+      "pov": "Theon Greyjoy"
+    },
+    {
+      "title": "Victarion I",
+      "pov": "Victarion Greyjoy"
+    },
+    {
+      "title": "Tyrion I",
+      "pov": "Tyrion Lannister"
+    },
+    {
+      "title": "Arianne I",
+      "pov": "Arianne Martell"
+    },
+    {
+      "title": "Barristan I",
+      "pov": "Barristan Selmy"
+    },
+    {
+      "title": "Barristan II",
+      "pov": "Barristan Selmy"
+    },
+    {
+      "title": "Tyrion II",
+      "pov": "Tyrion Lannister"
+    },
+    {
+      "title": "Mercy",
+      "pov": "Arya Stark"
+    },
+    {
+      "title": "Alayne I",
+      "pov": "Sansa Stark"
+    },
+    {
+      "title": "Arianne II",
+      "pov": "Arianne Martell"
+    },
+    {
+      "title": "The Forsaken",
+      "pov": "Aeron Greyjoy"
+    }
+  ],
+  "publishedChapterCount": 0,
+  "coverLocal": "src/assets/covers/vol-6.jpg"
+}

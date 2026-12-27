@@ -1,0 +1,500 @@
+{
+  "generatedAt": "2026-12-26T06:04:03.258Z",
+  "asoiaf": {
+    "mainSeries": [
+      {
+        "volume": 1,
+        "title": "A Game of Thrones",
+        "folder": "ASOIAF/Main_series/Vol_1_-_A_Game_of_Thrones",
+        "bookJson": "ASOIAF/Main_series/Vol_1_-_A_Game_of_Thrones/book.json",
+        "chapters": 73,
+        "characters": 443,
+        "houses": 103,
+        "released": "1996-08-01",
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553103540-L.jpg?default=false",
+        "coverLocal": "src/assets/covers/vol-1.jpg"
+      },
+      {
+        "volume": 2,
+        "title": "A Clash of Kings",
+        "folder": "ASOIAF/Main_series/Vol_2_-_A_Clash_of_Kings",
+        "bookJson": "ASOIAF/Main_series/Vol_2_-_A_Clash_of_Kings/book.json",
+        "chapters": 70,
+        "characters": 788,
+        "houses": 151,
+        "released": "1999-02-02",
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553108033-L.jpg?default=false",
+        "coverLocal": "src/assets/covers/vol-2.jpg"
+      },
+      {
+        "volume": 3,
+        "title": "A Storm of Swords",
+        "folder": "ASOIAF/Main_series/Vol_3_-_A_Storm_of_Swords",
+        "bookJson": "ASOIAF/Main_series/Vol_3_-_A_Storm_of_Swords/book.json",
+        "chapters": 82,
+        "characters": 1033,
+        "houses": 191,
+        "released": "2000-10-31",
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553106633-L.jpg?default=false",
+        "coverLocal": "src/assets/covers/vol-3.jpg"
+      },
+      {
+        "volume": 4,
+        "title": "A Feast for Crows",
+        "folder": "ASOIAF/Main_series/Vol_4_-_A_Feast_for_Crows",
+        "bookJson": "ASOIAF/Main_series/Vol_4_-_A_Feast_for_Crows/book.json",
+        "chapters": 46,
+        "characters": 1253,
+        "houses": 247,
+        "released": "2005-11-08",
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553801507-L.jpg?default=false",
+        "coverLocal": "src/assets/covers/vol-4.jpg"
+      },
+      {
+        "volume": 5,
+        "title": "A Dance with Dragons",
+        "folder": "ASOIAF/Main_series/Vol_5_-_A_Dance_with_Dragons",
+        "bookJson": "ASOIAF/Main_series/Vol_5_-_A_Dance_with_Dragons/book.json",
+        "chapters": 73,
+        "characters": 879,
+        "houses": 213,
+        "released": "2011-07-12",
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553801477-L.jpg?default=false",
+        "coverLocal": "src/assets/covers/vol-5.jpg"
+      },
+      {
+        "volume": 6,
+        "title": "The Winds of Winter",
+        "status": "unpublished",
+        "folder": "ASOIAF/Main_series/Vol_6_-_The_Winds_of_Winter_-_unpublished",
+        "chapters": 11,
+        "characters": 12,
+        "houses": 8,
+        "previewChapters": 11,
+        "publishedChapters": 0,
+        "coverLocal": "src/assets/covers/vol-6.jpg"
+      },
+      {
+        "volume": 7,
+        "title": "A Dream of Spring",
+        "status": "planned, concluding volume",
+        "folder": "ASOIAF/Main_series/Vol_7_-_A_Dream_of_Spring_-_planned",
+        "chapters": 0,
+        "characters": 0,
+        "houses": 0,
+        "coverLocal": "src/assets/covers/vol-7.jpg"
+      }
+    ],
+    "prequels": [
+      {
+        "title": "Fire & Blood",
+        "folder": "ASOIAF/Prequels/Fire_and_Blood",
+        "characters": 76,
+        "coverLocal": "src/assets/covers/fire-blood.jpg"
+      },
+      {
+        "title": "A Knight of the Seven Kingdoms",
+        "folder": "ASOIAF/Prequels/A_Knight_of_the_Seven_Kingdoms",
+        "characters": 159,
+        "coverLocal": "src/assets/covers/a-knight-of-the-seven-kingdoms.jpg"
+      }
+    ],
+    "companions": [
+      {
+        "title": "The World of Ice & Fire",
+        "folder": "ASOIAF/The_World_of_Ice_and_Fire",
+        "characters": 265,
+        "coverLocal": "src/assets/covers/the-world-of-ice-fire.jpg"
+      },
+      {
+        "title": "The Rise of the Dragon",
+        "folder": "ASOIAF/The_Rise_of_the_Dragon",
+        "characters": 76,
+        "coverLocal": "src/assets/covers/the-rise-of-the-dragon.jpg"
+      }
+    ]
+  },
+  "gameOfThrones": {
+    "seasons": [
+      {
+        "season": 1,
+        "folder": "Game_of_Thrones/Seasons/Season_1",
+        "episodes": 10,
+        "basedOn": "A Game of Thrones",
+        "titles": [
+          "Winter Is Coming",
+          "The Kingsroad",
+          "Lord Snow",
+          "Cripples, Bastards, and Broken Things",
+          "The Wolf and the Lion",
+          "A Golden Crown",
+          "You Win or You Die",
+          "The Pointy End",
+          "Baelor",
+          "Fire and Blood"
+        ]
+      },
+      {
+        "season": 2,
+        "folder": "Game_of_Thrones/Seasons/Season_2",
+        "episodes": 10,
+        "basedOn": "A Clash of Kings",
+        "titles": [
+          "The North Remembers",
+          "The Night Lands",
+          "What Is Dead May Never Die",
+          "Garden of Bones",
+          "The Ghost of Harrenhal",
+          "The Old Gods and the New",
+          "A Man Without Honor",
+          "The Prince of Winterfell",
+          "Blackwater",
+          "Valar Morghulis"
+        ]
+      },
+      {
+        "season": 3,
+        "folder": "Game_of_Thrones/Seasons/Season_3",
+        "episodes": 10,
+        "basedOn": "A Storm of Swords (first part)",
+        "titles": [
+          "Valar Dohaeris",
+          "Dark Wings, Dark Words",
+          "Walk of Punishment",
+          "And Now His Watch Is Ended",
+          "Kissed by Fire",
+          "The Climb",
+          "The Bear and the Maiden Fair",
+          "Second Sons",
+          "The Rains of Castamere",
+          "Mhysa"
+        ]
+      },
+      {
+        "season": 4,
+        "folder": "Game_of_Thrones/Seasons/Season_4",
+        "episodes": 10,
+        "basedOn": "A Storm of Swords (conclusion) / A Feast for Crows & A Dance with Dragons (beginnings)",
+        "titles": [
+          "Two Swords",
+          "The Lion and the Rose",
+          "Breaker of Chains",
+          "Oathkeeper",
+          "First of His Name",
+          "The Laws of Gods and Men",
+          "Mockingbird",
+          "The Mountain and the Viper",
+          "The Watchers on the Wall",
+          "The Children"
+        ]
+      },
+      {
+        "season": 5,
+        "folder": "Game_of_Thrones/Seasons/Season_5",
+        "episodes": 10,
+        "basedOn": "A Feast for Crows & A Dance with Dragons (interwoven)",
+        "titles": [
+          "The Wars to Come",
+          "The House of Black and White",
+          "High Sparrow",
+          "Sons of the Harpy",
+          "Kill the Boy",
+          "Unbowed, Unbent, Unbroken",
+          "The Gift",
+          "Hardhome",
+          "The Dance of Dragons",
+          "Mother's Mercy"
+        ]
+      },
+      {
+        "season": 6,
+        "folder": "Game_of_Thrones/Seasons/Season_6",
+        "episodes": 10,
+        "basedOn": "Material beyond the published books (draws on announced The Winds of Winter material)",
+        "titles": [
+          "The Red Woman",
+          "Home",
+          "Oathbreaker",
+          "Book of the Stranger",
+          "The Door",
+          "Blood of My Blood",
+          "The Broken Man",
+          "No One",
+          "Battle of the Bastards",
+          "The Winds of Winter"
+        ]
+      },
+      {
+        "season": 7,
+        "folder": "Game_of_Thrones/Seasons/Season_7",
+        "episodes": 7,
+        "basedOn": "Beyond the published books (show-only continuation)",
+        "titles": [
+          "Dragonstone",
+          "Stormborn",
+          "The Queen's Justice",
+          "The Spoils of War",
+          "Eastwatch",
+          "Beyond the Wall",
+          "The Dragon and the Wolf"
+        ]
+      },
+      {
+        "season": 8,
+        "folder": "Game_of_Thrones/Seasons/Season_8",
+        "episodes": 6,
+        "basedOn": "Beyond the published books (show-only conclusion)",
+        "titles": [
+          "Winterfell",
+          "A Knight of the Seven Kingdoms",
+          "The Long Night",
+          "The Last of the Starks",
+          "The Bells",
+          "The Iron Throne"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "An API of Ice and Fire — books",
+      "url": "https://anapioficeandfire.com/api/books?page=1&pageSize=50",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "name": "An API of Ice and Fire — characters (paginated)",
+      "url": "https://anapioficeandfire.com/api/characters?page=1&pageSize=50",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "name": "asoiaf.io — Chapters by Book & POV",
+      "url": "https://asoiaf.io/chapters",
+      "status": "parsed 344 rows; segmented by <h2> book headings",
+      "note": ""
+    },
+    {
+      "name": "ThronesAPI — Characters",
+      "url": "https://thronesapi.com/api/v2/Characters",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "name": "ThronesAPI — Continents",
+      "url": "https://thronesapi.com/api/v2/Continents",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "name": "jeffreylancaster/game-of-thrones — data/episodes.json",
+      "url": "https://raw.githubusercontent.com/jeffreylancaster/game-of-thrones/master/data/episodes.json",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "name": "jeffreylancaster/game-of-thrones — data/characters.json",
+      "url": "https://raw.githubusercontent.com/jeffreylancaster/game-of-thrones/master/data/characters.json",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "name": "jeffreylancaster/game-of-thrones — data/locations.json",
+      "url": "https://raw.githubusercontent.com/jeffreylancaster/game-of-thrones/master/data/locations.json",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "name": "jeffreylancaster/game-of-thrones — data/opening-locations.json",
+      "url": "https://raw.githubusercontent.com/jeffreylancaster/game-of-thrones/master/data/opening-locations.json",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "name": "Wikipedia — List of Game of Thrones episodes",
+      "url": "https://en.wikipedia.org/wiki/List_of_Game_of_Thrones_episodes",
+      "status": "parsed 0 episode rows (matched to jeffreylancaster by title/order)",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Clash of Kings",
+      "url": "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Storm of Swords",
+      "url": "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Feast for Crows",
+      "url": "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Dream of Spring",
+      "url": "https://awoiaf.westeros.org/index.php/A_Dream_of_Spring",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — Fire & Blood",
+      "url": "https://awoiaf.westeros.org/index.php/Fire_%26_Blood",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Knight of the Seven Kingdoms",
+      "url": "https://awoiaf.westeros.org/index.php/A_Knight_of_the_Seven_Kingdoms",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Hedge Knight",
+      "url": "https://awoiaf.westeros.org/index.php/The_Hedge_Knight",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Sworn Sword",
+      "url": "https://awoiaf.westeros.org/index.php/The_Sworn_Sword",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Mystery Knight",
+      "url": "https://awoiaf.westeros.org/index.php/The_Mystery_Knight",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The World of Ice & Fire",
+      "url": "https://awoiaf.westeros.org/index.php/The_World_of_Ice_%26_Fire",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Rise of the Dragon",
+      "url": "https://awoiaf.westeros.org/index.php/The_Rise_of_the_Dragon",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "Wikipedia (extract fallback) — A Game of Thrones",
+      "url": "https://en.wikipedia.org/wiki/A_Game_of_Thrones",
+      "status": "extract fetched (fallback)",
+      "note": ""
+    },
+    {
+      "name": "Wikipedia (extract fallback) — A Dance with Dragons",
+      "url": "https://en.wikipedia.org/wiki/A_Dance_with_Dragons",
+      "status": "extract fetched (fallback)",
+      "note": ""
+    },
+    {
+      "name": "Wikipedia (extract fallback) — The Winds of Winter",
+      "url": "https://en.wikipedia.org/wiki/The_Winds_of_Winter",
+      "status": "extract fetched (fallback)",
+      "note": ""
+    },
+    {
+      "name": "Wikipedia — Fire and Blood (book)",
+      "url": "https://en.wikipedia.org/wiki/Fire_and_Blood_(book)",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "Wikipedia — The Rise of the Dragon (book)",
+      "url": "https://en.wikipedia.org/wiki/The_Rise_of_the_Dragon_(book)",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "gameofthrones.fandom.com — Season 1 extract",
+      "url": "https://gameofthrones.fandom.com/wiki/Season_1",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "gameofthrones.fandom.com — Season 2 extract",
+      "url": "https://gameofthrones.fandom.com/wiki/Season_2",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "gameofthrones.fandom.com — Season 3 extract",
+      "url": "https://gameofthrones.fandom.com/wiki/Season_3",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "gameofthrones.fandom.com — Season 4 extract",
+      "url": "https://gameofthrones.fandom.com/wiki/Season_4",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "gameofthrones.fandom.com — Season 5 extract",
+      "url": "https://gameofthrones.fandom.com/wiki/Season_5",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "gameofthrones.fandom.com — Season 6 extract",
+      "url": "https://gameofthrones.fandom.com/wiki/Season_6",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "gameofthrones.fandom.com — Season 7 extract",
+      "url": "https://gameofthrones.fandom.com/wiki/Season_7",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "gameofthrones.fandom.com — Season 8 extract",
+      "url": "https://gameofthrones.fandom.com/wiki/Season_8",
+      "status": "extract fetched",
+      "note": ""
+    },
+    {
+      "name": "History of Westeros — homepage & Valar Rereadis links",
+      "url": "https://www.historyofwesteros.com/",
+      "status": "reread links: ",
+      "note": ""
+    },
+    {
+      "name": "Repair pass — houses complete (444) via proxy; vol1/vol5/vol6 summaries from earlier AWOIAF fetches",
+      "url": "https://anapioficeandfire.com/api/houses?page=5&pageSize=50",
+      "status": "repaired 2026-12-26T06:06:30.702Z",
+      "note": ""
+    },
+    {
+      "name": "A Wiki of Ice and Fire — The Winds of Winter (Vol 6 fix: confirmed POVs & preview chapters)",
+      "url": "https://awoiaf.westeros.org/index.php/The_Winds_of_Winter",
+      "status": "extract re-fetched 2026-12-26T06:24:18.282Z",
+      "note": "Vol 6 previously had 0 chapters/characters; now lists 11 confirmed POVs, 11 preview chapters, 12 resolved characters, 8 houses."
+    }
+  ],
+  "failures": [
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Game of Thrones",
+      "url": "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones",
+      "error": "network error https://awoiaf.westeros.org/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=plain&format=json&formatversion=2&titles=A%20Game%20of%20Thrones"
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — A Dance with Dragons",
+      "url": "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons",
+      "error": "network error https://awoiaf.westeros.org/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=plain&format=json&formatversion=2&titles=A%20Dance%20with%20Dragons"
+    },
+    {
+      "name": "A Wiki of Ice and Fire (awoiaf.westeros.org) — The Winds of Winter",
+      "url": "https://awoiaf.westeros.org/index.php/The_Winds_of_Winter",
+      "error": "network error https://awoiaf.westeros.org/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=plain&format=json&formatversion=2&titles=The%20Winds%20of%20Winter"
+    }
+  ],
+  "notes": "Data provenance is recorded in the Sources list above. No copyrighted book text, episode video or subtitle files are included — only metadata, chapter/episode lists, character/house data and short wiki summaries, with links to the original sources."
+}

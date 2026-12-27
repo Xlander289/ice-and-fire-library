@@ -1,0 +1,120 @@
+{
+ "book": "The Rogue Prince",
+ "generatedAt": "2026-12-26T06:06:30.702Z",
+ "seats": [
+  {
+   "place": "Casterly Rock",
+   "region": "The Westerlands",
+   "houses": [
+    "House Lannister of Casterly Rock"
+   ]
+  },
+  {
+   "place": "Gates of the Moon (winter)",
+   "region": "The Vale",
+   "houses": [
+    "House Arryn of the Eyrie"
+   ]
+  },
+  {
+   "place": "Harrenhal",
+   "region": "The Riverlands",
+   "houses": [
+    "House Strong of Harrenhal"
+   ]
+  },
+  {
+   "place": "Heart's Home",
+   "region": "",
+   "houses": [
+    "House Corbray of Heart's Home"
+   ]
+  },
+  {
+   "place": "High Tide or Driftmark",
+   "region": "The Crownlands",
+   "houses": [
+    "House Velaryon of Driftmark"
+   ]
+  },
+  {
+   "place": "Oldtown",
+   "region": "The Reach",
+   "houses": [
+    "House Hightower of the Hightower"
+   ]
+  },
+  {
+   "place": "Red Keep (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "Runestone",
+   "region": "The Vale",
+   "houses": [
+    "House Royce of Runestone"
+   ]
+  },
+  {
+   "place": "Seagard",
+   "region": "The Riverlands",
+   "houses": [
+    "House Mallister of Seagard"
+   ]
+  },
+  {
+   "place": "Stonehelm",
+   "region": "The Stormlands",
+   "houses": [
+    "House Swann of Stonehelm"
+   ]
+  },
+  {
+   "place": "Summerhall (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "The Arbor",
+   "region": "The Reach",
+   "houses": [
+    "House Redwyne of the Arbor"
+   ]
+  },
+  {
+   "place": "The Crag",
+   "region": "The Westerlands",
+   "houses": [
+    "House Westerling of the Crag"
+   ]
+  },
+  {
+   "place": "The Eyrie (summer)",
+   "region": "The Vale",
+   "houses": [
+    "House Arryn of the Eyrie"
+   ]
+  },
+  {
+   "place": "The Hightower",
+   "region": "The Reach",
+   "houses": [
+    "House Hightower of the Hightower"
+   ]
+  }
+ ],
+ "regions": [
+  "The Crownlands",
+  "The Reach",
+  "The Riverlands",
+  "The Stormlands",
+  "The Vale",
+  "The Westerlands"
+ ],
+ "source": "House seats/regions from An API of Ice and Fire"
+}

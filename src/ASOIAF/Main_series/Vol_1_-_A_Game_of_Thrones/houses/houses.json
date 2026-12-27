@@ -1,0 +1,3025 @@
+{
+ "book": "A Game of Thrones",
+ "count": 103,
+ "generatedAt": "2026-12-26T06:06:30.702Z",
+ "houses": [
+  {
+   "id": 362,
+   "name": "House Stark of Winterfell",
+   "region": "The North",
+   "coatOfArms": "A running grey direwolf, on an ice-white field",
+   "words": "Winter is Coming",
+   "titles": [
+    "King in the North",
+    "Lord of Winterfell",
+    "Warden of the North",
+    "King of the Trident"
+   ],
+   "seats": [
+    "Scattered (formerly Winterfell)"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "Age of Heroes",
+   "diedOut": "",
+   "ancestralWeapons": [
+    "Ice"
+   ],
+   "cadetBranches": [
+    170,
+    215
+   ],
+   "swornMemberCount": 88,
+   "api": "https://anapioficeandfire.com/api/houses/362",
+   "charactersInBook": 43
+  },
+  {
+   "id": 229,
+   "name": "House Lannister of Casterly Rock",
+   "region": "The Westerlands",
+   "coatOfArms": "A gold lion, on a crimson field(Gules, a lion or)",
+   "words": "Hear Me Roar!",
+   "titles": [
+    "King of the Rock (formerly)",
+    "Lord of Casterly Rock",
+    "Shield of Lannisport",
+    "Warden of the West"
+   ],
+   "seats": [
+    "Casterly Rock"
+   ],
+   "currentLord": {
+    "id": 238,
+    "name": "Cersei Lannister"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "Age of Heroes",
+   "diedOut": "",
+   "ancestralWeapons": [
+    "Brightroar"
+   ],
+   "cadetBranches": [
+    228,
+    230,
+    231,
+    232,
+    233
+   ],
+   "swornMemberCount": 79,
+   "api": "https://anapioficeandfire.com/api/houses/229",
+   "charactersInBook": 34
+  },
+  {
+   "id": 378,
+   "name": "House Targaryen of King's Landing",
+   "region": "The Crownlands",
+   "coatOfArms": "Sable, a dragon thrice-headed gules",
+   "words": "Fire and Blood",
+   "titles": [
+    "King of the Andals, the Rhoynar and the First Men",
+    "Lord of the Seven Kingdoms",
+    "Prince of Summerhall"
+   ],
+   "seats": [
+    "Red Keep (formerly)",
+    "Summerhall (formerly)"
+   ],
+   "currentLord": {
+    "id": 1303,
+    "name": "Daenerys Targaryen"
+   },
+   "heir": null,
+   "overlord": null,
+   "founded": "House Targaryen: >114 BCHouse Targaryen of King's Landing:1 AC",
+   "diedOut": "",
+   "ancestralWeapons": [
+    "Blackfyre",
+    "Dark Sister"
+   ],
+   "cadetBranches": [
+    23
+   ],
+   "swornMemberCount": 101,
+   "api": "https://anapioficeandfire.com/api/houses/378",
+   "charactersInBook": 25
+  },
+  {
+   "id": 143,
+   "name": "House Frey of the Crossing",
+   "region": "The Riverlands",
+   "coatOfArms": "Two blue towers, united by a bridge, on a silver-grey field(Cendrée, a bridge azure, at either end a tower of the same)",
+   "words": "",
+   "titles": [
+    "Lord of the Crossing"
+   ],
+   "seats": [
+    "The Twins"
+   ],
+   "currentLord": {
+    "id": 1093,
+    "name": "Walder Frey"
+   },
+   "heir": {
+    "id": 352,
+    "name": "Edwyn Frey"
+   },
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "600 years ago",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    142
+   ],
+   "swornMemberCount": 123,
+   "api": "https://anapioficeandfire.com/api/houses/143",
+   "charactersInBook": 23
+  },
+  {
+   "id": 398,
+   "name": "House Tyrell of Highgarden",
+   "region": "The Reach",
+   "coatOfArms": "Vert, a rose Or",
+   "words": "Growing Strong",
+   "titles": [
+    "Lord of Highgarden",
+    "Defender of the Marches",
+    "High Marshal of the Reach",
+    "Warden of the South",
+    "Lord Paramount of the Mander",
+    "High Steward of Highgarden (pre-Conquest)"
+   ],
+   "seats": [
+    "Highgarden"
+   ],
+   "currentLord": {
+    "id": 691,
+    "name": "Mace Tyrell"
+   },
+   "heir": {
+    "id": 1113,
+    "name": "Willas Tyrell"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    397
+   ],
+   "swornMemberCount": 44,
+   "api": "https://anapioficeandfire.com/api/houses/398",
+   "charactersInBook": 14
+  },
+  {
+   "id": 285,
+   "name": "House Nymeros Martell of Sunspear",
+   "region": "Dorne",
+   "coatOfArms": "Tenny, a sun in splendour gules transfixed by a spear bendwise Or",
+   "words": "Unbowed, Unbent, Unbroken",
+   "titles": [
+    "Lord of the Sandship",
+    "Lord of Sunspear",
+    "Prince of Dorne"
+   ],
+   "seats": [
+    "Old Palace within Sunspear"
+   ],
+   "currentLord": {
+    "id": 326,
+    "name": "Doran Martell"
+   },
+   "heir": {
+    "id": 130,
+    "name": "Arianne Martell"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "1000 years ago",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 36,
+   "api": "https://anapioficeandfire.com/api/houses/285",
+   "charactersInBook": 13
+  },
+  {
+   "id": 7,
+   "name": "House Arryn of the Eyrie",
+   "region": "The Vale",
+   "coatOfArms": "A sky-blue falcon soaring against a white moon, on a sky-blue field(Bleu celeste, upon a plate a falcon volant of the field)",
+   "words": "As High as Honor",
+   "titles": [
+    "King of Mountain and Vale (formerly)",
+    "Lord of the Eyrie",
+    "Defender of the Vale",
+    "Warden of the East"
+   ],
+   "seats": [
+    "The Eyrie (summer)",
+    "Gates of the Moon (winter)"
+   ],
+   "currentLord": {
+    "id": 894,
+    "name": "Robert Arryn"
+   },
+   "heir": {
+    "id": 477,
+    "name": "Harrold Hardyng"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "Coming of the Andals",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    6
+   ],
+   "swornMemberCount": 24,
+   "api": "https://anapioficeandfire.com/api/houses/7",
+   "charactersInBook": 11
+  },
+  {
+   "id": 395,
+   "name": "House Tully of Riverrun",
+   "region": "The Riverlands",
+   "coatOfArms": "A leaping silver trout on a field of blue and mud red(Paly wavy azure and gules, a trout embowed argent)",
+   "words": "Family, Duty, Honor",
+   "titles": [
+    "Lord of Riverrun",
+    "Lord Paramount of the Trident"
+   ],
+   "seats": [
+    "Scattered (formerly Riverrun)"
+   ],
+   "currentLord": {
+    "id": 346,
+    "name": "Edmure Tully"
+   },
+   "heir": {
+    "id": 894,
+    "name": "Robert Arryn"
+   },
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 17,
+   "api": "https://anapioficeandfire.com/api/houses/395",
+   "charactersInBook": 9
+  },
+  {
+   "id": 169,
+   "name": "House Greyjoy of Pyke",
+   "region": "Iron Islands",
+   "coatOfArms": "Sable, a kraken Or",
+   "words": "We Do Not Sow",
+   "titles": [
+    "King of Salt and Rock",
+    "Son of the Sea Wind",
+    "Lord Reaper of Pyke"
+   ],
+   "seats": [
+    "Pyke"
+   ],
+   "currentLord": {
+    "id": 385,
+    "name": "Euron Greyjoy"
+   },
+   "heir": {
+    "id": 1022,
+    "name": "Theon Greyjoy"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "Age of Heroes",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 42,
+   "api": "https://anapioficeandfire.com/api/houses/169",
+   "charactersInBook": 8
+  },
+  {
+   "id": 17,
+   "name": "House Baratheon of Storm's End",
+   "region": "The Stormlands",
+   "coatOfArms": "A black crowned stag, on a gold field(Or, a stag salient, crowned, sable)",
+   "words": "Ours is the Fury",
+   "titles": [
+    "Lord of Storm's End",
+    "Lord Paramount of the Stormlands"
+   ],
+   "seats": [
+    "Storm's End",
+    "Dragonstone (House Baratheon of Dragonstone)"
+   ],
+   "currentLord": {
+    "id": 1029,
+    "name": "Tommen Baratheon"
+   },
+   "heir": {
+    "id": 775,
+    "name": "Myrcella Baratheon"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "1 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    15,
+    16
+   ],
+   "swornMemberCount": 19,
+   "api": "https://anapioficeandfire.com/api/houses/17",
+   "charactersInBook": 8
+  },
+  {
+   "id": 317,
+   "name": "House Redwyne of the Arbor",
+   "region": "The Reach",
+   "coatOfArms": "Azure, a grape cluster proper",
+   "words": "",
+   "titles": [
+    "Lord of the Arbor",
+    "King of the Arbor (formerly)"
+   ],
+   "seats": [
+    "The Arbor"
+   ],
+   "currentLord": {
+    "id": 815,
+    "name": "Paxter Redwyne"
+   },
+   "heir": {
+    "id": 498,
+    "name": "Horas Redwyne"
+   },
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 11,
+   "api": "https://anapioficeandfire.com/api/houses/317",
+   "charactersInBook": 7
+  },
+  {
+   "id": 328,
+   "name": "House Royce of Runestone",
+   "region": "The Vale",
+   "coatOfArms": "Black iron studs on a bronze field, bordered with runes(Tenné pelletée, an orle of ancient runes sable)",
+   "words": "We Remember",
+   "titles": [
+    "High King of the Vale, the Fingers and the Mountains of the Moon (formerly)",
+    "Lord of Runestone"
+   ],
+   "seats": [
+    "Runestone"
+   ],
+   "currentLord": {
+    "id": 1131,
+    "name": "Yohn Royce"
+   },
+   "heir": {
+    "id": 116,
+    "name": "Andar Royce"
+   },
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "Age of Heroes",
+   "diedOut": "",
+   "ancestralWeapons": [
+    "Lamentation"
+   ],
+   "cadetBranches": [
+    329
+   ],
+   "swornMemberCount": 12,
+   "api": "https://anapioficeandfire.com/api/houses/328",
+   "charactersInBook": 5
+  },
+  {
+   "id": 99,
+   "name": "House Dayne of Starfall",
+   "region": "Dorne",
+   "coatOfArms": "A white sword and falling star crossed on lilac (Purpure, a blazing star bendways surmounted by a sword bendways sinister argent)",
+   "words": "",
+   "titles": [
+    "Lord of Starfall",
+    "King of the Torrentine (historical)"
+   ],
+   "seats": [
+    "Starfall"
+   ],
+   "currentLord": {
+    "id": 348,
+    "name": "Edric Dayne"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 285,
+    "name": "House Nymeros Martell of Sunspear"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [
+    "Dawn"
+   ],
+   "cadetBranches": [
+    98
+   ],
+   "swornMemberCount": 7,
+   "api": "https://anapioficeandfire.com/api/houses/99",
+   "charactersInBook": 4
+  },
+  {
+   "id": 61,
+   "name": "House Cassel",
+   "region": "The North",
+   "coatOfArms": "Ten white wolf heads, 4-3-2-1, on grey with a black border",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": {
+    "id": 194,
+    "name": "Beth Cassel"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 4,
+   "api": "https://anapioficeandfire.com/api/houses/61",
+   "charactersInBook": 4
+  },
+  {
+   "id": 271,
+   "name": "House Mormont of Bear Island",
+   "region": "The North",
+   "coatOfArms": "A wood vert, a bear sable",
+   "words": "Here We Stand",
+   "titles": [
+    "Lord of Bear Island"
+   ],
+   "seats": [
+    "Bear Island"
+   ],
+   "currentLord": {
+    "id": 692,
+    "name": "Maege Mormont"
+   },
+   "heir": {
+    "id": 99,
+    "name": "Alysane Mormont"
+   },
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [
+    "Longclaw"
+   ],
+   "cadetBranches": [],
+   "swornMemberCount": 8,
+   "api": "https://anapioficeandfire.com/api/houses/271",
+   "charactersInBook": 4
+  },
+  {
+   "id": 215,
+   "name": "House Karstark of Karhold",
+   "region": "The North",
+   "coatOfArms": "Sable, a sunburst argent",
+   "words": "The Sun of Winter",
+   "titles": [
+    "Lord of Karhold"
+   ],
+   "seats": [
+    "Karhold"
+   ],
+   "currentLord": {
+    "id": 476,
+    "name": "Harrion Karstark"
+   },
+   "heir": {
+    "id": 96,
+    "name": "Alys Karstark"
+   },
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "One thousand years ago",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 11,
+   "api": "https://anapioficeandfire.com/api/houses/215",
+   "charactersInBook": 4
+  },
+  {
+   "id": 427,
+   "name": "House Whent of Harrenhal",
+   "region": "The Riverlands",
+   "coatOfArms": "Nine black bats, on a yellow field(Or, nine bats, 4, 3, 2, displayed sable)",
+   "words": "",
+   "titles": [
+    "Lord of Harrenhal"
+   ],
+   "seats": [
+    "Harrenhal (stripped)"
+   ],
+   "currentLord": {
+    "id": 972,
+    "name": "Shella Whent"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 395,
+    "name": "House Tully of Riverrun"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 13,
+   "api": "https://anapioficeandfire.com/api/houses/427",
+   "charactersInBook": 4
+  },
+  {
+   "id": 37,
+   "name": "House Bracken of Stone Hedge",
+   "region": "The Riverlands",
+   "coatOfArms": "A red stallion upon a gold shield, on a brown field(Tenné, on an escutcheon or a stallion rampant gules)",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Stone Hedge"
+   ],
+   "currentLord": {
+    "id": 1559,
+    "name": "Jonos Bracken"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "Age of Heroes",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 14,
+   "api": "https://anapioficeandfire.com/api/houses/37",
+   "charactersInBook": 4
+  },
+  {
+   "id": 329,
+   "name": "House Royce of the Gates of the Moon",
+   "region": "The Vale",
+   "coatOfArms": "A black portcullis over a white crescent moon, on a purple field, bordered with runes on bronze(Purpure, a moon increscent argent surmounted by a portcullis sable, all within a bordure tenné charged with ancient runes of the third)",
+   "words": "",
+   "titles": [
+    "Lord of the Gates of the Moon"
+   ],
+   "seats": [
+    "Gates of the Moon"
+   ],
+   "currentLord": {
+    "id": 1755,
+    "name": "Nestor Royce"
+   },
+   "heir": {
+    "id": 67,
+    "name": "Albar Royce"
+   },
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 7,
+   "api": "https://anapioficeandfire.com/api/houses/329",
+   "charactersInBook": 3
+  },
+  {
+   "id": 195,
+   "name": "House Hightower of the Hightower",
+   "region": "The Reach",
+   "coatOfArms": "Cendrée, a tower argent with a beacon on fire gules",
+   "words": "We Light the Way",
+   "titles": [
+    "Lord of the Hightower",
+    "Lord of the Port",
+    "Voice of Oldtown",
+    "Defender of the Citadel",
+    "Beacon of the South",
+    "King of the High Tower (formerly)"
+   ],
+   "seats": [
+    "The Hightower",
+    "Oldtown"
+   ],
+   "currentLord": {
+    "id": 635,
+    "name": "Leyton Hightower"
+   },
+   "heir": {
+    "id": 159,
+    "name": "Baelor Hightower"
+   },
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "Age of Dawn",
+   "diedOut": "",
+   "ancestralWeapons": [
+    "Vigilance"
+   ],
+   "cadetBranches": [],
+   "swornMemberCount": 19,
+   "api": "https://anapioficeandfire.com/api/houses/195",
+   "charactersInBook": 3
+  },
+  {
+   "id": 40,
+   "name": "House Brax of Hornvale",
+   "region": "The Westerlands",
+   "coatOfArms": "A purple unicorn, on a silver field(Argent, a unicorn rampant purpure)",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Hornvale"
+   ],
+   "currentLord": {
+    "id": 1055,
+    "name": "Tytos Brax"
+   },
+   "heir": {
+    "id": 393,
+    "name": "Flement Brax"
+   },
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 10,
+   "api": "https://anapioficeandfire.com/api/houses/40",
+   "charactersInBook": 3
+  },
+  {
+   "id": 417,
+   "name": "House Waynwood of Ironoaks",
+   "region": "The Vale",
+   "coatOfArms": "A broken black wheel, on a green field(Vert, a wheel broken sable)",
+   "words": "",
+   "titles": [
+    "Lord of Ironoaks"
+   ],
+   "seats": [
+    "Ironoaks"
+   ],
+   "currentLord": {
+    "id": 125,
+    "name": "Anya Waynwood"
+   },
+   "heir": {
+    "id": 1727,
+    "name": "Morton Waynwood"
+   },
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 10,
+   "api": "https://anapioficeandfire.com/api/houses/417",
+   "charactersInBook": 3
+  },
+  {
+   "id": 15,
+   "name": "House Baratheon of Dragonstone",
+   "region": "The Crownlands",
+   "coatOfArms": "Or, a heart gules enflamed proper charged with a stag's head sable crowned of the field",
+   "words": "",
+   "titles": [
+    "Lord of Dragonstone",
+    "King of Westeros"
+   ],
+   "seats": [
+    "Dragonstone"
+   ],
+   "currentLord": {
+    "id": 1963,
+    "name": "Stannis Baratheon"
+   },
+   "heir": {
+    "id": 975,
+    "name": "Shireen Baratheon"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "284 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 27,
+   "api": "https://anapioficeandfire.com/api/houses/15",
+   "charactersInBook": 3
+  },
+  {
+   "id": 254,
+   "name": "House Mallister of Seagard",
+   "region": "The Riverlands",
+   "coatOfArms": "A silver eagle, displayed, on an indigo field(Purpure, an eagle displayed argent)",
+   "words": "Above the Rest",
+   "titles": [
+    "Lord of Seagard"
+   ],
+   "seats": [
+    "Seagard"
+   ],
+   "currentLord": {
+    "id": 539,
+    "name": "Jason Mallister"
+   },
+   "heir": {
+    "id": 814,
+    "name": "Patrek Mallister"
+   },
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/254",
+   "charactersInBook": 3
+  },
+  {
+   "id": 379,
+   "name": "House Tarly of Horn Hill",
+   "region": "The Reach",
+   "coatOfArms": "Vert, a huntsman striding to dexter proper garbed gules",
+   "words": "First in Battle",
+   "titles": [
+    "Lord of Horn Hill"
+   ],
+   "seats": [
+    "Horn Hill"
+   ],
+   "currentLord": {
+    "id": 850,
+    "name": "Randyll Tarly"
+   },
+   "heir": {
+    "id": 313,
+    "name": "Dickon Tarly"
+   },
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/379",
+   "charactersInBook": 3
+  },
+  {
+   "id": 150,
+   "name": "House Glover of Deepwood Motte",
+   "region": "The North",
+   "coatOfArms": "Gules, a gauntlet argent",
+   "words": "",
+   "titles": [
+    "Master of Deepwood Motte"
+   ],
+   "seats": [
+    "Deepwood Motte"
+   ],
+   "currentLord": {
+    "id": 397,
+    "name": "Galbart Glover"
+   },
+   "heir": {
+    "id": 903,
+    "name": "Robett Glover"
+   },
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/150",
+   "charactersInBook": 3
+  },
+  {
+   "id": 10,
+   "name": "House Baelish of Harrenhal",
+   "region": "The Riverlands",
+   "coatOfArms": "A field of silver mockingbirds, on a green field(Vert, semé of mockingbirds argent)",
+   "words": "",
+   "titles": [
+    "Lord Paramount of the Trident",
+    "Lord of Harrenhal"
+   ],
+   "seats": [
+    "Harrenhal"
+   ],
+   "currentLord": {
+    "id": 823,
+    "name": "Petyr Baelish"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "299 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 5,
+   "api": "https://anapioficeandfire.com/api/houses/10",
+   "charactersInBook": 3
+  },
+  {
+   "id": 97,
+   "name": "House Darry of Darry",
+   "region": "The Riverlands",
+   "coatOfArms": "A black plowman on a brown field(Tenné, a plowman sable)",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Darry"
+   ],
+   "currentLord": {
+    "id": 712,
+    "name": "Mariya Darry"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/97",
+   "charactersInBook": 3
+  },
+  {
+   "id": 16,
+   "name": "House Baratheon of King's Landing",
+   "region": "The Crownlands",
+   "coatOfArms": "A black crowned stag and a gold lion, combatant, on a per pale gold and crimson field(Per pale or and gules, a stag, crowned, sable and a lion of the first combatant)",
+   "words": "",
+   "titles": [
+    "Lord of the Seven Kingdoms"
+   ],
+   "seats": [
+    "King's Landing"
+   ],
+   "currentLord": {
+    "id": 1029,
+    "name": "Tommen Baratheon"
+   },
+   "heir": {
+    "id": 775,
+    "name": "Myrcella Baratheon"
+   },
+   "overlord": null,
+   "founded": "283 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 8,
+   "api": "https://anapioficeandfire.com/api/houses/16",
+   "charactersInBook": 3
+  },
+  {
+   "id": 72,
+   "name": "House Clegane",
+   "region": "The Westerlands",
+   "coatOfArms": "Three dogs on a yellow field(Or, three dogs courant in pale sable)",
+   "words": "",
+   "titles": [
+    "Ser"
+   ],
+   "seats": [
+    "Clegane's Keep"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 11,
+   "api": "https://anapioficeandfire.com/api/houses/72",
+   "charactersInBook": 3
+  },
+  {
+   "id": 255,
+   "name": "House Manderly of White Harbor",
+   "region": "The North",
+   "coatOfArms": "A white merman with dark green hair, beard and tail, carrying a black trident, on a blue-green field",
+   "words": "",
+   "titles": [
+    "Lord of White Harbor",
+    "Warden of the White Knife",
+    "Shield of the Faith",
+    "Defender of the Dispossessed",
+    "Lord Marshal of the Mander",
+    "Knight of the Order of the Green Hand",
+    "Lord of Dunstonbury (formerly)"
+   ],
+   "seats": [
+    "New Castle in White Harbor",
+    "Dunstonbury (formerly)"
+   ],
+   "currentLord": {
+    "id": 1124,
+    "name": "Wyman Manderly"
+   },
+   "heir": {
+    "id": 1122,
+    "name": "Wylis Manderly"
+   },
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 10,
+   "api": "https://anapioficeandfire.com/api/houses/255",
+   "charactersInBook": 3
+  },
+  {
+   "id": 258,
+   "name": "House Marbrand of Ashemark",
+   "region": "The Westerlands",
+   "coatOfArms": "An orange burning tree, on a smoky field(Cendrée, a tree in flame tenné)",
+   "words": "Burning bright",
+   "titles": [],
+   "seats": [
+    "Ashemark"
+   ],
+   "currentLord": {
+    "id": 285,
+    "name": "Damon Marbrand"
+   },
+   "heir": {
+    "id": 31,
+    "name": "Addam Marbrand"
+   },
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 5,
+   "api": "https://anapioficeandfire.com/api/houses/258",
+   "charactersInBook": 2
+  },
+  {
+   "id": 286,
+   "name": "House Oakheart of Old Oak",
+   "region": "The Reach",
+   "coatOfArms": "Or, three oak leaves vert",
+   "words": "Our Roots Go Deep",
+   "titles": [],
+   "seats": [
+    "Old Oak"
+   ],
+   "currentLord": {
+    "id": 147,
+    "name": "Arwyn Oakheart"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/286",
+   "charactersInBook": 2
+  },
+  {
+   "id": 326,
+   "name": "House Rowan of Goldengrove",
+   "region": "The Reach",
+   "coatOfArms": "Argent, a tree eradicated",
+   "words": "",
+   "titles": [
+    "Lord of Goldengrove and Marshall of the Northmarch"
+   ],
+   "seats": [
+    "Goldengrove"
+   ],
+   "currentLord": {
+    "id": 731,
+    "name": "Mathis Rowan"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    291,
+    419
+   ],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/326",
+   "charactersInBook": 2
+  },
+  {
+   "id": 364,
+   "name": "House Stokeworth of Stokeworth",
+   "region": "The Crownlands",
+   "coatOfArms": "Vert, a lamb couchant argent holding a goblet or",
+   "words": "Proud to be Faithful",
+   "titles": [
+    "Lord of Stokeworth"
+   ],
+   "seats": [
+    "Stokeworth"
+   ],
+   "currentLord": {
+    "id": 638,
+    "name": "Lollys Stokeworth"
+   },
+   "heir": {
+    "id": 2043,
+    "name": "Tyrion Tanner"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/364",
+   "charactersInBook": 2
+  },
+  {
+   "id": 302,
+   "name": "House Piper of Pinkmaiden",
+   "region": "The Riverlands",
+   "coatOfArms": "A pink dancing maiden in a swirl of white silk, on a blue field(Azure, a maiden dancing proper enwrapped with silk argent)",
+   "words": "Brave and Beautiful",
+   "titles": [],
+   "seats": [
+    "Pinkmaiden Castle"
+   ],
+   "currentLord": {
+    "id": 245,
+    "name": "Clement Piper"
+   },
+   "heir": {
+    "id": 721,
+    "name": "Marq Piper"
+   },
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/302",
+   "charactersInBook": 2
+  },
+  {
+   "id": 202,
+   "name": "House Hornwood of Hornwood",
+   "region": "The North",
+   "coatOfArms": "Tenny, a bull moose trippant proper",
+   "words": "Righteous in Wrath",
+   "titles": [
+    "Lord of the Hornwood"
+   ],
+   "seats": [
+    "Hornwood"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 5,
+   "api": "https://anapioficeandfire.com/api/houses/202",
+   "charactersInBook": 2
+  },
+  {
+   "id": 374,
+   "name": "House Swyft of Cornfield",
+   "region": "The Westerlands",
+   "coatOfArms": "A blue bantam rooster, on a yellow field(Or, a cock close azure)",
+   "words": "Awake! Awake!",
+   "titles": [
+    "Knight of Cornfield"
+   ],
+   "seats": [
+    "Cornfield"
+   ],
+   "currentLord": {
+    "id": 487,
+    "name": "Harys Swyft"
+   },
+   "heir": {
+    "id": 992,
+    "name": "Steffon Swyft"
+   },
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 9,
+   "api": "https://anapioficeandfire.com/api/houses/374",
+   "charactersInBook": 2
+  },
+  {
+   "id": 142,
+   "name": "House Frey of Riverrun",
+   "region": "The Riverlands",
+   "coatOfArms": "",
+   "words": "",
+   "titles": [
+    "Lord of Riverrun"
+   ],
+   "seats": [
+    "Riverrun"
+   ],
+   "currentLord": {
+    "id": 377,
+    "name": "Emmon Frey"
+   },
+   "heir": {
+    "id": 1058,
+    "name": "Tywin Frey"
+   },
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "299 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/142",
+   "charactersInBook": 2
+  },
+  {
+   "id": 207,
+   "name": "House Hunter of Longbow Hall",
+   "region": "The Vale",
+   "coatOfArms": "Five silver arrows, fanned, on a brown field(Tenné, a sheaf of five arrows, points to chief, argent)",
+   "words": "",
+   "titles": [
+    "Lord of Longbow Hall"
+   ],
+   "seats": [
+    "Longbow Hall"
+   ],
+   "currentLord": {
+    "id": 426,
+    "name": "Gilwood Hunter"
+   },
+   "heir": {
+    "id": 387,
+    "name": "Eustace Hunter"
+   },
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 5,
+   "api": "https://anapioficeandfire.com/api/houses/207",
+   "charactersInBook": 2
+  },
+  {
+   "id": 163,
+   "name": "House Greenfield of Greenfield",
+   "region": "The Westerlands",
+   "coatOfArms": "A white double-tressure, on a green field(Vert, a double-tressure argent)",
+   "words": "",
+   "titles": [
+    "The Knight of Greenfield"
+   ],
+   "seats": [
+    "Greenfield"
+   ],
+   "currentLord": {
+    "id": 405,
+    "name": "Garth Greenfield"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/163",
+   "charactersInBook": 2
+  },
+  {
+   "id": 295,
+   "name": "House Payne",
+   "region": "The Westerlands",
+   "coatOfArms": "Gold coins in the checks of a checkered purple and white field(Chequy purpure and argent, each chequer charged with a bezant)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/295",
+   "charactersInBook": 2
+  },
+  {
+   "id": 305,
+   "name": "House Poole",
+   "region": "The North",
+   "coatOfArms": "White, a roundel azure, a tressure cendrée",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/305",
+   "charactersInBook": 2
+  },
+  {
+   "id": 401,
+   "name": "House Umber of the Last Hearth",
+   "region": "The North",
+   "coatOfArms": "Gules, a roaring giant proper with shattered chains argent",
+   "words": "",
+   "titles": [
+    "Lord of the Last Hearth"
+   ],
+   "seats": [
+    "The Last Hearth"
+   ],
+   "currentLord": {
+    "id": 585,
+    "name": "Jon Umber"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/401",
+   "charactersInBook": 2
+  },
+  {
+   "id": 66,
+   "name": "House Cerwyn of Cerwyn",
+   "region": "The North",
+   "coatOfArms": "Argent, a battle-axe paleways sable",
+   "words": "Honed and Ready",
+   "titles": [
+    "Lord of Cerwyn"
+   ],
+   "seats": [
+    "Castle Cerwyn"
+   ],
+   "currentLord": {
+    "id": 588,
+    "name": "Jonelle Cerwyn"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/66",
+   "charactersInBook": 2
+  },
+  {
+   "id": 11,
+   "name": "House Baelish of the Fingers",
+   "region": "The Vale",
+   "coatOfArms": "A grey stone head with fiery eyes, on a light green field(Vert, a stone head cendrée, orbed gules)",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "unnamed tower"
+   ],
+   "currentLord": {
+    "id": 823,
+    "name": "Petyr Baelish"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    10
+   ],
+   "swornMemberCount": 8,
+   "api": "https://anapioficeandfire.com/api/houses/11",
+   "charactersInBook": 2
+  },
+  {
+   "id": 316,
+   "name": "House Redfort of Redfort",
+   "region": "The Vale",
+   "coatOfArms": "A red castle, on a white field, within a red embattled border(Argent, a castle within a bordure embattled gules)",
+   "words": "As Strong as Stone",
+   "titles": [
+    "Lord of Redfort"
+   ],
+   "seats": [
+    "Redfort"
+   ],
+   "currentLord": {
+    "id": 499,
+    "name": "Horton Redfort"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 7,
+   "api": "https://anapioficeandfire.com/api/houses/316",
+   "charactersInBook": 2
+  },
+  {
+   "id": 178,
+   "name": "House Harlaw of Harlaw",
+   "region": "Iron Islands",
+   "coatOfArms": "Sable, a scythe argent",
+   "words": "",
+   "titles": [
+    "Lord of Harlaw"
+   ],
+   "seats": [
+    "Ten Towers"
+   ],
+   "currentLord": {
+    "id": 914,
+    "name": "Rodrik Harlaw"
+   },
+   "heir": {
+    "id": 473,
+    "name": "Harras Harlaw"
+   },
+   "overlord": {
+    "id": 169,
+    "name": "House Greyjoy of Pyke"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    177,
+    179,
+    180,
+    181
+   ],
+   "swornMemberCount": 7,
+   "api": "https://anapioficeandfire.com/api/houses/178",
+   "charactersInBook": 1
+  },
+  {
+   "id": 386,
+   "name": "House Thorne",
+   "region": "The Crownlands",
+   "coatOfArms": "Gules, a flail argent within an bordure rayonne sable",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/386",
+   "charactersInBook": 1
+  },
+  {
+   "id": 359,
+   "name": "House Stackspear",
+   "region": "The Westerlands",
+   "coatOfArms": "Two crossed black spears, on a checkered silver and gold field(Chequy argent and or, two spears in saltire sable)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": {
+    "id": 965,
+    "name": "Selmond Stackspear"
+   },
+   "heir": {
+    "id": 991,
+    "name": "Steffon Stackspear"
+   },
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/359",
+   "charactersInBook": 1
+  },
+  {
+   "id": 245,
+   "name": "House Lorch",
+   "region": "The Westerlands",
+   "coatOfArms": "A black manticore on a white field, beneath a crimson chief with three gold coins(Argent, a manticore passant sable, on a chief gules three bezants)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": {
+    "id": 645,
+    "name": "Lorent Lorch"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/245",
+   "charactersInBook": 1
+  },
+  {
+   "id": 109,
+   "name": "House Durrandon",
+   "region": "The Stormlands",
+   "coatOfArms": "A black crowned stag, on a gold field(Or, a stag salient, crowned, sable)",
+   "words": "Ours is the Fury",
+   "titles": [
+    "Storm King"
+   ],
+   "seats": [
+    "Storm's End"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": null,
+   "founded": "Age of Heroes",
+   "diedOut": "1 AC",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    17,
+    33,
+    423
+   ],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/109",
+   "charactersInBook": 1
+  },
+  {
+   "id": 337,
+   "name": "House Santagar of Spottswood",
+   "region": "Dorne",
+   "coatOfArms": "Per bend sinister azure and argent, a leopard rampant Or spotted sable bearing an axe of the third",
+   "words": "",
+   "titles": [
+    "the Knight of Spottswood"
+   ],
+   "seats": [
+    "Spottswood"
+   ],
+   "currentLord": {
+    "id": 1002,
+    "name": "Symon Santagar"
+   },
+   "heir": {
+    "id": 999,
+    "name": "Sylva Santagar"
+   },
+   "overlord": {
+    "id": 285,
+    "name": "House Nymeros Martell of Sunspear"
+   },
+   "founded": "Andal Invasion",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/337",
+   "charactersInBook": 1
+  },
+  {
+   "id": 210,
+   "name": "House Ironmaker",
+   "region": "Iron Islands",
+   "coatOfArms": "",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": {
+    "id": 1372,
+    "name": "Erik Ironmaker"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 169,
+    "name": "House Greyjoy of Pyke"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 5,
+   "api": "https://anapioficeandfire.com/api/houses/210",
+   "charactersInBook": 1
+  },
+  {
+   "id": 373,
+   "name": "House Swann of Stonehelm",
+   "region": "The Stormlands",
+   "coatOfArms": "Battling swans black and white, beaks and feet golden, on per pale white and black field(Per pale argent and sable, two swans combatant counterchanged, beaked and membered or)",
+   "words": "",
+   "titles": [
+    "Lord of Stonehelm"
+   ],
+   "seats": [
+    "Stonehelm"
+   ],
+   "currentLord": {
+    "id": 442,
+    "name": "Gulian Swann"
+   },
+   "heir": {
+    "id": 322,
+    "name": "Donnel Swann"
+   },
+   "overlord": {
+    "id": 17,
+    "name": "House Baratheon of Storm's End"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 10,
+   "api": "https://anapioficeandfire.com/api/houses/373",
+   "charactersInBook": 1
+  },
+  {
+   "id": 341,
+   "name": "House Selmy of Harvest Hall",
+   "region": "The Stormlands",
+   "coatOfArms": "Three stalks of yellow wheat, on a brown field(Tenné, three stalks of wheat or)",
+   "words": "",
+   "titles": [
+    "Lord of Harvest Hall"
+   ],
+   "seats": [
+    "Harvest Hall"
+   ],
+   "currentLord": {
+    "id": 139,
+    "name": "Arstan Selmy"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 17,
+    "name": "House Baratheon of Storm's End"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/341",
+   "charactersInBook": 1
+  },
+  {
+   "id": 102,
+   "name": "House Dondarrion of Blackhaven",
+   "region": "The Stormlands",
+   "coatOfArms": "A forked purple lightning bolt, on black field speckled with four-pointed stars(Sable, semé of mullets of four points argent, a lightning bolt forked purpure)",
+   "words": "",
+   "titles": [
+    "Lord of Blackhaven"
+   ],
+   "seats": [
+    "Blackhaven"
+   ],
+   "currentLord": {
+    "id": 190,
+    "name": "Beric Dondarrion"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 17,
+    "name": "House Baratheon of Storm's End"
+   },
+   "founded": "Before 1 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/102",
+   "charactersInBook": 1
+  },
+  {
+   "id": 29,
+   "name": "House Blount",
+   "region": "The Crownlands",
+   "coatOfArms": "A red bend sinister between two black porcupines, on a green field(Vert, a bend sinister gules between two porcupines sable)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/29",
+   "charactersInBook": 1
+  },
+  {
+   "id": 60,
+   "name": "House Caron of Nightsong",
+   "region": "The Stormlands",
+   "coatOfArms": "A field of black nightingales on yellow(Or, semé of nightingales sable)",
+   "words": "No Song so Sweet",
+   "titles": [
+    "Lord of the Marches",
+    "Lord of Nightsong"
+   ],
+   "seats": [
+    "Nightsong"
+   ],
+   "currentLord": {
+    "id": 925,
+    "name": "Rolland Storm"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 15,
+    "name": "House Baratheon of Dragonstone"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 5,
+   "api": "https://anapioficeandfire.com/api/houses/60",
+   "charactersInBook": 1
+  },
+  {
+   "id": 86,
+   "name": "House Crakehall of Crakehall",
+   "region": "The Westerlands",
+   "coatOfArms": "A brindled boar on a brown field(Tenné, a boar brindled sable and argent)",
+   "words": "None so Fierce",
+   "titles": [
+    "Lord of Crakehall"
+   ],
+   "seats": [
+    "Crakehall"
+   ],
+   "currentLord": {
+    "id": 922,
+    "name": "Roland Crakehall"
+   },
+   "heir": {
+    "id": 1046,
+    "name": "Tybolt Crakehall"
+   },
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 12,
+   "api": "https://anapioficeandfire.com/api/houses/86",
+   "charactersInBook": 1
+  },
+  {
+   "id": 166,
+   "name": "House Grell",
+   "region": "The Riverlands",
+   "coatOfArms": "Three red martlets on a white bend, on a blue field(Azure, on a bend argent three martlets gules)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 395,
+    "name": "House Tully of Riverrun"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/166",
+   "charactersInBook": 1
+  },
+  {
+   "id": 198,
+   "name": "House Hollard",
+   "region": "The Crownlands",
+   "coatOfArms": "Barry gules and carnation, a chief azure with three crowns Or",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 95,
+    "name": "House Darklyn of Duskendale"
+   },
+   "founded": "",
+   "diedOut": "300 AC",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 5,
+   "api": "https://anapioficeandfire.com/api/houses/198",
+   "charactersInBook": 1
+  },
+  {
+   "id": 380,
+   "name": "House Tarth of Evenfall Hall",
+   "region": "The Stormlands",
+   "coatOfArms": "Quartered, yellow sun on a rose-coloured field and white crescents on a blue field(Quarterly, first and fourth, carnation, a sun-in-splendour or, second and third, azure, a moon increscent argent)",
+   "words": "",
+   "titles": [
+    "Lord of Tarth",
+    "The Evenstar"
+   ],
+   "seats": [
+    "Evenfall Hall"
+   ],
+   "currentLord": {
+    "id": 966,
+    "name": "Selwyn Tarth"
+   },
+   "heir": {
+    "id": 216,
+    "name": "Brienne of Tarth"
+   },
+   "overlord": {
+    "id": 17,
+    "name": "House Baratheon of Storm's End"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 8,
+   "api": "https://anapioficeandfire.com/api/houses/380",
+   "charactersInBook": 1
+  },
+  {
+   "id": 306,
+   "name": "House Prester of Feastfires",
+   "region": "The Westerlands",
+   "coatOfArms": "A red ox, on an ermine field(Ermine, an ox passant gules)",
+   "words": "Tireless",
+   "titles": [
+    "Lord of Feastfires"
+   ],
+   "seats": [
+    "Feastfires"
+   ],
+   "currentLord": {
+    "id": 403,
+    "name": "Garrison Prester"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/306",
+   "charactersInBook": 1
+  },
+  {
+   "id": 397,
+   "name": "House Tyrell of Brightwater Keep",
+   "region": "The Reach",
+   "coatOfArms": "",
+   "words": "",
+   "titles": [
+    "Lord of Brightwater Keep"
+   ],
+   "seats": [
+    "Brightwater Keep (disputed by House Florent)"
+   ],
+   "currentLord": {
+    "id": 401,
+    "name": "Garlan Tyrell"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "299 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/397",
+   "charactersInBook": 1
+  },
+  {
+   "id": 425,
+   "name": "House Westerling of the Crag",
+   "region": "The Westerlands",
+   "coatOfArms": "Six white shells, on a sand-coloured field(Or, six escallops argent)",
+   "words": "Honor, Not Honors",
+   "titles": [
+    "Lord of the Crag"
+   ],
+   "seats": [
+    "The Crag"
+   ],
+   "currentLord": {
+    "id": 413,
+    "name": "Gawen Westerling"
+   },
+   "heir": {
+    "id": 923,
+    "name": "Rollam Westerling"
+   },
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 12,
+   "api": "https://anapioficeandfire.com/api/houses/425",
+   "charactersInBook": 1
+  },
+  {
+   "id": 438,
+   "name": "House Wylde of Rain House",
+   "region": "The Stormlands",
+   "coatOfArms": "A blue-green maelstrom, on a gold field(Or, a maelstrom azure)",
+   "words": "",
+   "titles": [
+    "Lord of the Rain House"
+   ],
+   "seats": [
+    "Rain House"
+   ],
+   "currentLord": {
+    "id": 229,
+    "name": "Casper Wylde"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 17,
+    "name": "House Baratheon of Storm's End"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 10,
+   "api": "https://anapioficeandfire.com/api/houses/438",
+   "charactersInBook": 1
+  },
+  {
+   "id": 325,
+   "name": "House Rosby of Rosby",
+   "region": "The Crownlands",
+   "coatOfArms": "Ermine, three chevronels gules",
+   "words": "",
+   "titles": [
+    "Lord of Rosby"
+   ],
+   "seats": [
+    "Rosby"
+   ],
+   "currentLord": {
+    "id": 458,
+    "name": "Gyles Rosby"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/325",
+   "charactersInBook": 1
+  },
+  {
+   "id": 267,
+   "name": "House Mollen",
+   "region": "The North",
+   "coatOfArms": "White, upon a pile vert a snowy pine tree proper",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/267",
+   "charactersInBook": 1
+  },
+  {
+   "id": 376,
+   "name": "House Tallhart of Torrhen's Square",
+   "region": "The North",
+   "coatOfArms": "Tenny, three sentinel trees vert",
+   "words": "Proud and Free",
+   "titles": [
+    "Master of Torrhen's Square"
+   ],
+   "seats": [
+    "Torrhen's Square"
+   ],
+   "currentLord": {
+    "id": 337,
+    "name": "Eddara Tallhart"
+   },
+   "heir": {
+    "id": 214,
+    "name": "Brandon Tallhart"
+   },
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 7,
+   "api": "https://anapioficeandfire.com/api/houses/376",
+   "charactersInBook": 1
+  },
+  {
+   "id": 196,
+   "name": "House Hoare of Orkmont",
+   "region": "Iron Islands",
+   "coatOfArms": "Per saltire, two heavy silver chains crossing between a gold longship on a black field, a dark green pine on a white field, a cluster of red grapes on a gold field, and a black raven flying in a blue sky.",
+   "words": "",
+   "titles": [
+    "King of the Iron Islands",
+    "King of the Isles and the Rivers"
+   ],
+   "seats": [
+    "Orkmont",
+    "Hoare Castle",
+    "Fairmarket",
+    "Harrenhal"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": null,
+   "founded": "",
+   "diedOut": "2 BC",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/196",
+   "charactersInBook": 1
+  },
+  {
+   "id": 318,
+   "name": "House Reed of Greywater Watch",
+   "region": "The Neck",
+   "coatOfArms": "Vert, a lizard-lion sable",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Greywater Watch"
+   ],
+   "currentLord": {
+    "id": 506,
+    "name": "Howland Reed"
+   },
+   "heir": {
+    "id": 571,
+    "name": "Jojen Reed"
+   },
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 4,
+   "api": "https://anapioficeandfire.com/api/houses/318",
+   "charactersInBook": 1
+  },
+  {
+   "id": 411,
+   "name": "House Vyrwel of Darkdell",
+   "region": "The Reach",
+   "coatOfArms": "a silver wyvern within a red double tressure on sable",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Darkdell"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/411",
+   "charactersInBook": 1
+  },
+  {
+   "id": 140,
+   "name": "House Fossoway of New Barrel",
+   "region": "The Reach",
+   "coatOfArms": "Or, an apple vert",
+   "words": "",
+   "titles": [
+    "The Knight of New Barrel"
+   ],
+   "seats": [
+    "New Barrel"
+   ],
+   "currentLord": {
+    "id": 577,
+    "name": "Jon Fossoway"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "209 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 4,
+   "api": "https://anapioficeandfire.com/api/houses/140",
+   "charactersInBook": 1
+  },
+  {
+   "id": 354,
+   "name": "House Slynt of Harrenhal",
+   "region": "None",
+   "coatOfArms": "A bloody gold spear, on a black field, within a checkered gold and black border(Sable, a spear or, tipped gules, within a bordure chequy of the field and of the second)",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "None (formerly Harrenhal)"
+   ],
+   "currentLord": {
+    "id": 761,
+    "name": "Morros Slynt"
+   },
+   "heir": {
+    "id": 599,
+    "name": "Jothos Slynt"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "298 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 4,
+   "api": "https://anapioficeandfire.com/api/houses/354",
+   "charactersInBook": 1
+  },
+  {
+   "id": 115,
+   "name": "House Erenford",
+   "region": "The Riverlands",
+   "coatOfArms": "A golden heron, beak and legs black, standing with a silver fish in its beak, on a pink field(Carnation, a heron or, beaked and membered sable, clasped in its mouth a fish argent)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 143,
+    "name": "House Frey of the Crossing"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/115",
+   "charactersInBook": 1
+  },
+  {
+   "id": 405,
+   "name": "House Vance of Wayfarer's Rest",
+   "region": "The Riverlands",
+   "coatOfArms": "Quartered, a black dragon on a white field and two golden eyes in a golden ring on a black field(Quarterly, first and fourth, argent, a dragon sable, second and third, sable, a pair of eyes within an annulet or)",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Wayfarer's Rest"
+   ],
+   "currentLord": {
+    "id": 604,
+    "name": "Karyl Vance"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 4,
+   "api": "https://anapioficeandfire.com/api/houses/405",
+   "charactersInBook": 1
+  },
+  {
+   "id": 230,
+   "name": "House Lannister of Darry",
+   "region": "The Riverlands",
+   "coatOfArms": "Quarterly, a gold lion on a red field; a black plowman on a brown field(Quarterly, first and fourth gules a lion rampant or (for Lannister), second and third tenné a plowman sable (for Darry))",
+   "words": "",
+   "titles": [
+    "Lord of Darry"
+   ],
+   "seats": [
+    "Darry"
+   ],
+   "currentLord": {
+    "id": 613,
+    "name": "Lancel Lannister"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "299 AC",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/230",
+   "charactersInBook": 1
+  },
+  {
+   "id": 234,
+   "name": "House Lefford of the Golden Tooth",
+   "region": "The Westerlands",
+   "coatOfArms": "A golden inverted pile on a sky-blue field, a yellow sun in the first(Bleu celeste, a pile reversed or, in canton a sun-in-splendor of the same)",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Golden Tooth"
+   ],
+   "currentLord": {
+    "id": 103,
+    "name": "Alysanne Lefford"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "Andal invasion",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 5,
+   "api": "https://anapioficeandfire.com/api/houses/234",
+   "charactersInBook": 1
+  },
+  {
+   "id": 250,
+   "name": "House Lydden of Deep Den",
+   "region": "The Westerlands",
+   "coatOfArms": "A white badger on a per pale green and brown field(Per pale vert and tenné, a badger passant argent)",
+   "words": "",
+   "titles": [
+    "Lord of the Deep Den"
+   ],
+   "seats": [
+    "Deep Den"
+   ],
+   "currentLord": {
+    "id": 632,
+    "name": "Lewys Lydden"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/250",
+   "charactersInBook": 1
+  },
+  {
+   "id": 253,
+   "name": "House Mallery",
+   "region": "The Crownlands",
+   "coatOfArms": "Purpure, six mullets argent",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/253",
+   "charactersInBook": 1
+  },
+  {
+   "id": 48,
+   "name": "House Brune of Brownhollow",
+   "region": "The Crownlands",
+   "coatOfArms": "Argent, a bear's paw erased within a double tressure tenné",
+   "words": "",
+   "titles": [
+    "The Knight of Brownhollow"
+   ],
+   "seats": [
+    "Brownhollow"
+   ],
+   "currentLord": {
+    "id": 184,
+    "name": "Bennard Brune"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/48",
+   "charactersInBook": 1
+  },
+  {
+   "id": 81,
+   "name": "House Corbray of Heart's Home",
+   "region": "",
+   "coatOfArms": "Three black ravens in flight, holding three red hearts, on a white field(Argent, three ravens volant sable, each clutching in their claws a heart gules)",
+   "words": "",
+   "titles": [
+    "Lord of Heart's Home",
+    "King of the Fingers (historical)"
+   ],
+   "seats": [
+    "Heart's Home"
+   ],
+   "currentLord": {
+    "id": 681,
+    "name": "Lyonel Corbray"
+   },
+   "heir": {
+    "id": 677,
+    "name": "Lyn Corbray"
+   },
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [
+    "Lady Forlorn"
+   ],
+   "cadetBranches": [],
+   "swornMemberCount": 8,
+   "api": "https://anapioficeandfire.com/api/houses/81",
+   "charactersInBook": 1
+  },
+  {
+   "id": 268,
+   "name": "House Moore",
+   "region": "The Vale",
+   "coatOfArms": "Three bronze spearheads, on a white field, within a bronze embattled border(Argent, three spearheads within a bordure embattled tenné)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/268",
+   "charactersInBook": 1
+  },
+  {
+   "id": 335,
+   "name": "House Ryswell of the Rills",
+   "region": "The North",
+   "coatOfArms": "Bronze, a horse's head sable orbed and maned gules within a bordure engrailed sable",
+   "words": "",
+   "titles": [
+    "Lord of the Rills"
+   ],
+   "seats": [],
+   "currentLord": {
+    "id": 915,
+    "name": "Rodrik Ryswell"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 8,
+   "api": "https://anapioficeandfire.com/api/houses/335",
+   "charactersInBook": 1
+  },
+  {
+   "id": 393,
+   "name": "House Trant of Gallowsgrey",
+   "region": "The Stormlands",
+   "coatOfArms": "A black hanged man, on a blue field(Azure, a hanged man sable)",
+   "words": "So End Our Foes",
+   "titles": [
+    "Lord of Gallowsgrey"
+   ],
+   "seats": [
+    "Gallowsgrey"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 17,
+    "name": "House Baratheon of Storm's End"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/393",
+   "charactersInBook": 1
+  },
+  {
+   "id": 185,
+   "name": "House Hastwyck",
+   "region": "The Reach",
+   "coatOfArms": "Barry olive and ivory",
+   "words": "None so Dutiful",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/185",
+   "charactersInBook": 1
+  },
+  {
+   "id": 441,
+   "name": "House Yarwyck",
+   "region": "The Westerlands",
+   "coatOfArms": "Two bronze halberds crossed between four red diamonds, on a white field(Argent, two halberds saltirewise tenné, hafted sable, between four lozenges gules)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/441",
+   "charactersInBook": 1
+  },
+  {
+   "id": 13,
+   "name": "House Banefort of Banefort",
+   "region": "The Westerlands",
+   "coatOfArms": "A black hooded man, on a grey field, within a fiery tressure(Cendrée, a hooded man sable within a tressure rayonné along the outer edge gules)",
+   "words": "",
+   "titles": [
+    "Lord of Banefort"
+   ],
+   "seats": [
+    "Banefort"
+   ],
+   "currentLord": {
+    "id": 837,
+    "name": "Quenten Banefort"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/13",
+   "charactersInBook": 1
+  },
+  {
+   "id": 118,
+   "name": "House Estren of Wyndhall",
+   "region": "The Westerlands",
+   "coatOfArms": "A green saltire between four red double-headed eagles, on a white field(Argent, a saltire vert between four double-headed eagles displayed gules)",
+   "words": "",
+   "titles": [
+    "Lord of Wyndhall"
+   ],
+   "seats": [
+    "Wyndhall"
+   ],
+   "currentLord": {
+    "id": 860,
+    "name": "Regenard Estren"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 229,
+    "name": "House Lannister of Casterly Rock"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/118",
+   "charactersInBook": 1
+  },
+  {
+   "id": 333,
+   "name": "House Ryger of Willow Wood",
+   "region": "The Riverlands",
+   "coatOfArms": "A green weeping willow, on a white field(Argent, a willow-tree vert)",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Willow Wood"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/333",
+   "charactersInBook": 1
+  },
+  {
+   "id": 34,
+   "name": "House Bolton of the Dreadfort",
+   "region": "The North",
+   "coatOfArms": "A red flayed man on pink de sang",
+   "words": "Our Blades are Sharp",
+   "titles": [
+    "Red King (Age of Heroes)",
+    "Lord of the Dreadfort",
+    "Warden of the North"
+   ],
+   "seats": [
+    "The Dreadfort"
+   ],
+   "currentLord": {
+    "id": 933,
+    "name": "Roose Bolton"
+   },
+   "heir": {
+    "id": 849,
+    "name": "Ramsay Snow"
+   },
+   "overlord": {
+    "id": 16,
+    "name": "House Baratheon of King's Landing"
+   },
+   "founded": "Age of Heroes",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 15,
+   "api": "https://anapioficeandfire.com/api/houses/34",
+   "charactersInBook": 1
+  },
+  {
+   "id": 392,
+   "name": "House Toyne",
+   "region": "The Stormlands",
+   "coatOfArms": "A black winged heart, on a gold field, within a black embattled borderOr, a winged heart within a bordure embattled sable)",
+   "words": "Fly High, Fly Far",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 17,
+    "name": "House Baratheon of Storm's End"
+   },
+   "founded": "",
+   "diedOut": "281 AC in Westeros296 AC in Essos",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/392",
+   "charactersInBook": 1
+  },
+  {
+   "id": 435,
+   "name": "House Wull",
+   "region": "The North",
+   "coatOfArms": "Azure, three wooden buckets tenné, a bordure chequy cendrée and white",
+   "words": "",
+   "titles": [
+    "The Wull",
+    "Lord Wull"
+   ],
+   "seats": [],
+   "currentLord": {
+    "id": 512,
+    "name": "Hugo Wull"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 362,
+    "name": "House Stark of Winterfell"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/435",
+   "charactersInBook": 1
+  },
+  {
+   "id": 416,
+   "name": "House Wayn",
+   "region": "The Riverlands",
+   "coatOfArms": "Four wheels counterchanged on a quartered blue and white field(Quarterly azure and argent, four wheels counterchanged)",
+   "words": "",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 395,
+    "name": "House Tully of Riverrun"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/416",
+   "charactersInBook": 1
+  },
+  {
+   "id": 113,
+   "name": "House Egen",
+   "region": "The Vale",
+   "coatOfArms": "A yellow sun, white crescent moon, and silver star on a blue chief, above a white field(Argent, on a chief azure a moon increscent of the first between a sun-in-splendour or and a mullet of the first)",
+   "words": "By Day or Night",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 7,
+    "name": "House Arryn of the Eyrie"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/113",
+   "charactersInBook": 1
+  },
+  {
+   "id": 87,
+   "name": "House Crane of Red Lake",
+   "region": "The Reach",
+   "coatOfArms": "Azure, cranes in chevron or",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Red Lake"
+   ],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 398,
+    "name": "House Tyrell of Highgarden"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 6,
+   "api": "https://anapioficeandfire.com/api/houses/87",
+   "charactersInBook": 1
+  },
+  {
+   "id": 111,
+   "name": "House Dustin of Barrowton",
+   "region": "The North",
+   "coatOfArms": "Two rusted longaxes with black shafts crossed, a black crown between their points, on yellow",
+   "words": "",
+   "titles": [
+    "Lord of Barrowton"
+   ],
+   "seats": [
+    "Barrow Hall"
+   ],
+   "currentLord": {
+    "id": 166,
+    "name": "Barbrey Dustin"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 3,
+   "api": "https://anapioficeandfire.com/api/houses/111",
+   "charactersInBook": 1
+  },
+  {
+   "id": 430,
+   "name": "House Wode",
+   "region": "The Riverlands",
+   "coatOfArms": "Three white hedgehogs, on a yellow field(Or, three hedgehogs argent)",
+   "words": "Touch Me Not",
+   "titles": [],
+   "seats": [],
+   "currentLord": null,
+   "heir": null,
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/430",
+   "charactersInBook": 1
+  },
+  {
+   "id": 131,
+   "name": "House Flint of Flint's Finger",
+   "region": "The North",
+   "coatOfArms": "Paly sable and cendrée on a pall inverted argent a hand couped of the second",
+   "words": "",
+   "titles": [],
+   "seats": [
+    "Flint's Finger"
+   ],
+   "currentLord": {
+    "id": 1882,
+    "name": "Robin Flint"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 1,
+   "api": "https://anapioficeandfire.com/api/houses/131",
+   "charactersInBook": 1
+  },
+  {
+   "id": 132,
+   "name": "House Flint of Widow's Watch",
+   "region": "The North",
+   "coatOfArms": "Azure, semy of whitecaps argent on a chief wavy Or two eyes of the second irised of the first and pupiled sable",
+   "words": "Ever Vigilant",
+   "titles": [],
+   "seats": [
+    "Widow's Watch"
+   ],
+   "currentLord": {
+    "id": 669,
+    "name": "Lyessa Flint"
+   },
+   "heir": null,
+   "overlord": {
+    "id": 34,
+    "name": "House Bolton of the Dreadfort"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [
+    129,
+    131
+   ],
+   "swornMemberCount": 2,
+   "api": "https://anapioficeandfire.com/api/houses/132",
+   "charactersInBook": 1
+  },
+  {
+   "id": 133,
+   "name": "House Florent of Brightwater Keep",
+   "region": "The Reach",
+   "coatOfArms": "A red fox in a circle of blue flowers on ermine",
+   "words": "",
+   "titles": [
+    "Lord of Brightwater"
+   ],
+   "seats": [
+    "Stripped (formerly Brightwater Keep)"
+   ],
+   "currentLord": {
+    "id": 68,
+    "name": "Alekyne Florent"
+   },
+   "heir": {
+    "id": 742,
+    "name": "Melessa Florent"
+   },
+   "overlord": {
+    "id": 15,
+    "name": "House Baratheon of Dragonstone"
+   },
+   "founded": "",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 14,
+   "api": "https://anapioficeandfire.com/api/houses/133",
+   "charactersInBook": 1
+  },
+  {
+   "id": 27,
+   "name": "House Blackwood of Raventree Hall",
+   "region": "The Riverlands",
+   "coatOfArms": "A flock of ravens surrounding a black shield charged with a dead weirwood, on a scarlet field(Gules, on an escutcheon sable a dead weirwood tree proper, all within an orle of ravens volant sable)",
+   "words": "",
+   "titles": [
+    "Lord of Raventree"
+   ],
+   "seats": [
+    "Raventree Hall"
+   ],
+   "currentLord": {
+    "id": 2045,
+    "name": "Tytos Blackwood"
+   },
+   "heir": {
+    "id": 1241,
+    "name": "Brynden Blackwood"
+   },
+   "overlord": {
+    "id": 10,
+    "name": "House Baelish of Harrenhal"
+   },
+   "founded": "Age of Heroes",
+   "diedOut": "",
+   "ancestralWeapons": [],
+   "cadetBranches": [],
+   "swornMemberCount": 8,
+   "api": "https://anapioficeandfire.com/api/houses/27",
+   "charactersInBook": 1
+  }
+ ]
+}

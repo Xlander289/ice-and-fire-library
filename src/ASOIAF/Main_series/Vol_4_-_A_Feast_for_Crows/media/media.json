@@ -1,0 +1,27 @@
+{
+ "book": "A Feast for Crows",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — A Feast for Crows",
+   "url": "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows"
+  },
+  {
+   "label": "Wikipedia — A Feast for Crows",
+   "url": "https://en.wikipedia.org/wiki/A_Feast_for_Crows"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  },
+  {
+   "label": "History of Westeros — Valar Rereadis (affc)",
+   "url": "https://www.historyofwesteros.com/valar-rereadis/affc/"
+  }
+ ],
+ "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553801507-L.jpg?default=false"
+}

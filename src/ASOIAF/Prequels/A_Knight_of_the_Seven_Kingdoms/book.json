@@ -1,0 +1,44 @@
+{
+  "apiId": 12,
+  "name": "A Knight of the Seven Kingdoms",
+  "isbn": "978-0345533487",
+  "authors": [
+    "George R. R. Martin"
+  ],
+  "numberOfPages": 368,
+  "publisher": "Bantam Books",
+  "country": "United States",
+  "mediaType": "Hardcover",
+  "released": "2015-10-06",
+  "characterCount": 0,
+  "povCharacterCount": 0,
+  "povCharacters": [],
+  "characterIds": [],
+  "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0345533487-L.jpg?default=false",
+  "api": "https://anapioficeandfire.com/api/books/12",
+  "realTitle": "A Knight of the Seven Kingdoms",
+  "contents": [
+    {
+      "name": "The Hedge Knight",
+      "released": "2005-03-09",
+      "pages": 164,
+      "isbn": "978-0976401100"
+    },
+    {
+      "name": "The Sworn Sword",
+      "released": "2008-06-18",
+      "pages": 152,
+      "isbn": "978-0785126508"
+    },
+    {
+      "name": "The Mystery Knight",
+      "released": "2011-03-29",
+      "pages": 416,
+      "isbn": "978-0765360267"
+    }
+  ],
+  "wiki": "A Knight of the Seven Kingdoms  is a collection containing the first three Dunk and Egg novellas by George R. R. Martin. The collection was released on October 6, 2015.\n\n\nContent\nA Knight of the Seven Kingdoms contains the first three Dunk and Egg novellas:\n\nThe Hedge Knight\nThe Sworn Sword\nThe Mystery Knight\n\n\nRelease\nThe original intent was to publish all Dunk and Egg novellas in a series of anthologies, as was done for the first three tales. After that, all the stories would have been collected in one big book. However, by the time The Mystery Knight was released, it became clear that the stories were too long, and that there were going to be too many, so the original plan could not be followed. A series of Dunk and Egg collections have been planned instead.\nThe title The Hedge Knight was the first title that was considered for the first collection. But since there already was confusion between The Hedge Knight novella, and The Hedge Knight graphic novel, this title was not chosen for the collection. The first collection was then titled A Knight of the Seven Kingdoms instead.\nBecause A Knight of the Seven Kingdoms consists of previously-published material, additional content was added for those readers who had previously bought the anthologies containing the three original Dunk and Egg tales. Therefore, the book contains more than 160 illustrations by Gary Gianni throughout the entire book.\nIn several other languages than English, A Knight of the Seven Kingdoms had already been published before October 2015, as several publishers acquired the rights to the novellas and did not wish to wait. These editions of the book, however, do not contain the artwork.\n\n\nReferences and Notes",
+  "wikiUrl": "https://awoiaf.westeros.org/index.php/A_Knight_of_the_Seven_Kingdoms",
+  "note": "Collection of the three Dunk & Egg novellas (originally in anthologies), following Ser Duncan the Tall and his squire Egg (the future Aegon V).",
+  "coverLocal": "src/assets/covers/a-knight-of-the-seven-kingdoms.jpg"
+}

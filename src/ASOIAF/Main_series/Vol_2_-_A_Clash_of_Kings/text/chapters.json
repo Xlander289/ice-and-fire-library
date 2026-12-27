@@ -1,0 +1,593 @@
+{
+ "id": "acok",
+ "book": "A Clash of Kings",
+ "author": "George R. R. Martin",
+ "volume": "Vol_2_-_A_Clash_of_Kings",
+ "format": "markdown",
+ "count": 83,
+ "generatedAt": "2026-12-26T07:42:02.572Z",
+ "source": "Converted from the EPUB supplied by the generator owner for offline reading. Personal use.",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Prologue",
+   "pov": "Cressen",
+   "words": 10121,
+   "file": "text/001-prologue.md"
+  },
+  {
+   "n": 2,
+   "title": "Arya I",
+   "pov": "Arya Stark",
+   "words": 2545,
+   "file": "text/002-arya-i.md"
+  },
+  {
+   "n": 3,
+   "title": "Sansa I",
+   "pov": "Sansa Stark",
+   "words": 4752,
+   "file": "text/003-sansa-i.md"
+  },
+  {
+   "n": 4,
+   "title": "Tyrion I",
+   "pov": "Tyrion Lannister",
+   "words": 5607,
+   "file": "text/004-tyrion-i.md"
+  },
+  {
+   "n": 5,
+   "title": "Bran I",
+   "pov": "Brandon Stark",
+   "words": 3575,
+   "file": "text/005-bran-i.md"
+  },
+  {
+   "n": 6,
+   "title": "Arya II",
+   "pov": "Arya Stark",
+   "words": 3731,
+   "file": "text/006-arya-ii.md"
+  },
+  {
+   "n": 7,
+   "title": "Jon I",
+   "pov": "Jon Snow",
+   "words": 4683,
+   "file": "text/007-jon-i.md"
+  },
+  {
+   "n": 8,
+   "title": "Catelyn I",
+   "pov": "Catelyn Tully",
+   "words": 4971,
+   "file": "text/008-catelyn-i.md"
+  },
+  {
+   "n": 9,
+   "title": "Tyrion II",
+   "pov": "Tyrion Lannister",
+   "words": 4582,
+   "file": "text/009-tyrion-ii.md"
+  },
+  {
+   "n": 10,
+   "title": "Arya III",
+   "pov": "Arya Stark",
+   "words": 3123,
+   "file": "text/010-arya-iii.md"
+  },
+  {
+   "n": 11,
+   "title": "Davos I",
+   "pov": "Davos Seaworth",
+   "words": 6490,
+   "file": "text/011-davos-i.md"
+  },
+  {
+   "n": 12,
+   "title": "Theon I",
+   "pov": "Theon Greyjoy",
+   "words": 8156,
+   "file": "text/012-theon-i.md"
+  },
+  {
+   "n": 13,
+   "title": "Daenerys I",
+   "pov": "Daenerys Targaryen",
+   "words": 5554,
+   "file": "text/013-daenerys-i.md"
+  },
+  {
+   "n": 14,
+   "title": "Jon II",
+   "pov": "Jon Snow",
+   "words": 2402,
+   "file": "text/014-jon-ii.md"
+  },
+  {
+   "n": 15,
+   "title": "Arya IV",
+   "pov": "Arya Stark",
+   "words": 5623,
+   "file": "text/015-arya-iv.md"
+  },
+  {
+   "n": 16,
+   "title": "Tyrion III",
+   "pov": "Tyrion Lannister",
+   "words": 4802,
+   "file": "text/016-tyrion-iii.md"
+  },
+  {
+   "n": 17,
+   "title": "Bran II",
+   "pov": "Brandon Stark",
+   "words": 6119,
+   "file": "text/017-bran-ii.md"
+  },
+  {
+   "n": 18,
+   "title": "Tyrion IV",
+   "pov": "Tyrion Lannister",
+   "words": 5601,
+   "file": "text/018-tyrion-iv.md"
+  },
+  {
+   "n": 19,
+   "title": "Sansa II",
+   "pov": "Sansa Stark",
+   "words": 3327,
+   "file": "text/019-sansa-ii.md"
+  },
+  {
+   "n": 20,
+   "title": "Arya V",
+   "pov": "Arya Stark",
+   "words": 5991,
+   "file": "text/020-arya-v.md"
+  },
+  {
+   "n": 21,
+   "title": "Tyrion V",
+   "pov": "Tyrion Lannister",
+   "words": 5173,
+   "file": "text/021-tyrion-v.md"
+  },
+  {
+   "n": 22,
+   "title": "Bran III",
+   "pov": "Brandon Stark",
+   "words": 3635,
+   "file": "text/022-bran-iii.md"
+  },
+  {
+   "n": 23,
+   "title": "Catelyn II",
+   "pov": "Catelyn Tully",
+   "words": 6820,
+   "file": "text/023-catelyn-ii.md"
+  },
+  {
+   "n": 24,
+   "title": "Jon III",
+   "pov": "Jon Snow",
+   "words": 7866,
+   "file": "text/024-jon-iii.md"
+  },
+  {
+   "n": 25,
+   "title": "Theon II",
+   "pov": "Theon Greyjoy",
+   "words": 6658,
+   "file": "text/025-theon-ii.md"
+  },
+  {
+   "n": 26,
+   "title": "Tyrion VI",
+   "pov": "Tyrion Lannister",
+   "words": 5055,
+   "file": "text/026-tyrion-vi.md"
+  },
+  {
+   "n": 27,
+   "title": "Arya VI",
+   "pov": "Arya Stark",
+   "words": 2821,
+   "file": "text/027-arya-vi.md"
+  },
+  {
+   "n": 28,
+   "title": "Daenerys II",
+   "pov": "Daenerys Targaryen",
+   "words": 3590,
+   "file": "text/028-daenerys-ii.md"
+  },
+  {
+   "n": 29,
+   "title": "Bran IV",
+   "pov": "Brandon Stark",
+   "words": 3341,
+   "file": "text/029-bran-iv.md"
+  },
+  {
+   "n": 30,
+   "title": "Tyrion VII",
+   "pov": "Tyrion Lannister",
+   "words": 3417,
+   "file": "text/030-tyrion-vii.md"
+  },
+  {
+   "n": 31,
+   "title": "Arya VII",
+   "pov": "Arya Stark",
+   "words": 5069,
+   "file": "text/031-arya-vii.md"
+  },
+  {
+   "n": 32,
+   "title": "Catelyn III",
+   "pov": "Catelyn Tully",
+   "words": 4975,
+   "file": "text/032-catelyn-iii.md"
+  },
+  {
+   "n": 33,
+   "title": "Sansa III",
+   "pov": "Sansa Stark",
+   "words": 3020,
+   "file": "text/033-sansa-iii.md"
+  },
+  {
+   "n": 34,
+   "title": "Catelyn IV",
+   "pov": "Catelyn Tully",
+   "words": 3856,
+   "file": "text/034-catelyn-iv.md"
+  },
+  {
+   "n": 35,
+   "title": "Jon IV",
+   "pov": "Jon Snow",
+   "words": 3764,
+   "file": "text/035-jon-iv.md"
+  },
+  {
+   "n": 36,
+   "title": "Bran V",
+   "pov": "Brandon Stark",
+   "words": 2612,
+   "file": "text/036-bran-v.md"
+  },
+  {
+   "n": 37,
+   "title": "Tyrion VIII",
+   "pov": "Tyrion Lannister",
+   "words": 2829,
+   "file": "text/037-tyrion-viii.md"
+  },
+  {
+   "n": 38,
+   "title": "Theon III",
+   "pov": "Theon Greyjoy",
+   "words": 3089,
+   "file": "text/038-theon-iii.md"
+  },
+  {
+   "n": 39,
+   "title": "Arya VIII",
+   "pov": "Arya Stark",
+   "words": 3318,
+   "file": "text/039-arya-viii.md"
+  },
+  {
+   "n": 40,
+   "title": "Catelyn V",
+   "pov": "Catelyn Tully",
+   "words": 5623,
+   "file": "text/040-catelyn-v.md"
+  },
+  {
+   "n": 41,
+   "title": "Daenerys III",
+   "pov": "Daenerys Targaryen",
+   "words": 4340,
+   "file": "text/041-daenerys-iii.md"
+  },
+  {
+   "n": 42,
+   "title": "Tyrion IX",
+   "pov": "Tyrion Lannister",
+   "words": 5542,
+   "file": "text/042-tyrion-ix.md"
+  },
+  {
+   "n": 43,
+   "title": "Davos II",
+   "pov": "Davos Seaworth",
+   "words": 6840,
+   "file": "text/043-davos-ii.md"
+  },
+  {
+   "n": 44,
+   "title": "Jon V",
+   "pov": "Jon Snow",
+   "words": 3177,
+   "file": "text/044-jon-v.md"
+  },
+  {
+   "n": 45,
+   "title": "Tyrion X",
+   "pov": "Tyrion Lannister",
+   "words": 4899,
+   "file": "text/045-tyrion-x.md"
+  },
+  {
+   "n": 46,
+   "title": "Catelyn VI",
+   "pov": "Catelyn Tully",
+   "words": 4460,
+   "file": "text/046-catelyn-vi.md"
+  },
+  {
+   "n": 47,
+   "title": "Bran VI",
+   "pov": "Brandon Stark",
+   "words": 3782,
+   "file": "text/047-bran-vi.md"
+  },
+  {
+   "n": 48,
+   "title": "Arya IX",
+   "pov": "Arya Stark",
+   "words": 7036,
+   "file": "text/048-arya-ix.md"
+  },
+  {
+   "n": 49,
+   "title": "Daenerys IV",
+   "pov": "Daenerys Targaryen",
+   "words": 4329,
+   "file": "text/049-daenerys-iv.md"
+  },
+  {
+   "n": 50,
+   "title": "Tyrion XI",
+   "pov": "Tyrion Lannister",
+   "words": 3555,
+   "file": "text/050-tyrion-xi.md"
+  },
+  {
+   "n": 51,
+   "title": "Theon IV",
+   "pov": "Theon Greyjoy",
+   "words": 5467,
+   "file": "text/051-theon-iv.md"
+  },
+  {
+   "n": 52,
+   "title": "Jon VI",
+   "pov": "Jon Snow",
+   "words": 4812,
+   "file": "text/052-jon-vi.md"
+  },
+  {
+   "n": 53,
+   "title": "Sansa IV",
+   "pov": "Sansa Stark",
+   "words": 4016,
+   "file": "text/053-sansa-iv.md"
+  },
+  {
+   "n": 54,
+   "title": "Jon VII",
+   "pov": "Jon Snow",
+   "words": 3241,
+   "file": "text/054-jon-vii.md"
+  },
+  {
+   "n": 55,
+   "title": "Tyrion XII",
+   "pov": "Tyrion Lannister",
+   "words": 3277,
+   "file": "text/055-tyrion-xii.md"
+  },
+  {
+   "n": 56,
+   "title": "Catelyn VII",
+   "pov": "Catelyn Tully",
+   "words": 5647,
+   "file": "text/056-catelyn-vii.md"
+  },
+  {
+   "n": 57,
+   "title": "Theon V",
+   "pov": "Theon Greyjoy",
+   "words": 3753,
+   "file": "text/057-theon-v.md"
+  },
+  {
+   "n": 58,
+   "title": "Sansa V",
+   "pov": "Sansa Stark",
+   "words": 2603,
+   "file": "text/058-sansa-v.md"
+  },
+  {
+   "n": 59,
+   "title": "Davos III",
+   "pov": "Davos Seaworth",
+   "words": 6088,
+   "file": "text/059-davos-iii.md"
+  },
+  {
+   "n": 60,
+   "title": "Tyrion XIII",
+   "pov": "Tyrion Lannister",
+   "words": 2304,
+   "file": "text/060-tyrion-xiii.md"
+  },
+  {
+   "n": 61,
+   "title": "Sansa VI",
+   "pov": "Sansa Stark",
+   "words": 2516,
+   "file": "text/061-sansa-vi.md"
+  },
+  {
+   "n": 62,
+   "title": "Tyrion XIV",
+   "pov": "Tyrion Lannister",
+   "words": 3098,
+   "file": "text/062-tyrion-xiv.md"
+  },
+  {
+   "n": 63,
+   "title": "Sansa VII",
+   "pov": "Sansa Stark",
+   "words": 2872,
+   "file": "text/063-sansa-vii.md"
+  },
+  {
+   "n": 64,
+   "title": "Daenerys V",
+   "pov": "Daenerys Targaryen",
+   "words": 4958,
+   "file": "text/064-daenerys-v.md"
+  },
+  {
+   "n": 65,
+   "title": "Arya X",
+   "pov": "Arya Stark",
+   "words": 6622,
+   "file": "text/065-arya-x.md"
+  },
+  {
+   "n": 66,
+   "title": "Sansa VIII",
+   "pov": "Sansa Stark",
+   "words": 3789,
+   "file": "text/066-sansa-viii.md"
+  },
+  {
+   "n": 67,
+   "title": "Theon VI",
+   "pov": "Theon Greyjoy",
+   "words": 4877,
+   "file": "text/067-theon-vi.md"
+  },
+  {
+   "n": 68,
+   "title": "Tyrion XV",
+   "pov": "Tyrion Lannister",
+   "words": 3794,
+   "file": "text/068-tyrion-xv.md"
+  },
+  {
+   "n": 69,
+   "title": "Jon VIII",
+   "pov": "Jon Snow",
+   "words": 4452,
+   "file": "text/069-jon-viii.md"
+  },
+  {
+   "n": 70,
+   "title": "Bran VII",
+   "pov": "Brandon Stark",
+   "words": 4540,
+   "file": "text/070-bran-vii.md"
+  },
+  {
+   "n": 71,
+   "title": "The King On The Iron Throne",
+   "pov": "",
+   "words": 490,
+   "file": "text/071-the-king-on-the-iron-throne.md"
+  },
+  {
+   "n": 72,
+   "title": "The King In The Narrow Sea",
+   "pov": "",
+   "words": 292,
+   "file": "text/072-the-king-in-the-narrow-sea.md"
+  },
+  {
+   "n": 73,
+   "title": "The King In Highgarden",
+   "pov": "",
+   "words": 296,
+   "file": "text/073-the-king-in-highgarden.md"
+  },
+  {
+   "n": 74,
+   "title": "The King In The North",
+   "pov": "",
+   "words": 812,
+   "file": "text/074-the-king-in-the-north.md"
+  },
+  {
+   "n": 75,
+   "title": "The Queen Across The Water",
+   "pov": "",
+   "words": 286,
+   "file": "text/075-the-queen-across-the-water.md"
+  },
+  {
+   "n": 76,
+   "title": "House Arryn",
+   "pov": "",
+   "words": 273,
+   "file": "text/076-house-arryn.md"
+  },
+  {
+   "n": 77,
+   "title": "House Florent",
+   "pov": "",
+   "words": 181,
+   "file": "text/077-house-florent.md"
+  },
+  {
+   "n": 78,
+   "title": "House Frey",
+   "pov": "",
+   "words": 1044,
+   "file": "text/078-house-frey.md"
+  },
+  {
+   "n": 79,
+   "title": "House Greyjoy",
+   "pov": "",
+   "words": 256,
+   "file": "text/079-house-greyjoy.md"
+  },
+  {
+   "n": 80,
+   "title": "House Lannister",
+   "pov": "",
+   "words": 367,
+   "file": "text/080-house-lannister.md"
+  },
+  {
+   "n": 81,
+   "title": "House Martell",
+   "pov": "",
+   "words": 197,
+   "file": "text/081-house-martell.md"
+  },
+  {
+   "n": 82,
+   "title": "House Tyrell",
+   "pov": "",
+   "words": 237,
+   "file": "text/082-house-tyrell.md"
+  },
+  {
+   "n": 83,
+   "title": "The Men Of The Night's Watch",
+   "pov": "",
+   "words": 272,
+   "file": "text/083-the-men-of-the-night-s-watch.md"
+  }
+ ]
+}

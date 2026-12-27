@@ -1,0 +1,23 @@
+{
+ "book": "The Rogue Prince",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — The Rogue Prince",
+   "url": "https://awoiaf.westeros.org/index.php/The_Rogue_Prince"
+  },
+  {
+   "label": "Wikipedia — The Rogue Prince",
+   "url": "https://en.wikipedia.org/wiki/The_Rogue_Prince"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  }
+ ],
+ "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0345537263-L.jpg?default=false"
+}

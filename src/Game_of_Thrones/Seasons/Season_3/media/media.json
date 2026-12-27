@@ -1,0 +1,21 @@
+{
+ "season": 3,
+ "links": [
+  {
+   "label": "Wikipedia — Season 3 episodes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Game_of_Thrones_episodes#Season_3"
+  },
+  {
+   "label": "Fandom — Season 3",
+   "url": "https://gameofthrones.fandom.com/wiki/Season_3"
+  },
+  {
+   "label": "IMDb — Season 3 episodes",
+   "url": "https://www.imdb.com/title/tt1480055/episodes?season=3"
+  },
+  {
+   "label": "ThronesAPI characters (portraits)",
+   "url": "https://thronesapi.com/"
+  }
+ ]
+}

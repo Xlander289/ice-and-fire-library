@@ -1,0 +1,670 @@
+{
+ "id": "adwd",
+ "book": "A Dance with Dragons",
+ "author": "George R. R. Martin",
+ "volume": "Vol_5_-_A_Dance_with_Dragons",
+ "format": "markdown",
+ "count": 94,
+ "generatedAt": "2026-12-26T07:42:49.724Z",
+ "source": "Converted from the EPUB supplied by the generator owner for offline reading. Personal use.",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Prologue",
+   "pov": "Varamyr Sixskins",
+   "words": 6077,
+   "file": "text/001-prologue.md"
+  },
+  {
+   "n": 2,
+   "title": "Tyrion I",
+   "pov": "Tyrion Lannister",
+   "words": 6799,
+   "file": "text/002-tyrion-i.md"
+  },
+  {
+   "n": 3,
+   "title": "Daenerys I",
+   "pov": "Daenerys Targaryen",
+   "words": 6552,
+   "file": "text/003-daenerys-i.md"
+  },
+  {
+   "n": 4,
+   "title": "Jon I",
+   "pov": "Jon Snow",
+   "words": 5934,
+   "file": "text/004-jon-i.md"
+  },
+  {
+   "n": 5,
+   "title": "Bran I",
+   "pov": "Brandon Stark",
+   "words": 4780,
+   "file": "text/005-bran-i.md"
+  },
+  {
+   "n": 6,
+   "title": "Tyrion II",
+   "pov": "Tyrion Lannister",
+   "words": 5356,
+   "file": "text/006-tyrion-ii.md"
+  },
+  {
+   "n": 7,
+   "title": "The Merchant's Man",
+   "pov": "Quentyn Martell",
+   "words": 5155,
+   "file": "text/007-the-merchant-s-man.md"
+  },
+  {
+   "n": 8,
+   "title": "Jon II",
+   "pov": "Jon Snow",
+   "words": 7554,
+   "file": "text/008-jon-ii.md"
+  },
+  {
+   "n": 9,
+   "title": "Tyrion III",
+   "pov": "Tyrion Lannister",
+   "words": 4375,
+   "file": "text/009-tyrion-iii.md"
+  },
+  {
+   "n": 10,
+   "title": "Davos I",
+   "pov": "Davos Seaworth",
+   "words": 4769,
+   "file": "text/010-davos-i.md"
+  },
+  {
+   "n": 11,
+   "title": "Jon III",
+   "pov": "Jon Snow",
+   "words": 6184,
+   "file": "text/011-jon-iii.md"
+  },
+  {
+   "n": 12,
+   "title": "Daenerys II",
+   "pov": "Daenerys Targaryen",
+   "words": 5819,
+   "file": "text/012-daenerys-ii.md"
+  },
+  {
+   "n": 13,
+   "title": "Reek I",
+   "pov": "Theon Greyjoy",
+   "words": 3726,
+   "file": "text/013-reek-i.md"
+  },
+  {
+   "n": 14,
+   "title": "Bran II",
+   "pov": "Brandon Stark",
+   "words": 4293,
+   "file": "text/014-bran-ii.md"
+  },
+  {
+   "n": 15,
+   "title": "Tyrion IV",
+   "pov": "Tyrion Lannister",
+   "words": 5641,
+   "file": "text/015-tyrion-iv.md"
+  },
+  {
+   "n": 16,
+   "title": "Davos II",
+   "pov": "Davos Seaworth",
+   "words": 4796,
+   "file": "text/016-davos-ii.md"
+  },
+  {
+   "n": 17,
+   "title": "Daenerys III",
+   "pov": "Daenerys Targaryen",
+   "words": 6524,
+   "file": "text/017-daenerys-iii.md"
+  },
+  {
+   "n": 18,
+   "title": "Jon IV",
+   "pov": "Jon Snow",
+   "words": 5927,
+   "file": "text/018-jon-iv.md"
+  },
+  {
+   "n": 19,
+   "title": "Tyrion V",
+   "pov": "Tyrion Lannister",
+   "words": 4750,
+   "file": "text/019-tyrion-v.md"
+  },
+  {
+   "n": 20,
+   "title": "Davos III",
+   "pov": "Davos Seaworth",
+   "words": 4346,
+   "file": "text/020-davos-iii.md"
+  },
+  {
+   "n": 21,
+   "title": "Reek II",
+   "pov": "Theon Greyjoy",
+   "words": 6281,
+   "file": "text/021-reek-ii.md"
+  },
+  {
+   "n": 22,
+   "title": "Jon V",
+   "pov": "Jon Snow",
+   "words": 3974,
+   "file": "text/022-jon-v.md"
+  },
+  {
+   "n": 23,
+   "title": "Tyrion VI",
+   "pov": "Tyrion Lannister",
+   "words": 7388,
+   "file": "text/023-tyrion-vi.md"
+  },
+  {
+   "n": 24,
+   "title": "Daenerys IV",
+   "pov": "Daenerys Targaryen",
+   "words": 5529,
+   "file": "text/024-daenerys-iv.md"
+  },
+  {
+   "n": 25,
+   "title": "The Lost Lord",
+   "pov": "Jon Connington",
+   "words": 5920,
+   "file": "text/025-the-lost-lord.md"
+  },
+  {
+   "n": 26,
+   "title": "The Windblown",
+   "pov": "Quentyn Martell",
+   "words": 5347,
+   "file": "text/026-the-windblown.md"
+  },
+  {
+   "n": 27,
+   "title": "The Wayward Bride",
+   "pov": "Asha Greyjoy",
+   "words": 8490,
+   "file": "text/027-the-wayward-bride.md"
+  },
+  {
+   "n": 28,
+   "title": "Tyrion VII",
+   "pov": "Tyrion Lannister",
+   "words": 9412,
+   "file": "text/028-tyrion-vii.md"
+  },
+  {
+   "n": 29,
+   "title": "Jon VI",
+   "pov": "Jon Snow",
+   "words": 4185,
+   "file": "text/029-jon-vi.md"
+  },
+  {
+   "n": 30,
+   "title": "Davos IV",
+   "pov": "Davos Seaworth",
+   "words": 5760,
+   "file": "text/030-davos-iv.md"
+  },
+  {
+   "n": 31,
+   "title": "Daenerys V",
+   "pov": "Daenerys Targaryen",
+   "words": 4823,
+   "file": "text/031-daenerys-v.md"
+  },
+  {
+   "n": 32,
+   "title": "Melisandre I",
+   "pov": "Melisandre",
+   "words": 5704,
+   "file": "text/032-melisandre-i.md"
+  },
+  {
+   "n": 33,
+   "title": "Reek III",
+   "pov": "Theon Greyjoy",
+   "words": 6091,
+   "file": "text/033-reek-iii.md"
+  },
+  {
+   "n": 34,
+   "title": "Tyrion VIII",
+   "pov": "Tyrion Lannister",
+   "words": 6055,
+   "file": "text/034-tyrion-viii.md"
+  },
+  {
+   "n": 35,
+   "title": "Bran III",
+   "pov": "Brandon Stark",
+   "words": 6075,
+   "file": "text/035-bran-iii.md"
+  },
+  {
+   "n": 36,
+   "title": "Jon VII",
+   "pov": "Jon Snow",
+   "words": 5229,
+   "file": "text/036-jon-vii.md"
+  },
+  {
+   "n": 37,
+   "title": "Daenerys VI",
+   "pov": "Daenerys Targaryen",
+   "words": 4726,
+   "file": "text/037-daenerys-vi.md"
+  },
+  {
+   "n": 38,
+   "title": "The Prince of Winterfell",
+   "pov": "Theon Greyjoy",
+   "words": 7498,
+   "file": "text/038-the-prince-of-winterfell.md"
+  },
+  {
+   "n": 39,
+   "title": "The Watcher",
+   "pov": "Areo Hotah",
+   "words": 6086,
+   "file": "text/039-the-watcher.md"
+  },
+  {
+   "n": 40,
+   "title": "Jon VIII",
+   "pov": "Jon Snow",
+   "words": 3978,
+   "file": "text/040-jon-viii.md"
+  },
+  {
+   "n": 41,
+   "title": "Tyrion IX",
+   "pov": "Tyrion Lannister",
+   "words": 5347,
+   "file": "text/041-tyrion-ix.md"
+  },
+  {
+   "n": 42,
+   "title": "The Turncloak",
+   "pov": "Theon Greyjoy",
+   "words": 5676,
+   "file": "text/042-the-turncloak.md"
+  },
+  {
+   "n": 43,
+   "title": "The King's Prize",
+   "pov": "Asha Greyjoy",
+   "words": 6361,
+   "file": "text/043-the-king-s-prize.md"
+  },
+  {
+   "n": 44,
+   "title": "Daenerys VII",
+   "pov": "Daenerys Targaryen",
+   "words": 6302,
+   "file": "text/044-daenerys-vii.md"
+  },
+  {
+   "n": 45,
+   "title": "Jon IX",
+   "pov": "Jon Snow",
+   "words": 5823,
+   "file": "text/045-jon-ix.md"
+  },
+  {
+   "n": 46,
+   "title": "The Blind Girl",
+   "pov": "Arya Stark",
+   "words": 5521,
+   "file": "text/046-the-blind-girl.md"
+  },
+  {
+   "n": 47,
+   "title": "A Ghost in Winterfell",
+   "pov": "Theon Greyjoy",
+   "words": 5416,
+   "file": "text/047-a-ghost-in-winterfell.md"
+  },
+  {
+   "n": 48,
+   "title": "Tyrion X",
+   "pov": "Tyrion Lannister",
+   "words": 6086,
+   "file": "text/048-tyrion-x.md"
+  },
+  {
+   "n": 49,
+   "title": "Jaime I",
+   "pov": "Jaime Lannister",
+   "words": 6099,
+   "file": "text/049-jaime-i.md"
+  },
+  {
+   "n": 50,
+   "title": "Jon X",
+   "pov": "Jon Snow",
+   "words": 5791,
+   "file": "text/050-jon-x.md"
+  },
+  {
+   "n": 51,
+   "title": "Daenerys VIII",
+   "pov": "Daenerys Targaryen",
+   "words": 5062,
+   "file": "text/051-daenerys-viii.md"
+  },
+  {
+   "n": 52,
+   "title": "Theon I",
+   "pov": "Theon Greyjoy",
+   "words": 6326,
+   "file": "text/052-theon-i.md"
+  },
+  {
+   "n": 53,
+   "title": "Daenerys IX",
+   "pov": "Daenerys Targaryen",
+   "words": 5620,
+   "file": "text/053-daenerys-ix.md"
+  },
+  {
+   "n": 54,
+   "title": "Jon XI",
+   "pov": "Jon Snow",
+   "words": 7042,
+   "file": "text/054-jon-xi.md"
+  },
+  {
+   "n": 55,
+   "title": "Cersei I",
+   "pov": "Cersei Lannister",
+   "words": 5740,
+   "file": "text/055-cersei-i.md"
+  },
+  {
+   "n": 56,
+   "title": "The Queensguard",
+   "pov": "Barristan Selmy",
+   "words": 4742,
+   "file": "text/056-the-queensguard.md"
+  },
+  {
+   "n": 57,
+   "title": "The Iron Suitor",
+   "pov": "Victarion Greyjoy",
+   "words": 5745,
+   "file": "text/057-the-iron-suitor.md"
+  },
+  {
+   "n": 58,
+   "title": "Tyrion XI",
+   "pov": "Tyrion Lannister",
+   "words": 6620,
+   "file": "text/058-tyrion-xi.md"
+  },
+  {
+   "n": 59,
+   "title": "Jon XII",
+   "pov": "Jon Snow",
+   "words": 5955,
+   "file": "text/059-jon-xii.md"
+  },
+  {
+   "n": 60,
+   "title": "The Discarded Knight",
+   "pov": "Barristan Selmy",
+   "words": 4110,
+   "file": "text/060-the-discarded-knight.md"
+  },
+  {
+   "n": 61,
+   "title": "The Spurned Suitor",
+   "pov": "Quentyn Martell",
+   "words": 3215,
+   "file": "text/061-the-spurned-suitor.md"
+  },
+  {
+   "n": 62,
+   "title": "The Griffin Reborn",
+   "pov": "Jon Connington",
+   "words": 5481,
+   "file": "text/062-the-griffin-reborn.md"
+  },
+  {
+   "n": 63,
+   "title": "The Sacrifice",
+   "pov": "Asha Greyjoy",
+   "words": 5842,
+   "file": "text/063-the-sacrifice.md"
+  },
+  {
+   "n": 64,
+   "title": "Victarion II",
+   "pov": "Victarion Greyjoy",
+   "words": 3685,
+   "file": "text/064-victarion-ii.md"
+  },
+  {
+   "n": 65,
+   "title": "The Ugly Little Girl",
+   "pov": "Arya Stark",
+   "words": 5758,
+   "file": "text/065-the-ugly-little-girl.md"
+  },
+  {
+   "n": 66,
+   "title": "Cersei II",
+   "pov": "Cersei Lannister",
+   "words": 5610,
+   "file": "text/066-cersei-ii.md"
+  },
+  {
+   "n": 67,
+   "title": "Tyrion XII",
+   "pov": "Tyrion Lannister",
+   "words": 5031,
+   "file": "text/067-tyrion-xii.md"
+  },
+  {
+   "n": 68,
+   "title": "The Kingbreaker",
+   "pov": "Barristan Selmy",
+   "words": 6459,
+   "file": "text/068-the-kingbreaker.md"
+  },
+  {
+   "n": 69,
+   "title": "The Dragontamer",
+   "pov": "Quentyn Martell",
+   "words": 4933,
+   "file": "text/069-the-dragontamer.md"
+  },
+  {
+   "n": 70,
+   "title": "Jon XIII",
+   "pov": "Jon Snow",
+   "words": 6215,
+   "file": "text/070-jon-xiii.md"
+  },
+  {
+   "n": 71,
+   "title": "The Queen's Hand",
+   "pov": "Barristan Selmy",
+   "words": 6446,
+   "file": "text/071-the-queen-s-hand.md"
+  },
+  {
+   "n": 72,
+   "title": "Daenerys X",
+   "pov": "Daenerys Targaryen",
+   "words": 6772,
+   "file": "text/072-daenerys-x.md"
+  },
+  {
+   "n": 73,
+   "title": "Epilogue",
+   "pov": "Kevan Lannister",
+   "words": 6928,
+   "file": "text/073-epilogue.md"
+  },
+  {
+   "n": 74,
+   "title": "Westeros",
+   "pov": "",
+   "words": 866,
+   "file": "text/074-westeros.md"
+  },
+  {
+   "n": 75,
+   "title": "The King At The Wall",
+   "pov": "",
+   "words": 296,
+   "file": "text/075-the-king-at-the-wall.md"
+  },
+  {
+   "n": 76,
+   "title": "King Of The Isles And The North",
+   "pov": "",
+   "words": 550,
+   "file": "text/076-king-of-the-isles-and-the-north.md"
+  },
+  {
+   "n": 77,
+   "title": "House Arryn",
+   "pov": "",
+   "words": 479,
+   "file": "text/077-house-arryn.md"
+  },
+  {
+   "n": 78,
+   "title": "House Baratheon",
+   "pov": "",
+   "words": 698,
+   "file": "text/078-house-baratheon.md"
+  },
+  {
+   "n": 79,
+   "title": "House Frey",
+   "pov": "",
+   "words": 471,
+   "file": "text/079-house-frey.md"
+  },
+  {
+   "n": 80,
+   "title": "House Lannister",
+   "pov": "",
+   "words": 490,
+   "file": "text/080-house-lannister.md"
+  },
+  {
+   "n": 81,
+   "title": "House Martell",
+   "pov": "",
+   "words": 459,
+   "file": "text/081-house-martell.md"
+  },
+  {
+   "n": 82,
+   "title": "House Stark",
+   "pov": "",
+   "words": 956,
+   "file": "text/082-house-stark.md"
+  },
+  {
+   "n": 83,
+   "title": "House Tully",
+   "pov": "",
+   "words": 338,
+   "file": "text/083-house-tully.md"
+  },
+  {
+   "n": 84,
+   "title": "House Tyrell",
+   "pov": "",
+   "words": 484,
+   "file": "text/084-house-tyrell.md"
+  },
+  {
+   "n": 85,
+   "title": "The Sworn Brothers Of The Night’s Watch",
+   "pov": "",
+   "words": 298,
+   "file": "text/085-the-sworn-brothers-of-the-night-s-watch.md"
+  },
+  {
+   "n": 86,
+   "title": "The Wildlings, Or The Free Folk",
+   "pov": "",
+   "words": 364,
+   "file": "text/086-the-wildlings-or-the-free-folk.md"
+  },
+  {
+   "n": 87,
+   "title": "Beyond The Wall",
+   "pov": "",
+   "words": 173,
+   "file": "text/087-beyond-the-wall.md"
+  },
+  {
+   "n": 88,
+   "title": "In Braavos",
+   "pov": "",
+   "words": 214,
+   "file": "text/088-in-braavos.md"
+  },
+  {
+   "n": 89,
+   "title": "In Old Volantis",
+   "pov": "",
+   "words": 117,
+   "file": "text/089-in-old-volantis.md"
+  },
+  {
+   "n": 90,
+   "title": "On Slaver’s Bay",
+   "pov": "",
+   "words": 196,
+   "file": "text/090-on-slaver-s-bay.md"
+  },
+  {
+   "n": 91,
+   "title": "The Queen Across The Water",
+   "pov": "",
+   "words": 902,
+   "file": "text/091-the-queen-across-the-water.md"
+  },
+  {
+   "n": 92,
+   "title": "The Sellswords Men And Women Of The Free Companies",
+   "pov": "",
+   "words": 411,
+   "file": "text/092-the-sellswords-men-and-women-of-the-free-companies.md"
+  },
+  {
+   "n": 93,
+   "title": "Acknowledgments",
+   "pov": "",
+   "words": 321,
+   "file": "text/093-acknowledgments.md"
+  },
+  {
+   "n": 94,
+   "title": "About The Author",
+   "pov": "",
+   "words": 119,
+   "file": "text/094-about-the-author.md"
+  }
+ ]
+}

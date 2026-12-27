@@ -1,0 +1,205 @@
+{
+ "book": "The Hedge Knight",
+ "generatedAt": "2026-12-26T06:06:30.702Z",
+ "seats": [
+  {
+   "place": "Ashford",
+   "region": "The Reach",
+   "houses": [
+    "House Ashford of Ashford"
+   ]
+  },
+  {
+   "place": "Blackhaven",
+   "region": "The Stormlands",
+   "houses": [
+    "House Dondarrion of Blackhaven"
+   ]
+  },
+  {
+   "place": "Casterly Rock",
+   "region": "The Westerlands",
+   "houses": [
+    "House Lannister of Casterly Rock"
+   ]
+  },
+  {
+   "place": "Cider Hall",
+   "region": "The Reach",
+   "houses": [
+    "House Fossoway of Cider Hall"
+   ]
+  },
+  {
+   "place": "Crakehall",
+   "region": "The Westerlands",
+   "houses": [
+    "House Crakehall of Crakehall"
+   ]
+  },
+  {
+   "place": "Crow's Nest",
+   "region": "The Stormlands",
+   "houses": [
+    "House Morrigen of Crow's Nest"
+   ]
+  },
+  {
+   "place": "Dragonstone (House Baratheon of Dragonstone)",
+   "region": "The Stormlands",
+   "houses": [
+    "House Baratheon of Storm's End"
+   ]
+  },
+  {
+   "place": "Highgarden",
+   "region": "The Reach",
+   "houses": [
+    "House Tyrell of Highgarden"
+   ]
+  },
+  {
+   "place": "Honeyholt",
+   "region": "The Reach",
+   "houses": [
+    "House Beesbury of Honeyholt"
+   ]
+  },
+  {
+   "place": "New Barrel",
+   "region": "The Reach",
+   "houses": [
+    "House Fossoway of New Barrel"
+   ]
+  },
+  {
+   "place": "Nightsong",
+   "region": "The Stormlands",
+   "houses": [
+    "House Caron of Nightsong"
+   ]
+  },
+  {
+   "place": "Old Palace within Sunspear",
+   "region": "Dorne",
+   "houses": [
+    "House Nymeros Martell of Sunspear"
+   ]
+  },
+  {
+   "place": "Oldtown",
+   "region": "The Reach",
+   "houses": [
+    "House Hightower of the Hightower"
+   ]
+  },
+  {
+   "place": "Parchments",
+   "region": "The Stormlands",
+   "houses": [
+    "House Penrose of Parchments"
+   ]
+  },
+  {
+   "place": "Rain House",
+   "region": "The Stormlands",
+   "houses": [
+    "House Wylde of Rain House"
+   ]
+  },
+  {
+   "place": "Raventree Hall",
+   "region": "The Riverlands",
+   "houses": [
+    "House Blackwood of Raventree Hall"
+   ]
+  },
+  {
+   "place": "Red Keep (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "Scattered (formerly Riverrun)",
+   "region": "The Riverlands",
+   "houses": [
+    "House Tully of Riverrun"
+   ]
+  },
+  {
+   "place": "Seagard",
+   "region": "The Riverlands",
+   "houses": [
+    "House Mallister of Seagard"
+   ]
+  },
+  {
+   "place": "Stone Hedge",
+   "region": "The Riverlands",
+   "houses": [
+    "House Bracken of Stone Hedge"
+   ]
+  },
+  {
+   "place": "Stonehelm",
+   "region": "The Stormlands",
+   "houses": [
+    "House Swann of Stonehelm"
+   ]
+  },
+  {
+   "place": "Storm's End",
+   "region": "The Stormlands",
+   "houses": [
+    "House Baratheon of Storm's End"
+   ]
+  },
+  {
+   "place": "Summerhall (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "The Arbor",
+   "region": "The Reach",
+   "houses": [
+    "House Redwyne of the Arbor"
+   ]
+  },
+  {
+   "place": "The Crag",
+   "region": "The Westerlands",
+   "houses": [
+    "House Westerling of the Crag"
+   ]
+  },
+  {
+   "place": "The Hightower",
+   "region": "The Reach",
+   "houses": [
+    "House Hightower of the Hightower"
+   ]
+  },
+  {
+   "place": "The Twins",
+   "region": "The Riverlands",
+   "houses": [
+    "House Frey of the Crossing"
+   ]
+  }
+ ],
+ "regions": [
+  "Dorne",
+  "The Crownlands",
+  "The Reach",
+  "The Riverlands",
+  "The Stormlands",
+  "The Vale",
+  "The Westerlands"
+ ],
+ "source": "House seats/regions from An API of Ice and Fire"
+}

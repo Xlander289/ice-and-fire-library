@@ -1,0 +1,1146 @@
+{
+ "book": "A Dance with Dragons",
+ "generatedAt": "2026-12-26T06:06:30.702Z",
+ "seats": [
+  {
+   "place": "Acorn Hall",
+   "region": "The Riverlands",
+   "houses": [
+    "House Smallwood of Acorn Hall"
+   ]
+  },
+  {
+   "place": "Ashemark",
+   "region": "The Westerlands",
+   "houses": [
+    "House Marbrand of Ashemark"
+   ]
+  },
+  {
+   "place": "Atranta",
+   "region": "The Riverlands",
+   "houses": [
+    "House Vance of Atranta"
+   ]
+  },
+  {
+   "place": "Banefort",
+   "region": "The Westerlands",
+   "houses": [
+    "House Banefort of Banefort"
+   ]
+  },
+  {
+   "place": "Barrow Hall",
+   "region": "The North",
+   "houses": [
+    "House Dustin of Barrowton"
+   ]
+  },
+  {
+   "place": "Bear Island",
+   "region": "The North",
+   "houses": [
+    "House Mormont of Bear Island"
+   ]
+  },
+  {
+   "place": "Bitterbridge",
+   "region": "The Reach",
+   "houses": [
+    "House Caswell of Bitterbridge"
+   ]
+  },
+  {
+   "place": "Blackcrown",
+   "region": "The Reach",
+   "houses": [
+    "House Bulwer of Blackcrown"
+   ]
+  },
+  {
+   "place": "Blackhaven",
+   "region": "The Stormlands",
+   "houses": [
+    "House Dondarrion of Blackhaven"
+   ]
+  },
+  {
+   "place": "Blackmont",
+   "region": "Dorne",
+   "houses": [
+    "House Blackmont of Blackmont"
+   ]
+  },
+  {
+   "place": "Blackpool",
+   "region": "The North",
+   "houses": [
+    "House Slate of Blackpool"
+   ]
+  },
+  {
+   "place": "Blacktyde",
+   "region": "Iron Islands",
+   "houses": [
+    "House Blacktyde of Blacktyde"
+   ]
+  },
+  {
+   "place": "Breakwater in Sisterton",
+   "region": "The Vale",
+   "houses": [
+    "House Borrell of Sweetsister"
+   ]
+  },
+  {
+   "place": "Brightwater Keep (disputed by House Florent)",
+   "region": "The Reach",
+   "houses": [
+    "House Tyrell of Brightwater Keep"
+   ]
+  },
+  {
+   "place": "Bronzegate",
+   "region": "The Stormlands",
+   "houses": [
+    "House Buckler of Bronzegate"
+   ]
+  },
+  {
+   "place": "Brownhollow",
+   "region": "The Crownlands",
+   "houses": [
+    "House Brune of Brownhollow"
+   ]
+  },
+  {
+   "place": "Casterly Rock",
+   "region": "The Westerlands",
+   "houses": [
+    "House Lannister of Casterly Rock"
+   ]
+  },
+  {
+   "place": "Castle Cerwyn",
+   "region": "The North",
+   "houses": [
+    "House Cerwyn of Cerwyn"
+   ]
+  },
+  {
+   "place": "Cider Hall",
+   "region": "The Reach",
+   "houses": [
+    "House Fossoway of Cider Hall"
+   ]
+  },
+  {
+   "place": "Clegane's Keep",
+   "region": "The Westerlands",
+   "houses": [
+    "House Clegane"
+   ]
+  },
+  {
+   "place": "Cornfield",
+   "region": "The Westerlands",
+   "houses": [
+    "House Swyft of Cornfield"
+   ]
+  },
+  {
+   "place": "Crakehall",
+   "region": "The Westerlands",
+   "houses": [
+    "House Crakehall of Crakehall"
+   ]
+  },
+  {
+   "place": "Crow's Nest",
+   "region": "The Stormlands",
+   "houses": [
+    "House Morrigen of Crow's Nest"
+   ]
+  },
+  {
+   "place": "Darkdell",
+   "region": "The Reach",
+   "houses": [
+    "House Vyrwel of Darkdell"
+   ]
+  },
+  {
+   "place": "Darry",
+   "region": "The Riverlands",
+   "houses": [
+    "House Lannister of Darry",
+    "House Darry of Darry"
+   ]
+  },
+  {
+   "place": "Deep Den",
+   "region": "The Westerlands",
+   "houses": [
+    "House Lydden of Deep Den"
+   ]
+  },
+  {
+   "place": "Deepwood Motte",
+   "region": "The North",
+   "houses": [
+    "House Glover of Deepwood Motte"
+   ]
+  },
+  {
+   "place": "Dragonstone",
+   "region": "The Crownlands",
+   "houses": [
+    "House Baratheon of Dragonstone"
+   ]
+  },
+  {
+   "place": "Dragonstone (House Baratheon of Dragonstone)",
+   "region": "The Stormlands",
+   "houses": [
+    "House Baratheon of Storm's End"
+   ]
+  },
+  {
+   "place": "Dunstonbury (formerly)",
+   "region": "The North",
+   "houses": [
+    "House Manderly of White Harbor"
+   ]
+  },
+  {
+   "place": "Evenfall Hall",
+   "region": "The Stormlands",
+   "houses": [
+    "House Tarth of Evenfall Hall"
+   ]
+  },
+  {
+   "place": "Fair Isle",
+   "region": "The Westerlands",
+   "houses": [
+    "House Farman of Faircastle"
+   ]
+  },
+  {
+   "place": "Faircastle",
+   "region": "The Westerlands",
+   "houses": [
+    "House Farman of Faircastle"
+   ]
+  },
+  {
+   "place": "Feastfires",
+   "region": "The Westerlands",
+   "houses": [
+    "House Prester of Feastfires"
+   ]
+  },
+  {
+   "place": "Felwood",
+   "region": "The Stormlands",
+   "houses": [
+    "House Fell of Felwood"
+   ]
+  },
+  {
+   "place": "Gallowsgrey",
+   "region": "The Stormlands",
+   "houses": [
+    "House Trant of Gallowsgrey"
+   ]
+  },
+  {
+   "place": "Gates of the Moon",
+   "region": "The Vale",
+   "houses": [
+    "House Royce of the Gates of the Moon"
+   ]
+  },
+  {
+   "place": "Gates of the Moon (winter)",
+   "region": "The Vale",
+   "houses": [
+    "House Arryn of the Eyrie"
+   ]
+  },
+  {
+   "place": "Ghost Hill",
+   "region": "Dorne",
+   "houses": [
+    "House Toland of Ghost Hill"
+   ]
+  },
+  {
+   "place": "Godsgrace",
+   "region": "Dorne",
+   "houses": [
+    "House Allyrion of Godsgrace"
+   ]
+  },
+  {
+   "place": "Golden Tooth",
+   "region": "The Westerlands",
+   "houses": [
+    "House Lefford of the Golden Tooth"
+   ]
+  },
+  {
+   "place": "Goldengrove",
+   "region": "The Reach",
+   "houses": [
+    "House Rowan of Goldengrove"
+   ]
+  },
+  {
+   "place": "Goldgrass",
+   "region": "The North",
+   "houses": [
+    "House Stout of Goldgrass"
+   ]
+  },
+  {
+   "place": "Grandview",
+   "region": "The Stormlands",
+   "houses": [
+    "House Grandison of Grandview"
+   ]
+  },
+  {
+   "place": "Grassfield Keep in Grassy Vale",
+   "region": "The Reach",
+   "houses": [
+    "House Meadows of Grassy Vale"
+   ]
+  },
+  {
+   "place": "Greenfield",
+   "region": "The Westerlands",
+   "houses": [
+    "House Greenfield of Greenfield"
+   ]
+  },
+  {
+   "place": "Greenshield",
+   "region": "The Reach",
+   "houses": [
+    "House Chester of Greenshield"
+   ]
+  },
+  {
+   "place": "Greenstone",
+   "region": "The Stormlands",
+   "houses": [
+    "House Estermont of Greenstone"
+   ]
+  },
+  {
+   "place": "Grey Garden",
+   "region": "Iron Islands",
+   "houses": [
+    "House Harlaw of Grey Garden"
+   ]
+  },
+  {
+   "place": "Greywater Watch",
+   "region": "The Neck",
+   "houses": [
+    "House Reed of Greywater Watch"
+   ]
+  },
+  {
+   "place": "Griffin's Roost",
+   "region": "The Stormlands",
+   "houses": [
+    "House Connington of Griffin's Roost"
+   ]
+  },
+  {
+   "place": "Grimston",
+   "region": "The Reach",
+   "houses": [
+    "House Grimm of Greyshield"
+   ]
+  },
+  {
+   "place": "Gulltown",
+   "region": "The Vale",
+   "houses": [
+    "House Grafton of Gulltown"
+   ]
+  },
+  {
+   "place": "Hammerhorn",
+   "region": "Iron Islands",
+   "houses": [
+    "House Goodbrother of Hammerhorn"
+   ]
+  },
+  {
+   "place": "Harlaw",
+   "region": "Iron Islands",
+   "houses": [
+    "House Harlaw of Harridan Hill",
+    "House Harlaw of Grey Garden",
+    "House Harlaw of the Tower of Glimmering",
+    "House Harlaw of Harlaw Hall"
+   ]
+  },
+  {
+   "place": "Harlaw Hall",
+   "region": "Iron Islands",
+   "houses": [
+    "House Harlaw of Harlaw Hall"
+   ]
+  },
+  {
+   "place": "Harrenhal",
+   "region": "The Riverlands",
+   "houses": [
+    "House Baelish of Harrenhal"
+   ]
+  },
+  {
+   "place": "Harrenhal (stripped)",
+   "region": "The Riverlands",
+   "houses": [
+    "House Whent of Harrenhal"
+   ]
+  },
+  {
+   "place": "Harridan Hill",
+   "region": "Iron Islands",
+   "houses": [
+    "House Harlaw of Harridan Hill"
+   ]
+  },
+  {
+   "place": "Harvest Hall",
+   "region": "The Stormlands",
+   "houses": [
+    "House Selmy of Harvest Hall"
+   ]
+  },
+  {
+   "place": "Hayford",
+   "region": "The Crownlands",
+   "houses": [
+    "House Hayford of Hayford"
+   ]
+  },
+  {
+   "place": "Haystack Hall",
+   "region": "The Stormlands",
+   "houses": [
+    "House Errol of Haystack Hall"
+   ]
+  },
+  {
+   "place": "Heart's Home",
+   "region": "",
+   "houses": [
+    "House Corbray of Heart's Home"
+   ]
+  },
+  {
+   "place": "Hellholt",
+   "region": "Dorne",
+   "houses": [
+    "House Uller of Hellholt"
+   ]
+  },
+  {
+   "place": "High Hermitage",
+   "region": "Dorne",
+   "houses": [
+    "House Dayne of High Hermitage"
+   ]
+  },
+  {
+   "place": "High Tide or Driftmark",
+   "region": "The Crownlands",
+   "houses": [
+    "House Velaryon of Driftmark"
+   ]
+  },
+  {
+   "place": "Highgarden",
+   "region": "The Reach",
+   "houses": [
+    "House Tyrell of Highgarden"
+   ]
+  },
+  {
+   "place": "Holyhall",
+   "region": "The Reach",
+   "houses": [
+    "House Graceford of Holyhall"
+   ]
+  },
+  {
+   "place": "Horn Hill",
+   "region": "The Reach",
+   "houses": [
+    "House Tarly of Horn Hill"
+   ]
+  },
+  {
+   "place": "Hornvale",
+   "region": "The Westerlands",
+   "houses": [
+    "House Brax of Hornvale"
+   ]
+  },
+  {
+   "place": "Hornwood",
+   "region": "The North",
+   "houses": [
+    "House Hornwood of Hornwood"
+   ]
+  },
+  {
+   "place": "Iron Holt",
+   "region": "Iron Islands",
+   "houses": [
+    "House Wynch of Iron Holt"
+   ]
+  },
+  {
+   "place": "Ironoaks",
+   "region": "The Vale",
+   "houses": [
+    "House Waynwood of Ironoaks"
+   ]
+  },
+  {
+   "place": "Karhold",
+   "region": "The North",
+   "houses": [
+    "House Karstark of Karhold"
+   ]
+  },
+  {
+   "place": "Kayce",
+   "region": "The Westerlands",
+   "houses": [
+    "House Kenning of Kayce"
+   ]
+  },
+  {
+   "place": "King's Landing",
+   "region": "The Crownlands",
+   "houses": [
+    "House Baratheon of King's Landing"
+   ]
+  },
+  {
+   "place": "Kingsgrave",
+   "region": "Dorne",
+   "houses": [
+    "House Manwoody of Kingsgrave"
+   ]
+  },
+  {
+   "place": "Lannisport",
+   "region": "The Westerlands",
+   "houses": [
+    "House Lannister of Lannisport"
+   ]
+  },
+  {
+   "place": "Lemonwood",
+   "region": "Dorne",
+   "houses": [
+    "House Dalt of Lemonwood"
+   ]
+  },
+  {
+   "place": "Littlesister",
+   "region": "The Vale",
+   "houses": [
+    "House Torrent of Littlesister"
+   ]
+  },
+  {
+   "place": "Lonely Light",
+   "region": "Iron Islands",
+   "houses": [
+    "House Farwynd of the Lonely Light"
+   ]
+  },
+  {
+   "place": "Longbow Hall",
+   "region": "The Vale",
+   "houses": [
+    "House Hunter of Longbow Hall"
+   ]
+  },
+  {
+   "place": "Longsister",
+   "region": "The Vale",
+   "houses": [
+    "House Longthorpe of Longsister"
+   ]
+  },
+  {
+   "place": "Longtable",
+   "region": "The Reach",
+   "houses": [
+    "House Merryweather of Longtable"
+   ]
+  },
+  {
+   "place": "Lord Hewett's castle on Oakenshield",
+   "region": "The Reach",
+   "houses": [
+    "House Hewett of Oakenshield"
+   ]
+  },
+  {
+   "place": "Lordsport",
+   "region": "Iron Islands",
+   "houses": [
+    "House Botley of Lordsport"
+   ]
+  },
+  {
+   "place": "Maidenpool",
+   "region": "The Riverlands",
+   "houses": [
+    "House Mooton of Maidenpool"
+   ]
+  },
+  {
+   "place": "Mistwood",
+   "region": "The Stormlands",
+   "houses": [
+    "House Mertyns of Mistwood"
+   ]
+  },
+  {
+   "place": "New Barrel",
+   "region": "The Reach",
+   "houses": [
+    "House Fossoway of New Barrel"
+   ]
+  },
+  {
+   "place": "New Castle in White Harbor",
+   "region": "The North",
+   "houses": [
+    "House Manderly of White Harbor"
+   ]
+  },
+  {
+   "place": "Nightsong",
+   "region": "The Stormlands",
+   "houses": [
+    "House Caron of Nightsong",
+    "House Foote of Nightsong"
+   ]
+  },
+  {
+   "place": "Ninestars",
+   "region": "",
+   "houses": [
+    "House Templeton"
+   ]
+  },
+  {
+   "place": "None (formerly Harrenhal)",
+   "region": "None",
+   "houses": [
+    "House Slynt of Harrenhal"
+   ]
+  },
+  {
+   "place": "northern mountains",
+   "region": "The North",
+   "houses": [
+    "House Flint  of the mountains"
+   ]
+  },
+  {
+   "place": "Old Oak",
+   "region": "The Reach",
+   "houses": [
+    "House Oakheart of Old Oak"
+   ]
+  },
+  {
+   "place": "Old Palace within Sunspear",
+   "region": "Dorne",
+   "houses": [
+    "House Nymeros Martell of Sunspear"
+   ]
+  },
+  {
+   "place": "Old Wyk",
+   "region": "Iron Islands",
+   "houses": [
+    "House Stonehouse of Old Wyk"
+   ]
+  },
+  {
+   "place": "Oldcastle",
+   "region": "The North",
+   "houses": [
+    "House Locke of Oldcastle"
+   ]
+  },
+  {
+   "place": "Oldtown",
+   "region": "The Reach",
+   "houses": [
+    "House Hightower of the Hightower"
+   ]
+  },
+  {
+   "place": "Parchments",
+   "region": "The Stormlands",
+   "houses": [
+    "House Penrose of Parchments"
+   ]
+  },
+  {
+   "place": "Pebbleton",
+   "region": "Iron Islands",
+   "houses": [
+    "House Merlyn of Pebbleton"
+   ]
+  },
+  {
+   "place": "Pinkmaiden Castle",
+   "region": "The Riverlands",
+   "houses": [
+    "House Piper of Pinkmaiden"
+   ]
+  },
+  {
+   "place": "Poddingfield",
+   "region": "The Stormlands",
+   "houses": [
+    "House Peasebury of Poddingfield"
+   ]
+  },
+  {
+   "place": "Pyke",
+   "region": "Iron Islands",
+   "houses": [
+    "House Greyjoy of Pyke"
+   ]
+  },
+  {
+   "place": "Rain House",
+   "region": "The Stormlands",
+   "houses": [
+    "House Wylde of Rain House"
+   ]
+  },
+  {
+   "place": "Raventree Hall",
+   "region": "The Riverlands",
+   "houses": [
+    "House Blackwood of Raventree Hall"
+   ]
+  },
+  {
+   "place": "Red Keep (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "Red Lake",
+   "region": "The Reach",
+   "houses": [
+    "House Crane of Red Lake"
+   ]
+  },
+  {
+   "place": "Redfort",
+   "region": "The Vale",
+   "houses": [
+    "House Redfort of Redfort"
+   ]
+  },
+  {
+   "place": "Riverrun",
+   "region": "The Riverlands",
+   "houses": [
+    "House Frey of Riverrun"
+   ]
+  },
+  {
+   "place": "Rosby",
+   "region": "The Crownlands",
+   "houses": [
+    "House Rosby of Rosby"
+   ]
+  },
+  {
+   "place": "Runestone",
+   "region": "The Vale",
+   "houses": [
+    "House Royce of Runestone"
+   ]
+  },
+  {
+   "place": "Salt Shore",
+   "region": "Dorne",
+   "houses": [
+    "House Gargalen of Salt Shore"
+   ]
+  },
+  {
+   "place": "Saltcliffe",
+   "region": "Iron Islands",
+   "houses": [
+    "House Saltcliffe of Saltcliffe"
+   ]
+  },
+  {
+   "place": "Sandstone",
+   "region": "Dorne",
+   "houses": [
+    "House Qorgyle of Sandstone"
+   ]
+  },
+  {
+   "place": "Scattered (formerly Riverrun)",
+   "region": "The Riverlands",
+   "houses": [
+    "House Tully of Riverrun"
+   ]
+  },
+  {
+   "place": "Scattered (formerly Winterfell)",
+   "region": "The North",
+   "houses": [
+    "House Stark of Winterfell"
+   ]
+  },
+  {
+   "place": "Seagard",
+   "region": "The Riverlands",
+   "houses": [
+    "House Mallister of Seagard"
+   ]
+  },
+  {
+   "place": "Sealskin Point",
+   "region": "Iron Islands",
+   "houses": [
+    "House Farwynd of Sealskin Point"
+   ]
+  },
+  {
+   "place": "Shatterstone",
+   "region": "Iron Islands",
+   "houses": [
+    "House Goodbrother of Shatterstone"
+   ]
+  },
+  {
+   "place": "Sisterton",
+   "region": "The Vale",
+   "houses": [
+    "House Sunderland of the Three Sisters"
+   ]
+  },
+  {
+   "place": "Skyreach",
+   "region": "Dorne",
+   "houses": [
+    "House Fowler of Skyreach"
+   ]
+  },
+  {
+   "place": "Snakewood",
+   "region": "The Vale",
+   "houses": [
+    "House Lynderly of the Snakewood"
+   ]
+  },
+  {
+   "place": "Southshield",
+   "region": "The Reach",
+   "houses": [
+    "House Serry of Southshield"
+   ]
+  },
+  {
+   "place": "Spottswood",
+   "region": "Dorne",
+   "houses": [
+    "House Santagar of Spottswood"
+   ]
+  },
+  {
+   "place": "Starfall",
+   "region": "Dorne",
+   "houses": [
+    "House Dayne of Starfall"
+   ]
+  },
+  {
+   "place": "Starpike",
+   "region": "The Reach",
+   "houses": [
+    "House Peake of Starpike"
+   ]
+  },
+  {
+   "place": "Stokeworth",
+   "region": "The Crownlands",
+   "houses": [
+    "House Stokeworth of Stokeworth"
+   ]
+  },
+  {
+   "place": "Stone Hedge",
+   "region": "The Riverlands",
+   "houses": [
+    "House Bracken of Stone Hedge"
+   ]
+  },
+  {
+   "place": "Stonedance",
+   "region": "The Crownlands",
+   "houses": [
+    "House Massey of Stonedance"
+   ]
+  },
+  {
+   "place": "Stonehelm",
+   "region": "The Stormlands",
+   "houses": [
+    "House Swann of Stonehelm"
+   ]
+  },
+  {
+   "place": "Storm's End",
+   "region": "The Stormlands",
+   "houses": [
+    "House Baratheon of Storm's End"
+   ]
+  },
+  {
+   "place": "Stripped (formerly Brightwater Keep)",
+   "region": "The Reach",
+   "houses": [
+    "House Florent of Brightwater Keep"
+   ]
+  },
+  {
+   "place": "Strongsong",
+   "region": "The Vale",
+   "houses": [
+    "House Belmore of Strongsong"
+   ]
+  },
+  {
+   "place": "Summerhall (formerly)",
+   "region": "The Crownlands",
+   "houses": [
+    "House Targaryen of King's Landing"
+   ]
+  },
+  {
+   "place": "Sweetport Sound",
+   "region": "The Crownlands",
+   "houses": [
+    "House Sunglass of Sweetport Sound"
+   ]
+  },
+  {
+   "place": "Ten Towers",
+   "region": "Iron Islands",
+   "houses": [
+    "House Harlaw of Harlaw"
+   ]
+  },
+  {
+   "place": "the Antlers",
+   "region": "The Crownlands",
+   "houses": [
+    "House Buckwell of the Antlers"
+   ]
+  },
+  {
+   "place": "The Arbor",
+   "region": "The Reach",
+   "houses": [
+    "House Redwyne of the Arbor"
+   ]
+  },
+  {
+   "place": "The Crag",
+   "region": "The Westerlands",
+   "houses": [
+    "House Westerling of the Crag"
+   ]
+  },
+  {
+   "place": "The Dreadfort",
+   "region": "The North",
+   "houses": [
+    "House Bolton of the Dreadfort"
+   ]
+  },
+  {
+   "place": "The Dun Fort",
+   "region": "The Crownlands",
+   "houses": [
+    "House Rykker of Duskendale"
+   ]
+  },
+  {
+   "place": "The Eyrie (summer)",
+   "region": "The Vale",
+   "houses": [
+    "House Arryn of the Eyrie"
+   ]
+  },
+  {
+   "place": "The Grey Glen",
+   "region": "The Vale",
+   "houses": [
+    "House Tollett of the Grey Glen"
+   ]
+  },
+  {
+   "place": "The Hightower",
+   "region": "The Reach",
+   "houses": [
+    "House Hightower of the Hightower"
+   ]
+  },
+  {
+   "place": "The Last Hearth",
+   "region": "The North",
+   "houses": [
+    "House Umber of the Last Hearth"
+   ]
+  },
+  {
+   "place": "The Tor",
+   "region": "Dorne",
+   "houses": [
+    "House Jordayne of the Tor"
+   ]
+  },
+  {
+   "place": "The Twins",
+   "region": "The Riverlands",
+   "houses": [
+    "House Frey of the Crossing"
+   ]
+  },
+  {
+   "place": "Torrhen's Square",
+   "region": "The North",
+   "houses": [
+    "House Tallhart of Torrhen's Square"
+   ]
+  },
+  {
+   "place": "Tower of Glimmering",
+   "region": "Iron Islands",
+   "houses": [
+    "House Harlaw of the Tower of Glimmering"
+   ]
+  },
+  {
+   "place": "unnamed tower",
+   "region": "The Vale",
+   "houses": [
+    "House Baelish of the Fingers"
+   ]
+  },
+  {
+   "place": "Uplands",
+   "region": "The Reach",
+   "houses": [
+    "House Mullendore of Uplands"
+   ]
+  },
+  {
+   "place": "Vaith",
+   "region": "Dorne",
+   "houses": [
+    "House Vaith of the Red Dunes"
+   ]
+  },
+  {
+   "place": "Volmark",
+   "region": "Iron Islands",
+   "houses": [
+    "House Volmark"
+   ]
+  },
+  {
+   "place": "Wayfarer's Rest",
+   "region": "The Riverlands",
+   "houses": [
+    "House Vance of Wayfarer's Rest"
+   ]
+  },
+  {
+   "place": "Whitegrove (formerly)",
+   "region": "The Reach",
+   "houses": [
+    "House Peake of Starpike"
+   ]
+  },
+  {
+   "place": "Wickenden",
+   "region": "The Vale",
+   "houses": [
+    "House Waxley of Wickenden"
+   ]
+  },
+  {
+   "place": "Willow Wood",
+   "region": "The Riverlands",
+   "houses": [
+    "House Ryger of Willow Wood"
+   ]
+  },
+  {
+   "place": "Wyndhall",
+   "region": "The Westerlands",
+   "houses": [
+    "House Estren of Wyndhall"
+   ]
+  },
+  {
+   "place": "Yronwood",
+   "region": "Dorne",
+   "houses": [
+    "House Yronwood of Yronwood"
+   ]
+  }
+ ],
+ "regions": [
+  "Beyond the Wall",
+  "Dorne",
+  "Iron Islands",
+  "None",
+  "The Crownlands",
+  "The Neck",
+  "The North",
+  "The Reach",
+  "The Riverlands",
+  "The Stormlands",
+  "The Vale",
+  "The Westerlands"
+ ],
+ "source": "House seats/regions from An API of Ice and Fire"
+}

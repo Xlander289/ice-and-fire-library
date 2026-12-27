@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d0c0f">
+<meta name="description" content="An offline-first Ice & Fire library, reading studio, writing workspace, and shared serial-fiction network.">
+<title>Ice &amp; Fire Library</title>
+<link rel="icon" href="src/assets/favicon.png" type="image/png">
+<link rel="preload" href="src/app/styles.css" as="style">
+<link rel="stylesheet" href="src/app/styles.css">
+</head>
+<body>
+<script>
+  try {
+    var _s = JSON.parse(localStorage.getItem("icefire.library.v1") || "{}");
+    var _d = document.documentElement;
+    _d.dataset.theme = (_s.theme === "light" || _s.theme === "dark") ? _s.theme : (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    if (_s.accent) _d.dataset.accent = _s.accent;
+    if (_s.density) _d.dataset.density = _s.density;
+    if (_s.reduceMotion) _d.dataset.motion = "reduce";
+  } catch (e) {}
+</script>
+
+<div id="routebar" class="routebar" aria-hidden="true"></div>
+
+<div id="boot" class="boot" role="status" aria-live="polite">
+  <div class="bootmark">✦</div>
+  <p>Opening the library…</p>
+</div>
+
+<div id="shell" class="shell" hidden>
+  <div class="col">
+    <div class="topwrap">
+      <header class="topbar">
+        <div class="tbleft">
+          <button class="iconbtn acctbtn" id="acctBtn" type="button" aria-label="Settings" title="Settings"></button>
+          <button class="iconbtn" id="backBtn" type="button" aria-label="Back" title="Back" hidden></button>
+        </div>
+        <span class="spacer"></span>
+        <button class="searchbtn" id="searchBtn" type="button" aria-label="Search the library" title="Search the library"></button>
+        <button class="iconbtn hide-sm" id="tagsBtn" type="button" aria-label="Browse tags" title="Browse tags"></button>
+        <button class="iconbtn audiobtn" id="musicBtn" type="button" aria-label="Music" aria-pressed="true" title="Music"></button>
+        <button class="iconbtn audiobtn" id="soundBtn" type="button" aria-label="Mute all audio" aria-pressed="false" title="Mute all audio"></button>
+        <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle light or dark theme" title="Toggle theme"></button>
+      </header>
+    </div>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<div id="layers"></div>
+
+<noscript><p style="padding:24px">This library needs JavaScript enabled.</p></noscript>
+
+<script src="src/lib/platform.js"></script>
+<script type="module" src="src/app/main.js"></script>
+
+<!-- Library Network server (see src/app/net.js for the client).
+     A shared serial-fiction platform: anyone visiting this generator can publish stories and read, stone
+     (vote for), review and comment on everyone else's. Durable state = one 50 MiB byte array, layout v1:
+       [0..256)              header (magic "LNF1", version, counts, bump pointer, vote ring head)
+       [256 .. +640*512)     story slots      (512 max, never reused)
+       [.. +64*8192)         chapter slots    (8192 max, never reused; text lives in the text area)
+       [.. +512*6144)        comment slots    (reviews + chapter comments, 440 B of body each)
+       [.. +12*4096)         power-stone ring (who stoned what, per 20-hour bucket)
+       [.. state.length)     chapter text, bump-allocated UTF-8
+     Everything here is public source: no secrets live in this script. Moderation uses conn.isDev. -->
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+ "book": "The Sworn Sword",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — The Sworn Sword",
+   "url": "https://awoiaf.westeros.org/index.php/The_Sworn_Sword"
+  },
+  {
+   "label": "Wikipedia — The Sworn Sword",
+   "url": "https://en.wikipedia.org/wiki/The_Sworn_Sword"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  }
+ ],
+ "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0785126508-L.jpg?default=false"
+}

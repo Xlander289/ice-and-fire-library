@@ -1,0 +1,592 @@
+{
+ "book": "A Dance with Dragons",
+ "count": 73,
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "source": "asoiaf.io/chapters (344 chapters across the five published novels)",
+ "chapters": [
+  {
+   "num": 1,
+   "printedNumber": null,
+   "title": "Prologue",
+   "pov": "Varamyr Sixskins",
+   "kind": "prologue",
+   "globalId": 272
+  },
+  {
+   "num": 2,
+   "printedNumber": 1,
+   "title": "Tyrion I",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 273
+  },
+  {
+   "num": 3,
+   "printedNumber": 2,
+   "title": "Daenerys I",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 274
+  },
+  {
+   "num": 4,
+   "printedNumber": 3,
+   "title": "Jon I",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 275
+  },
+  {
+   "num": 5,
+   "printedNumber": 4,
+   "title": "Bran I",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 276
+  },
+  {
+   "num": 6,
+   "printedNumber": 5,
+   "title": "Tyrion II",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 277
+  },
+  {
+   "num": 7,
+   "printedNumber": 6,
+   "title": "The Merchant's Man",
+   "pov": "Quentyn Martell",
+   "kind": "chapter",
+   "globalId": 278
+  },
+  {
+   "num": 8,
+   "printedNumber": 7,
+   "title": "Jon II",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 279
+  },
+  {
+   "num": 9,
+   "printedNumber": 8,
+   "title": "Tyrion III",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 280
+  },
+  {
+   "num": 10,
+   "printedNumber": 9,
+   "title": "Davos I",
+   "pov": "Davos Seaworth",
+   "kind": "chapter",
+   "globalId": 281
+  },
+  {
+   "num": 11,
+   "printedNumber": 10,
+   "title": "Jon III",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 282
+  },
+  {
+   "num": 12,
+   "printedNumber": 11,
+   "title": "Daenerys II",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 283
+  },
+  {
+   "num": 13,
+   "printedNumber": 12,
+   "title": "Reek I",
+   "pov": "Theon Greyjoy",
+   "kind": "chapter",
+   "globalId": 284
+  },
+  {
+   "num": 14,
+   "printedNumber": 13,
+   "title": "Bran II",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 285
+  },
+  {
+   "num": 15,
+   "printedNumber": 14,
+   "title": "Tyrion IV",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 286
+  },
+  {
+   "num": 16,
+   "printedNumber": 15,
+   "title": "Davos II",
+   "pov": "Davos Seaworth",
+   "kind": "chapter",
+   "globalId": 287
+  },
+  {
+   "num": 17,
+   "printedNumber": 16,
+   "title": "Daenerys III",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 288
+  },
+  {
+   "num": 18,
+   "printedNumber": 17,
+   "title": "Jon IV",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 289
+  },
+  {
+   "num": 19,
+   "printedNumber": 18,
+   "title": "Tyrion V",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 290
+  },
+  {
+   "num": 20,
+   "printedNumber": 19,
+   "title": "Davos III",
+   "pov": "Davos Seaworth",
+   "kind": "chapter",
+   "globalId": 291
+  },
+  {
+   "num": 21,
+   "printedNumber": 20,
+   "title": "Reek II",
+   "pov": "Theon Greyjoy",
+   "kind": "chapter",
+   "globalId": 292
+  },
+  {
+   "num": 22,
+   "printedNumber": 21,
+   "title": "Jon V",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 293
+  },
+  {
+   "num": 23,
+   "printedNumber": 22,
+   "title": "Tyrion VI",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 294
+  },
+  {
+   "num": 24,
+   "printedNumber": 23,
+   "title": "Daenerys IV",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 295
+  },
+  {
+   "num": 25,
+   "printedNumber": 24,
+   "title": "The Lost Lord",
+   "pov": "Jon Connington",
+   "kind": "chapter",
+   "globalId": 296
+  },
+  {
+   "num": 26,
+   "printedNumber": 25,
+   "title": "The Windblown",
+   "pov": "Quentyn Martell",
+   "kind": "chapter",
+   "globalId": 297
+  },
+  {
+   "num": 27,
+   "printedNumber": 26,
+   "title": "The Wayward Bride",
+   "pov": "Asha Greyjoy",
+   "kind": "chapter",
+   "globalId": 298
+  },
+  {
+   "num": 28,
+   "printedNumber": 27,
+   "title": "Tyrion VII",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 299
+  },
+  {
+   "num": 29,
+   "printedNumber": 28,
+   "title": "Jon VI",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 300
+  },
+  {
+   "num": 30,
+   "printedNumber": 29,
+   "title": "Davos IV",
+   "pov": "Davos Seaworth",
+   "kind": "chapter",
+   "globalId": 301
+  },
+  {
+   "num": 31,
+   "printedNumber": 30,
+   "title": "Daenerys V",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 302
+  },
+  {
+   "num": 32,
+   "printedNumber": 31,
+   "title": "Melisandre I",
+   "pov": "Melisandre",
+   "kind": "chapter",
+   "globalId": 303
+  },
+  {
+   "num": 33,
+   "printedNumber": 32,
+   "title": "Reek III",
+   "pov": "Theon Greyjoy",
+   "kind": "chapter",
+   "globalId": 304
+  },
+  {
+   "num": 34,
+   "printedNumber": 33,
+   "title": "Tyrion VIII",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 305
+  },
+  {
+   "num": 35,
+   "printedNumber": 34,
+   "title": "Bran III",
+   "pov": "Brandon Stark",
+   "kind": "chapter",
+   "globalId": 306
+  },
+  {
+   "num": 36,
+   "printedNumber": 35,
+   "title": "Jon VII",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 307
+  },
+  {
+   "num": 37,
+   "printedNumber": 36,
+   "title": "Daenerys VI",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 308
+  },
+  {
+   "num": 38,
+   "printedNumber": 37,
+   "title": "The Prince of Winterfell",
+   "pov": "Theon Greyjoy",
+   "kind": "chapter",
+   "globalId": 309
+  },
+  {
+   "num": 39,
+   "printedNumber": 38,
+   "title": "The Watcher",
+   "pov": "Areo Hotah",
+   "kind": "chapter",
+   "globalId": 310
+  },
+  {
+   "num": 40,
+   "printedNumber": 39,
+   "title": "Jon VIII",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 311
+  },
+  {
+   "num": 41,
+   "printedNumber": 40,
+   "title": "Tyrion IX",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 312
+  },
+  {
+   "num": 42,
+   "printedNumber": 41,
+   "title": "The Turncloak",
+   "pov": "Theon Greyjoy",
+   "kind": "chapter",
+   "globalId": 313
+  },
+  {
+   "num": 43,
+   "printedNumber": 42,
+   "title": "The King's Prize",
+   "pov": "Asha Greyjoy",
+   "kind": "chapter",
+   "globalId": 314
+  },
+  {
+   "num": 44,
+   "printedNumber": 43,
+   "title": "Daenerys VII",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 315
+  },
+  {
+   "num": 45,
+   "printedNumber": 44,
+   "title": "Jon IX",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 316
+  },
+  {
+   "num": 46,
+   "printedNumber": 45,
+   "title": "The Blind Girl",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 317
+  },
+  {
+   "num": 47,
+   "printedNumber": 46,
+   "title": "A Ghost in Winterfell",
+   "pov": "Theon Greyjoy",
+   "kind": "chapter",
+   "globalId": 318
+  },
+  {
+   "num": 48,
+   "printedNumber": 47,
+   "title": "Tyrion X",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 319
+  },
+  {
+   "num": 49,
+   "printedNumber": 48,
+   "title": "Jaime I",
+   "pov": "Jaime Lannister",
+   "kind": "chapter",
+   "globalId": 320
+  },
+  {
+   "num": 50,
+   "printedNumber": 49,
+   "title": "Jon X",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 321
+  },
+  {
+   "num": 51,
+   "printedNumber": 50,
+   "title": "Daenerys VIII",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 322
+  },
+  {
+   "num": 52,
+   "printedNumber": 51,
+   "title": "Theon I",
+   "pov": "Theon Greyjoy",
+   "kind": "chapter",
+   "globalId": 323
+  },
+  {
+   "num": 53,
+   "printedNumber": 52,
+   "title": "Daenerys IX",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 324
+  },
+  {
+   "num": 54,
+   "printedNumber": 53,
+   "title": "Jon XI",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 325
+  },
+  {
+   "num": 55,
+   "printedNumber": 54,
+   "title": "Cersei I",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 326
+  },
+  {
+   "num": 56,
+   "printedNumber": 55,
+   "title": "The Queensguard",
+   "pov": "Barristan Selmy",
+   "kind": "chapter",
+   "globalId": 327
+  },
+  {
+   "num": 57,
+   "printedNumber": 56,
+   "title": "The Iron Suitor",
+   "pov": "Victarion Greyjoy",
+   "kind": "chapter",
+   "globalId": 328
+  },
+  {
+   "num": 58,
+   "printedNumber": 57,
+   "title": "Tyrion XI",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 329
+  },
+  {
+   "num": 59,
+   "printedNumber": 58,
+   "title": "Jon XII",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 330
+  },
+  {
+   "num": 60,
+   "printedNumber": 59,
+   "title": "The Discarded Knight",
+   "pov": "Barristan Selmy",
+   "kind": "chapter",
+   "globalId": 331
+  },
+  {
+   "num": 61,
+   "printedNumber": 60,
+   "title": "The Spurned Suitor",
+   "pov": "Quentyn Martell",
+   "kind": "chapter",
+   "globalId": 332
+  },
+  {
+   "num": 62,
+   "printedNumber": 61,
+   "title": "The Griffin Reborn",
+   "pov": "Jon Connington",
+   "kind": "chapter",
+   "globalId": 333
+  },
+  {
+   "num": 63,
+   "printedNumber": 62,
+   "title": "The Sacrifice",
+   "pov": "Asha Greyjoy",
+   "kind": "chapter",
+   "globalId": 334
+  },
+  {
+   "num": 64,
+   "printedNumber": 63,
+   "title": "Victarion II",
+   "pov": "Victarion Greyjoy",
+   "kind": "chapter",
+   "globalId": 335
+  },
+  {
+   "num": 65,
+   "printedNumber": 64,
+   "title": "The Ugly Little Girl",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 336
+  },
+  {
+   "num": 66,
+   "printedNumber": 65,
+   "title": "Cersei II",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 337
+  },
+  {
+   "num": 67,
+   "printedNumber": 66,
+   "title": "Tyrion XII",
+   "pov": "Tyrion Lannister",
+   "kind": "chapter",
+   "globalId": 338
+  },
+  {
+   "num": 68,
+   "printedNumber": 67,
+   "title": "The Kingbreaker",
+   "pov": "Barristan Selmy",
+   "kind": "chapter",
+   "globalId": 339
+  },
+  {
+   "num": 69,
+   "printedNumber": 68,
+   "title": "The Dragontamer",
+   "pov": "Quentyn Martell",
+   "kind": "chapter",
+   "globalId": 340
+  },
+  {
+   "num": 70,
+   "printedNumber": 69,
+   "title": "Jon XIII",
+   "pov": "Jon Snow",
+   "kind": "chapter",
+   "globalId": 341
+  },
+  {
+   "num": 71,
+   "printedNumber": 70,
+   "title": "The Queen's Hand",
+   "pov": "Barristan Selmy",
+   "kind": "chapter",
+   "globalId": 342
+  },
+  {
+   "num": 72,
+   "printedNumber": 71,
+   "title": "Daenerys X",
+   "pov": "Daenerys Targaryen",
+   "kind": "chapter",
+   "globalId": 343
+  },
+  {
+   "num": 73,
+   "printedNumber": null,
+   "title": "Epilogue",
+   "pov": "Kevan Lannister",
+   "kind": "epilogue",
+   "globalId": 344
+  }
+ ]
+}

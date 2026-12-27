@@ -1,0 +1,30 @@
+{
+ "book": "The Winds of Winter",
+ "generatedAt": "2026-12-26T06:24:18.282Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — The Winds of Winter",
+   "url": "https://awoiaf.westeros.org/index.php/The_Winds_of_Winter"
+  },
+  {
+   "label": "Wikipedia — The Winds of Winter",
+   "url": "https://en.wikipedia.org/wiki/The_Winds_of_Winter"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  },
+  {
+   "label": "History of Westeros — Valar Rereadis (twow)",
+   "url": "https://www.historyofwesteros.com/valar-rereadis/twow/"
+  },
+  {
+   "label": "George R. R. Martin — official site (sample chapters & updates)",
+   "url": "https://georgerrmartin.com/"
+  }
+ ]
+}

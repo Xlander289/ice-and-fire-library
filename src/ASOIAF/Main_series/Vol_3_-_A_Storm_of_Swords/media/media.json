@@ -1,0 +1,27 @@
+{
+ "book": "A Storm of Swords",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "A Wiki of Ice and Fire — A Storm of Swords",
+   "url": "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords"
+  },
+  {
+   "label": "Wikipedia — A Storm of Swords",
+   "url": "https://en.wikipedia.org/wiki/A_Storm_of_Swords"
+  },
+  {
+   "label": "An API of Ice and Fire — data",
+   "url": "https://anapioficeandfire.com/api/books"
+  },
+  {
+   "label": "asoiaf.io — chapters",
+   "url": "https://asoiaf.io/chapters"
+  },
+  {
+   "label": "History of Westeros — Valar Rereadis (asos)",
+   "url": "https://www.historyofwesteros.com/valar-rereadis/asos/"
+  }
+ ],
+ "coverUrl": "https://covers.openlibrary.org/b/isbn/978-0553106633-L.jpg?default=false"
+}

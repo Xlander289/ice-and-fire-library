@@ -1,0 +1,29 @@
+{
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "links": [
+  {
+   "label": "ThronesAPI — characters & images",
+   "url": "https://thronesapi.com/"
+  },
+  {
+   "label": "jeffreylancaster/game-of-thrones (GitHub dataset & visualisations)",
+   "url": "https://github.com/jeffreylancaster/game-of-thrones"
+  },
+  {
+   "label": "Wikipedia — List of Game of Thrones episodes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Game_of_Thrones_episodes"
+  },
+  {
+   "label": "Wiki of Westeros (Fandom) — Game of Thrones",
+   "url": "https://gameofthrones.fandom.com/wiki/Game_of_Thrones_(TV_series)"
+  },
+  {
+   "label": "A Wiki of Ice and Fire — Game of Thrones (TV)",
+   "url": "https://awoiaf.westeros.org/index.php/Game_of_Thrones"
+  },
+  {
+   "label": "History of Westeros podcast",
+   "url": "https://www.historyofwesteros.com/"
+  }
+ ]
+}

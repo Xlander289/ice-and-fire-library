@@ -1,0 +1,376 @@
+{
+ "book": "A Feast for Crows",
+ "count": 46,
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "source": "asoiaf.io/chapters (344 chapters across the five published novels)",
+ "chapters": [
+  {
+   "num": 1,
+   "printedNumber": null,
+   "title": "Prologue",
+   "pov": "Pate",
+   "kind": "prologue",
+   "globalId": 226
+  },
+  {
+   "num": 2,
+   "printedNumber": 1,
+   "title": "The Prophet",
+   "pov": "Aeron Greyjoy",
+   "kind": "chapter",
+   "globalId": 227
+  },
+  {
+   "num": 3,
+   "printedNumber": 2,
+   "title": "The Captain of Guards",
+   "pov": "Areo Hotah",
+   "kind": "chapter",
+   "globalId": 228
+  },
+  {
+   "num": 4,
+   "printedNumber": 3,
+   "title": "Cersei I",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 229
+  },
+  {
+   "num": 5,
+   "printedNumber": 4,
+   "title": "Brienne I",
+   "pov": "Brienne of Tarth",
+   "kind": "chapter",
+   "globalId": 230
+  },
+  {
+   "num": 6,
+   "printedNumber": 5,
+   "title": "Samwell I",
+   "pov": "Samwell Tarly",
+   "kind": "chapter",
+   "globalId": 231
+  },
+  {
+   "num": 7,
+   "printedNumber": 6,
+   "title": "Arya I",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 232
+  },
+  {
+   "num": 8,
+   "printedNumber": 7,
+   "title": "Cersei II",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 233
+  },
+  {
+   "num": 9,
+   "printedNumber": 8,
+   "title": "Jaime I",
+   "pov": "Jaime Lannister",
+   "kind": "chapter",
+   "globalId": 234
+  },
+  {
+   "num": 10,
+   "printedNumber": 9,
+   "title": "Brienne II",
+   "pov": "Brienne of Tarth",
+   "kind": "chapter",
+   "globalId": 235
+  },
+  {
+   "num": 11,
+   "printedNumber": 10,
+   "title": "Sansa I",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 236
+  },
+  {
+   "num": 12,
+   "printedNumber": 11,
+   "title": "The Kraken's Daughter",
+   "pov": "Asha Greyjoy",
+   "kind": "chapter",
+   "globalId": 237
+  },
+  {
+   "num": 13,
+   "printedNumber": 12,
+   "title": "Cersei III",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 238
+  },
+  {
+   "num": 14,
+   "printedNumber": 13,
+   "title": "The Soiled Knight",
+   "pov": "Arys Oakheart",
+   "kind": "chapter",
+   "globalId": 239
+  },
+  {
+   "num": 15,
+   "printedNumber": 14,
+   "title": "Brienne III",
+   "pov": "Brienne of Tarth",
+   "kind": "chapter",
+   "globalId": 240
+  },
+  {
+   "num": 16,
+   "printedNumber": 15,
+   "title": "Samwell II",
+   "pov": "Samwell Tarly",
+   "kind": "chapter",
+   "globalId": 241
+  },
+  {
+   "num": 17,
+   "printedNumber": 16,
+   "title": "Jaime II",
+   "pov": "Jaime Lannister",
+   "kind": "chapter",
+   "globalId": 242
+  },
+  {
+   "num": 18,
+   "printedNumber": 17,
+   "title": "Cersei IV",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 243
+  },
+  {
+   "num": 19,
+   "printedNumber": 18,
+   "title": "The Iron Captain",
+   "pov": "Victarion Greyjoy",
+   "kind": "chapter",
+   "globalId": 244
+  },
+  {
+   "num": 20,
+   "printedNumber": 19,
+   "title": "The Drowned Man",
+   "pov": "Aeron Greyjoy",
+   "kind": "chapter",
+   "globalId": 245
+  },
+  {
+   "num": 21,
+   "printedNumber": 20,
+   "title": "Brienne IV",
+   "pov": "Brienne of Tarth",
+   "kind": "chapter",
+   "globalId": 246
+  },
+  {
+   "num": 22,
+   "printedNumber": 21,
+   "title": "The Queenmaker",
+   "pov": "Arianne Martell",
+   "kind": "chapter",
+   "globalId": 247
+  },
+  {
+   "num": 23,
+   "printedNumber": 22,
+   "title": "Arya II",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 248
+  },
+  {
+   "num": 24,
+   "printedNumber": 23,
+   "title": "Alayne I",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 249
+  },
+  {
+   "num": 25,
+   "printedNumber": 24,
+   "title": "Cersei V",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 250
+  },
+  {
+   "num": 26,
+   "printedNumber": 25,
+   "title": "Brienne V",
+   "pov": "Brienne of Tarth",
+   "kind": "chapter",
+   "globalId": 251
+  },
+  {
+   "num": 27,
+   "printedNumber": 26,
+   "title": "Samwell III",
+   "pov": "Samwell Tarly",
+   "kind": "chapter",
+   "globalId": 252
+  },
+  {
+   "num": 28,
+   "printedNumber": 27,
+   "title": "Jaime III",
+   "pov": "Jaime Lannister",
+   "kind": "chapter",
+   "globalId": 253
+  },
+  {
+   "num": 29,
+   "printedNumber": 28,
+   "title": "Cersei VI",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 254
+  },
+  {
+   "num": 30,
+   "printedNumber": 29,
+   "title": "The Reaver",
+   "pov": "Victarion Greyjoy",
+   "kind": "chapter",
+   "globalId": 255
+  },
+  {
+   "num": 31,
+   "printedNumber": 30,
+   "title": "Jaime IV",
+   "pov": "Jaime Lannister",
+   "kind": "chapter",
+   "globalId": 256
+  },
+  {
+   "num": 32,
+   "printedNumber": 31,
+   "title": "Brienne VI",
+   "pov": "Brienne of Tarth",
+   "kind": "chapter",
+   "globalId": 257
+  },
+  {
+   "num": 33,
+   "printedNumber": 32,
+   "title": "Cersei VII",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 258
+  },
+  {
+   "num": 34,
+   "printedNumber": 33,
+   "title": "Jaime V",
+   "pov": "Jaime Lannister",
+   "kind": "chapter",
+   "globalId": 259
+  },
+  {
+   "num": 35,
+   "printedNumber": 34,
+   "title": "Cat of the Canals",
+   "pov": "Arya Stark",
+   "kind": "chapter",
+   "globalId": 260
+  },
+  {
+   "num": 36,
+   "printedNumber": 35,
+   "title": "Samwell IV",
+   "pov": "Samwell Tarly",
+   "kind": "chapter",
+   "globalId": 261
+  },
+  {
+   "num": 37,
+   "printedNumber": 36,
+   "title": "Cersei VIII",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 262
+  },
+  {
+   "num": 38,
+   "printedNumber": 37,
+   "title": "Brienne VII",
+   "pov": "Brienne of Tarth",
+   "kind": "chapter",
+   "globalId": 263
+  },
+  {
+   "num": 39,
+   "printedNumber": 38,
+   "title": "Jaime VI",
+   "pov": "Jaime Lannister",
+   "kind": "chapter",
+   "globalId": 264
+  },
+  {
+   "num": 40,
+   "printedNumber": 39,
+   "title": "Cersei IX",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 265
+  },
+  {
+   "num": 41,
+   "printedNumber": 40,
+   "title": "The Princess in the Tower",
+   "pov": "Arianne Martell",
+   "kind": "chapter",
+   "globalId": 266
+  },
+  {
+   "num": 42,
+   "printedNumber": 41,
+   "title": "Alayne II",
+   "pov": "Sansa Stark",
+   "kind": "chapter",
+   "globalId": 267
+  },
+  {
+   "num": 43,
+   "printedNumber": 42,
+   "title": "Brienne VIII",
+   "pov": "Brienne of Tarth",
+   "kind": "chapter",
+   "globalId": 268
+  },
+  {
+   "num": 44,
+   "printedNumber": 43,
+   "title": "Cersei X",
+   "pov": "Cersei Lannister",
+   "kind": "chapter",
+   "globalId": 269
+  },
+  {
+   "num": 45,
+   "printedNumber": 44,
+   "title": "Jaime VII",
+   "pov": "Jaime Lannister",
+   "kind": "chapter",
+   "globalId": 270
+  },
+  {
+   "num": 46,
+   "printedNumber": 45,
+   "title": "Samwell V",
+   "pov": "Samwell Tarly",
+   "kind": "chapter",
+   "globalId": 271
+  }
+ ]
+}

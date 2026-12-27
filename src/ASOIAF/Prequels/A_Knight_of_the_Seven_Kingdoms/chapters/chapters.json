@@ -1,0 +1,25 @@
+{
+ "book": "A Knight of the Seven Kingdoms",
+ "generatedAt": "2026-12-26T06:04:03.258Z",
+ "novellas": [
+  {
+   "name": "The Hedge Knight",
+   "released": "2005-03-09",
+   "pages": 164,
+   "isbn": "978-0976401100"
+  },
+  {
+   "name": "The Sworn Sword",
+   "released": "2008-06-18",
+   "pages": 152,
+   "isbn": "978-0785126508"
+  },
+  {
+   "name": "The Mystery Knight",
+   "released": "2011-03-29",
+   "pages": 416,
+   "isbn": "978-0765360267"
+  }
+ ],
+ "note": "Each novella is a single Dunk POV narrative; per-novella folders below carry their own records."
+}
